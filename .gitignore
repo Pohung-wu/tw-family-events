@@ -1,0 +1,9 @@
+cache/
+logs/
+__pycache__/
+*.pyc
+*.swp
+.*.swp
+.DS_Store
+config.py
+run_daily.sh

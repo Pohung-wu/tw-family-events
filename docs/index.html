@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>台灣親子與週末活動雷達（全台 22 縣市・圖書館・五大園區特展版）</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --primary: #2563eb;
+      --primary-light: #eff6ff;
+      --text: #0f172a;
+      --text-sub: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --urgent: #dc2626;
+      --urgent-bg: #fef2f2;
+      --soon: #d97706;
+      --soon-bg: #fffbeb;
+      --ok: #059669;
+      --ok-bg: #ecfdf5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      color: #fff;
+      padding: 12px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.14);
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    header h1 { font-size: 18px; font-weight: 700; letter-spacing: 0.4px; }
+    .meta-sub { font-size: 12px; opacity: 0.88; }
+    .meta-badge {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+    }
+
+    .container { max-width: 1280px; margin: 0 auto; padding: 12px 16px 0; }
+
+    /* 篩選面板：桌機緊湊多行、手機觸控放大＋橫向滑動省空間 */
+    .filter-panel {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 12px 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .search-row {
+      margin-bottom: 8px;
+    }
+    .search-input {
+      width: 100%;
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      background: #f8fafc;
+      outline: none;
+    }
+    .search-input:focus {
+      background: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+    }
+
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      padding: 8px 0;
+      border-top: 1px solid #f1f5f9;
+    }
+    @media (min-width: 768px) {
+      .filter-row {
+        grid-template-columns: 92px 1fr;
+        align-items: baseline;
+        gap: 10px;
+        padding: 7px 0;
+      }
+    }
+    .filter-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #64748b;
+      white-space: nowrap;
+    }
+
+    .chip-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    @media (min-width: 768px) {
+      .chip-flex {
+        gap: 5px;
+      }
+    }
+
+    /* 手機版專屬：縣市單行橫向滑動（不佔垂直高度），桌機版自動展開多行 */
+    @media (max-width: 767px) {
+      .chip-scroll-mobile {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .chip-scroll-mobile::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    /* 預設（手機優先）：32px 高度方便拇指單手點擊；桌機自動縮回 26px 緊湊版 */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 32px;
+      padding: 0 11px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text-sub);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.12s;
+      user-select: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    @media (min-width: 768px) {
+      .chip {
+        height: 26px;
+        padding: 0 9px;
+        border-radius: 6px;
+        font-size: 12.5px;
+        gap: 3px;
+      }
+    }
+    .chip:hover {
+      border-color: #93c5fd;
+      background: #f8fafc;
+    }
+    .chip.has-data {
+      border-color: #cbd5e1;
+    }
+    .chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+    .chip-cnt {
+      font-size: 11px;
+      opacity: 0.85;
+    }
+
+    .township-wrap {
+      margin-top: 8px;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: none;
+    }
+    .township-wrap.visible {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .township-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+
+    .result-summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 10px;
+      padding: 0 2px;
+    }
+    .reset-btn {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      height: 30px;
+      padding: 0 11px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    @media (min-width: 768px) {
+      .reset-btn {
+        height: 26px;
+        padding: 0 10px;
+        border-radius: 6px;
+        font-size: 12px;
+      }
+    }
+    .reset-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* 手機 1 欄、平板/展開內螢幕 2 欄、桌機寬螢幕 3 欄 */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 680px) {
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 4px; }
+    .city-badge { background: #1e293b; color: #fff; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
+    .town-badge { background: #334155; color: #f8fafc; font-size: 11.5px; font-weight: 500; padding: 2px 7px; border-radius: 5px; }
+    .cat-badge { background: #fef3c7; color: #92400e; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
+    .tag-badge { background: var(--primary-light); color: var(--primary); font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
+    .countdown { font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; }
+    .cd-urgent { background: var(--urgent-bg); color: var(--urgent); }
+    .cd-soon   { background: var(--soon-bg); color: var(--soon); }
+    .cd-ok     { background: var(--ok-bg); color: var(--ok); }
+    .cd-upcoming { background: #f1f5f9; color: #475569; }
+    .card-title { font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 6px; line-height: 1.4; }
+    .card-summary { font-size: 13px; color: #475569; margin-bottom: 10px; }
+    .info-list { list-style: none; border-top: 1px dashed var(--border); padding-top: 8px; font-size: 13px; display: flex; flex-direction: column; gap: 5px; }
+    .info-list li { display: flex; align-items: flex-start; gap: 6px; }
+    .info-icon { flex-shrink: 0; width: 18px; text-align: center; }
+    .map-link { color: var(--primary); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(37, 99, 235, 0.35); }
+    .map-link:hover { border-bottom-color: var(--primary); }
+    .no-addr-note { color: var(--muted); font-size: 12px; }
+    .age-pill { display: inline-block; background: #fdf4ff; color: #86198f; border: 1px solid #f5d0fe; padding: 1px 7px; border-radius: 5px; font-size: 12px; font-weight: 600; }
+    .age-none { color: var(--muted); }
+    .card-footer { margin-top: 10px; padding-top: 8px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); gap: 8px; }
+    .source-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .source-link { color: var(--primary); font-weight: 500; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+    .source-link:hover { text-decoration: underline; }
+    .empty-state { grid-column: 1 / -1; text-align: center; padding: 48px 16px; background: var(--card); border-radius: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>台灣親子與週末活動雷達</h1>
+        <div class="meta-sub">全台 22 縣市・圖書館・遊樂園・農場・Outlet・文創・特展彙整</div>
+      </div>
+      <span class="meta-badge" id="updatedAt">載入中...</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filter-panel">
+      <div class="search-row">
+        <input type="text" id="searchInput" class="search-input" placeholder="搜尋圖書館、樂園、農場、Outlet、特展、鄉鎮村里（如：芎林、竹北、六福村）..." />
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-label">1. 場域類型</div>
+        <div class="chip-flex chip-scroll-mobile" id="categoryFilters"></div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-label">2. 縣市區域</div>
+        <div>
+          <div class="chip-flex chip-scroll-mobile" id="cityFilters"></div>
+          <div class="township-wrap" id="townshipBox">
+            <span class="township-title">鄉鎮市區：</span>
+            <div class="chip-flex chip-scroll-mobile" id="townshipFilters"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-label">3. 活動類型</div>
+        <div class="chip-flex chip-scroll-mobile" id="tagFilters"></div>
+      </div>
+    </section>
+
+    <div class="result-summary">
+      <span id="resultCount">計算中...</span>
+      <button type="button" class="reset-btn" id="resetBtn">清除全部篩選</button>
+    </div>
+
+    <div class="cards-grid" id="cardsContainer"></div>
+  </main>
+
+  <script>
+    const ALL_CATEGORIES = ["全部場域", "縣市官方觀光", "圖書館", "樂園動物園", "休閒農場", "百貨文創", "Outlet", "特展"];
+    const ALL_TAGS = ["親子", "購物", "快閃", "市集", "展覽", "戶外", "節慶", "藝文"];
+    const ALL_CITIES = [
+      "全部縣市",
+      "基隆市", "台北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣",
+      "台中市", "彰化縣", "南投縣", "雲林縣", "嘉義市", "嘉義縣",
+      "台南市", "高雄市", "屏東縣",
+      "宜蘭縣", "花蓮縣", "台東縣",
+      "澎湖縣", "金門縣", "連江縣"
+    ];
+
+    let rawEvents = [];
+    let selectedCategory = "全部場域";
+    let selectedCity = "全部縣市";
+    let selectedTownship = "全部鄉鎮";
+    let selectedTags = new Set();
+    let keyword = "";
+
+    function getTodayMidnight() {
+      const now = new Date();
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    }
+
+    function parseLocalDate(isoStr) {
+      if (!isoStr) return null;
+      const [y, m, d] = isoStr.split("-").map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function computeCountdown(startStr, endStr) {
+      const today = getTodayMidnight();
+      const sDate = parseLocalDate(startStr);
+      const eDate = parseLocalDate(endStr) || sDate;
+      if (!eDate) return null;
+
+      const msPerDay = 1000 * 60 * 60 * 24;
+      const diffEnd = Math.round((eDate - today) / msPerDay);
+
+      if (diffEnd < 0) return { expired: true };
+
+      if (sDate && sDate > today) {
+        const diffStart = Math.round((sDate - today) / msPerDay);
+        return {
+          expired: false,
+          label: `${diffStart} 天後開始（共持續 ${Math.round((eDate - sDate) / msPerDay) + 1} 天）`,
+          cls: "cd-upcoming"
+        };
+      }
+
+      if (diffEnd === 0) return { expired: false, label: "最後 1 天！今日結束", cls: "cd-urgent" };
+      if (diffEnd <= 3) return { expired: false, label: `倒數 ${diffEnd} 天結束`, cls: "cd-urgent" };
+      if (diffEnd <= 7) return { expired: false, label: `剩餘 ${diffEnd} 天`, cls: "cd-soon" };
+      return { expired: false, label: `剩餘 ${diffEnd} 天`, cls: "cd-ok" };
+    }
+
+    function getActiveEvents() {
+      return rawEvents
+        .map(ev => ({ ...ev, _cd: computeCountdown(ev.start_date, ev.end_date) }))
+        .filter(ev => ev._cd && !ev._cd.expired);
+    }
+
+    function renderFilterChips() {
+      const activeEvents = getActiveEvents();
+
+      const catCountMap = {};
+      activeEvents.forEach(ev => {
+        const cat = ev.venue_category || "縣市官方觀光";
+        catCountMap[cat] = (catCountMap[cat] || 0) + 1;
+      });
+
+      const visibleCats = ALL_CATEGORIES.filter(c => c === "全部場域" || (catCountMap[c] || 0) > 0);
+      const catContainer = document.getElementById("categoryFilters");
+      catContainer.innerHTML = visibleCats.map(cat => {
+        const cnt = cat === "全部場域" ? activeEvents.length : (catCountMap[cat] || 0);
+        return `<button type="button" class="chip has-data ${selectedCategory === cat ? "active" : ""}" data-cat="${cat}">
+          <span>${cat}</span><span class="chip-cnt">(${cnt})</span>
+        </button>`;
+      }).join("");
+
+      catContainer.querySelectorAll(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedCategory = btn.dataset.cat;
+          selectedTownship = "全部鄉鎮";
+          renderFilterChips();
+          renderCards();
+        });
+      });
+
+      const eventsByCat = activeEvents.filter(ev => {
+        const cat = ev.venue_category || "縣市官方觀光";
+        return selectedCategory === "全部場域" || cat === selectedCategory;
+      });
+
+      const cityCountMap = {};
+      eventsByCat.forEach(ev => {
+        cityCountMap[ev.city] = (cityCountMap[ev.city] || 0) + 1;
+      });
+
+      if (selectedCity !== "全部縣市" && !cityCountMap[selectedCity]) {
+        selectedCity = "全部縣市";
+        selectedTownship = "全部鄉鎮";
+      }
+
+      const visibleCities = ALL_CITIES.filter(city => city === "全部縣市" || (cityCountMap[city] || 0) > 0);
+      const cityContainer = document.getElementById("cityFilters");
+      cityContainer.innerHTML = visibleCities.map(city => {
+        const cnt = city === "全部縣市" ? eventsByCat.length : (cityCountMap[city] || 0);
+        return `<button type="button" class="chip has-data ${selectedCity === city ? "active" : ""}" data-city="${city}">
+          <span>${city}</span><span class="chip-cnt">(${cnt})</span>
+        </button>`;
+      }).join("");
+
+      cityContainer.querySelectorAll(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedCity = btn.dataset.city;
+          selectedTownship = "全部鄉鎮";
+          renderFilterChips();
+          renderCards();
+        });
+      });
+
+      const townshipBox = document.getElementById("townshipBox");
+      const townshipContainer = document.getElementById("townshipFilters");
+      if (selectedCity !== "全部縣市") {
+        const cityEvents = eventsByCat.filter(ev => ev.city === selectedCity);
+        const townCountMap = {};
+        cityEvents.forEach(ev => {
+          if (ev.township) townCountMap[ev.township] = (townCountMap[ev.township] || 0) + 1;
+        });
+        const towns = Object.keys(townCountMap);
+        if (towns.length > 0) {
+          if (selectedTownship !== "全部鄉鎮" && !towns.includes(selectedTownship)) {
+            selectedTownship = "全部鄉鎮";
+          }
+          townshipBox.classList.add("visible");
+          const townOptions = ["全部鄉鎮", ...towns];
+          townshipContainer.innerHTML = townOptions.map(tw => {
+            const cnt = tw === "全部鄉鎮" ? cityEvents.length : townCountMap[tw];
+            return `<button type="button" class="chip ${selectedTownship === tw ? "active" : ""}" data-town="${tw}">
+              <span>${tw}</span><span class="chip-cnt">(${cnt})</span>
+            </button>`;
+          }).join("");
+          townshipContainer.querySelectorAll(".chip").forEach(btn => {
+            btn.addEventListener("click", () => {
+              selectedTownship = btn.dataset.town;
+              renderFilterChips();
+              renderCards();
+            });
+          });
+        } else {
+          selectedTownship = "全部鄉鎮";
+          townshipBox.classList.remove("visible");
+        }
+      } else {
+        selectedTownship = "全部鄉鎮";
+        townshipBox.classList.remove("visible");
+      }
+
+      const eventsByRegion = eventsByCat.filter(ev => {
+        if (selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
+        if (selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
+        return true;
+      });
+
+      const tagCountMap = {};
+      eventsByRegion.forEach(ev => {
+        (ev.tags || []).forEach(t => {
+          tagCountMap[t] = (tagCountMap[t] || 0) + 1;
+        });
+      });
+
+      Array.from(selectedTags).forEach(t => {
+        if (!tagCountMap[t]) selectedTags.delete(t);
+      });
+
+      const visibleTags = ALL_TAGS.filter(t => (tagCountMap[t] || 0) > 0);
+      const tagContainer = document.getElementById("tagFilters");
+      tagContainer.innerHTML = (visibleTags.length > 0 ? visibleTags : ALL_TAGS).map(tag => {
+        const cnt = tagCountMap[tag] || 0;
+        const cntHtml = cnt > 0 ? `<span class="chip-cnt">(${cnt})</span>` : "";
+        return `<button type="button" class="chip ${cnt > 0 ? "has-data" : ""} ${selectedTags.has(tag) ? "active" : ""}" data-tag="${tag}">
+          <span>${tag}</span>${cntHtml}
+        </button>`;
+      }).join("");
+
+      tagContainer.querySelectorAll(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const t = btn.dataset.tag;
+          if (selectedTags.has(t)) selectedTags.delete(t);
+          else selectedTags.add(t);
+          renderFilterChips();
+          renderCards();
+        });
+      });
+    }
+
+    function escapeHtml(str) {
+      if (!str) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function cleanNoisySummary(summary) {
+      if (!summary) return "";
+      return String(summary)
+        .replace(/^(?:跳到主要內容區塊|Skip to content|搜尋|進階搜尋|分享|您的瀏覽器不支援\s*JavaScript功能[，,、]?若?)+/gi, "")
+        .trim();
+    }
+
+    function isRedundantTimeDesc(startDate, endDate, timeDesc) {
+      if (!timeDesc) return true;
+      const norm = s => String(s).replace(/\s+/g, "").replace(/[~～至\-]/g, "-");
+      const nTime = norm(timeDesc);
+      const nRange = norm(`${startDate}-${endDate}`);
+      const nSingle = norm(startDate);
+      return nTime === nRange || nTime === nSingle;
+    }
+
+    function renderCards() {
+      const container = document.getElementById("cardsContainer");
+      const kw = keyword.trim().toLowerCase();
+
+      const filtered = getActiveEvents().filter(ev => {
+        const cat = ev.venue_category || "縣市官方觀光";
+        if (selectedCategory !== "全部場域" && cat !== selectedCategory) return false;
+        if (selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
+        if (selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
+        if (selectedTags.size > 0) {
+          const hasTag = (ev.tags || []).some(t => selectedTags.has(t));
+          if (!hasTag) return false;
+        }
+        if (kw) {
+          const hay = `${ev.title} ${ev.summary} ${ev.location_name} ${ev.address || ""} ${ev.city} ${ev.township || ""} ${ev.village || ""} ${cat}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("resultCount").textContent = `顯示 ${filtered.length} 筆進行中／即將登場活動`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="empty-state">目前沒有符合篩選條件的活動，試著切換其他場域、縣市或清除標籤看看！</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(ev => {
+        const tagsHtml = (ev.tags || []).map(t => `<span class="tag-badge">${escapeHtml(t)}</span>`).join("");
+        const adminSub = [ev.township, ev.village].filter(Boolean).join(" · ");
+        const townBadgeHtml = adminSub ? `<span class="town-badge">${escapeHtml(adminSub)}</span>` : "";
+        const catBadgeHtml = ev.venue_category && ev.venue_category !== "縣市官方觀光"
+          ? `<span class="cat-badge">${escapeHtml(ev.venue_category)}</span>`
+          : "";
+
+        const dateLabel = ev.start_date === ev.end_date
+          ? escapeHtml(ev.start_date)
+          : `${escapeHtml(ev.start_date)} ～ ${escapeHtml(ev.end_date)}`;
+
+        const timeRowHtml = isRedundantTimeDesc(ev.start_date, ev.end_date, ev.time_desc)
+          ? ""
+          : `<li><span class="info-icon">⏰</span><span><strong>時間：</strong>${escapeHtml(ev.time_desc)}</span></li>`;
+
+        let locationHtml = "";
+        if (ev.address && ev.map_url) {
+          locationHtml = `
+            <div>
+              <div><strong>${escapeHtml(ev.location_name)}</strong></div>
+              <a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener noreferrer">
+                📍 ${escapeHtml(ev.address)}（開啟地圖）
+              </a>
+            </div>`;
+        } else {
+          locationHtml = `
+            <div>
+              <span>${escapeHtml(ev.location_name)}</span>
+              <span class="no-addr-note">（官方未提供門牌地址）</span>
+            </div>`;
+        }
+
+        const ageHtml = ev.recommended_age
+          ? `<span class="age-pill">${escapeHtml(ev.recommended_age)}</span>`
+          : `<span class="age-none">官方未特別標註年齡限制</span>`;
+
+        const sourceHtml = ev.source_url
+          ? `<a class="source-link" href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">官方公告原文 ↗</a>`
+          : `<span>${escapeHtml(ev.source_name || "官方觀光資料")}</span>`;
+
+        const cleanedSummary = cleanNoisySummary(ev.summary);
+
+        return `
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <div class="badges">
+                  <span class="city-badge">${escapeHtml(ev.city)}</span>
+                  ${townBadgeHtml}
+                  ${catBadgeHtml}
+                  ${tagsHtml}
+                </div>
+                <span class="countdown ${ev._cd.cls}">${escapeHtml(ev._cd.label)}</span>
+              </div>
+              <h2 class="card-title">${escapeHtml(ev.title)}</h2>
+              ${cleanedSummary ? `<p class="card-summary">${escapeHtml(cleanedSummary)}</p>` : ""}
+            </div>
+            <div>
+              <ul class="info-list">
+                <li><span class="info-icon">📅</span><span><strong>日期：</strong>${dateLabel}</span></li>
+                ${timeRowHtml}
+                <li><span class="info-icon">📌</span>${locationHtml}</li>
+                <li><span class="info-icon">👶</span><span><strong>推薦歲數：</strong>${ageHtml}</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="source-name">來源：${escapeHtml(ev.source_name || "縣市觀光網")}</span>
+                ${sourceHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      renderFilterChips();
+      document.getElementById("searchInput").addEventListener("input", e => {
+        keyword = e.target.value;
+        renderCards();
+      });
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        selectedCategory = "全部場域";
+        selectedCity = "全部縣市";
+        selectedTownship = "全部鄉鎮";
+        selectedTags.clear();
+        keyword = "";
+        document.getElementById("searchInput").value = "";
+        renderFilterChips();
+        renderCards();
+      });
+
+      try {
+        const resp = await fetch("./activities.json?t=" + Date.now());
+        const data = await resp.json();
+        rawEvents = data.events || [];
+        document.getElementById("updatedAt").textContent = `資料更新：${data.updated_at || "剛剛"}`;
+        renderFilterChips();
+        renderCards();
+      } catch (err) {
+        document.getElementById("cardsContainer").innerHTML =
+          `<div class="empty-state">無法讀取 activities.json，請確認是否透過本地伺服器或靜態網站開啟。</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
