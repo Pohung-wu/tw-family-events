@@ -21,13 +21,23 @@
       --ok: #059669;
       --ok-bg: #ecfdf5;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
       padding-bottom: 48px;
+      max-width: 100%;
+      overflow-x: hidden;
     }
     header {
       background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
@@ -37,26 +47,50 @@
       top: 0;
       z-index: 30;
       box-shadow: 0 2px 10px rgba(15, 23, 42, 0.14);
+      max-width: 100%;
     }
     .header-inner {
       max-width: 1280px;
+      width: 100%;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 6px;
+      min-width: 0;
     }
-    header h1 { font-size: 18px; font-weight: 700; letter-spacing: 0.4px; }
-    .meta-sub { font-size: 12px; opacity: 0.88; }
+    .header-inner > div {
+      min-width: 0;
+      max-width: 100%;
+    }
+    header h1 {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      overflow-wrap: anywhere;
+    }
+    .meta-sub {
+      font-size: 12px;
+      opacity: 0.88;
+      overflow-wrap: anywhere;
+    }
     .meta-badge {
       background: rgba(255, 255, 255, 0.16);
       padding: 3px 10px;
       border-radius: 999px;
       font-size: 11.5px;
+      max-width: 100%;
+      white-space: nowrap;
     }
 
-    .container { max-width: 1280px; margin: 0 auto; padding: 12px 16px 0; }
+    .container {
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 12px 16px 0;
+      min-width: 0;
+    }
 
     /* 篩選面板：桌機緊湊多行、手機觸控放大＋橫向滑動省空間 */
     .filter-panel {
@@ -66,12 +100,19 @@
       box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
       border: 1px solid var(--border);
       margin-bottom: 12px;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
     }
     .search-row {
       margin-bottom: 8px;
+      max-width: 100%;
+      min-width: 0;
     }
     .search-input {
       width: 100%;
+      max-width: 100%;
+      min-width: 0;
       height: 36px;
       padding: 0 12px;
       border: 1px solid #cbd5e1;
@@ -88,14 +129,20 @@
 
     .filter-row {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 6px;
       padding: 8px 0;
       border-top: 1px solid #f1f5f9;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .filter-row > div {
+      min-width: 0;
+      max-width: 100%;
     }
     @media (min-width: 768px) {
       .filter-row {
-        grid-template-columns: 92px 1fr;
+        grid-template-columns: 92px minmax(0, 1fr);
         align-items: baseline;
         gap: 10px;
         padding: 7px 0;
@@ -112,6 +159,8 @@
       display: flex;
       flex-wrap: wrap;
       gap: 7px;
+      max-width: 100%;
+      min-width: 0;
     }
     @media (min-width: 768px) {
       .chip-flex {
@@ -119,7 +168,7 @@
       }
     }
 
-    /* 手機版專屬：縣市單行橫向滑動（不佔垂直高度），桌機版自動展開多行 */
+    /* 手機版專屬：單行橫向滑動（不佔垂直高度且不撐破外層），桌機版自動展開多行 */
     @media (max-width: 767px) {
       .chip-scroll-mobile {
         flex-wrap: nowrap;
@@ -127,6 +176,8 @@
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
         padding-bottom: 2px;
+        max-width: 100%;
+        min-width: 0;
       }
       .chip-scroll-mobile::-webkit-scrollbar {
         display: none;
@@ -186,6 +237,8 @@
       border-radius: 8px;
       padding: 8px 10px;
       display: none;
+      max-width: 100%;
+      min-width: 0;
     }
     .township-wrap.visible {
       display: flex;
@@ -198,16 +251,26 @@
       font-weight: 600;
       color: var(--muted);
       margin-right: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .result-summary {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       font-size: 13px;
       color: #475569;
       margin-bottom: 10px;
       padding: 0 2px;
+      gap: 8px;
+      max-width: 100%;
+      min-width: 0;
+    }
+    #resultCount {
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
     .reset-btn {
       background: #fff;
@@ -219,6 +282,8 @@
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     @media (min-width: 768px) {
       .reset-btn {
@@ -236,14 +301,16 @@
     /* 手機 1 欄、平板/展開內螢幕 2 欄、桌機寬螢幕 3 欄 */
     .cards-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 14px;
+      max-width: 100%;
+      min-width: 0;
     }
     @media (min-width: 680px) {
-      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (min-width: 1040px) {
-      .cards-grid { grid-template-columns: repeat(3, 1fr); }
+      .cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     .card {
@@ -256,6 +323,13 @@
       flex-direction: column;
       justify-content: space-between;
       transition: transform 0.15s, box-shadow 0.15s;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
+    }
+    .card > div {
+      min-width: 0;
+      max-width: 100%;
     }
     .card:hover {
       transform: translateY(-2px);
@@ -263,36 +337,47 @@
     }
     .card-top {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 8px;
       margin-bottom: 8px;
+      min-width: 0;
+      max-width: 100%;
     }
-    .badges { display: flex; flex-wrap: wrap; gap: 4px; }
-    .city-badge { background: #1e293b; color: #fff; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
-    .town-badge { background: #334155; color: #f8fafc; font-size: 11.5px; font-weight: 500; padding: 2px 7px; border-radius: 5px; }
-    .cat-badge { background: #fef3c7; color: #92400e; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
-    .tag-badge { background: var(--primary-light); color: var(--primary); font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
-    .countdown { font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .city-badge { background: #1e293b; color: #fff; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
+    .town-badge { background: #334155; color: #f8fafc; font-size: 11.5px; font-weight: 500; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
+    .cat-badge { background: #fef3c7; color: #92400e; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
+    .tag-badge { background: var(--primary-light); color: var(--primary); font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
+    .countdown { font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; max-width: 100%; }
     .cd-urgent { background: var(--urgent-bg); color: var(--urgent); }
     .cd-soon   { background: var(--soon-bg); color: var(--soon); }
     .cd-ok     { background: var(--ok-bg); color: var(--ok); }
     .cd-upcoming { background: #f1f5f9; color: #475569; }
-    .card-title { font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 6px; line-height: 1.4; }
-    .card-summary { font-size: 13px; color: #475569; margin-bottom: 10px; }
-    .info-list { list-style: none; border-top: 1px dashed var(--border); padding-top: 8px; font-size: 13px; display: flex; flex-direction: column; gap: 5px; }
-    .info-list li { display: flex; align-items: flex-start; gap: 6px; }
+    .card-title { font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 6px; line-height: 1.4; overflow-wrap: anywhere; word-break: break-word; }
+    .card-summary { font-size: 13px; color: #475569; margin-bottom: 10px; overflow-wrap: anywhere; word-break: break-word; }
+    .info-list { list-style: none; border-top: 1px dashed var(--border); padding-top: 8px; font-size: 13px; display: flex; flex-direction: column; gap: 5px; min-width: 0; max-width: 100%; }
+    .info-list li { display: flex; align-items: flex-start; gap: 6px; min-width: 0; max-width: 100%; }
+    .info-list li > span:last-child,
+    .info-list li > div { min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
     .info-icon { flex-shrink: 0; width: 18px; text-align: center; }
-    .map-link { color: var(--primary); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(37, 99, 235, 0.35); }
+    .map-link { color: var(--primary); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(37, 99, 235, 0.35); overflow-wrap: anywhere; word-break: break-word; }
     .map-link:hover { border-bottom-color: var(--primary); }
     .no-addr-note { color: var(--muted); font-size: 12px; }
-    .age-pill { display: inline-block; background: #fdf4ff; color: #86198f; border: 1px solid #f5d0fe; padding: 1px 7px; border-radius: 5px; font-size: 12px; font-weight: 600; }
+    .age-pill { display: inline-block; background: #fdf4ff; color: #86198f; border: 1px solid #f5d0fe; padding: 1px 7px; border-radius: 5px; font-size: 12px; font-weight: 600; max-width: 100%; overflow-wrap: anywhere; }
     .age-none { color: var(--muted); }
-    .card-footer { margin-top: 10px; padding-top: 8px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); gap: 8px; }
-    .source-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .card-footer { margin-top: 10px; padding-top: 8px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); gap: 8px; min-width: 0; max-width: 100%; }
+    .source-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
     .source-link { color: var(--primary); font-weight: 500; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
     .source-link:hover { text-decoration: underline; }
-    .empty-state { grid-column: 1 / -1; text-align: center; padding: 48px 16px; background: var(--card); border-radius: 12px; color: var(--muted); }
+    .empty-state { grid-column: 1 / -1; text-align: center; padding: 48px 16px; background: var(--card); border-radius: 12px; color: var(--muted); overflow-wrap: anywhere; }
   </style>
 </head>
 <body>

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 03:23",
+  "updated_at": "2026-12-09 06:02",
   "total_count": 71,
   "events": [
     {
@@ -47,7 +47,7 @@
       "source_url": "https://tour.yunlin.gov.tw/mainssl/wdb2/go.php?xmlid=1052977&urlxmlid=1052978"
     },
     {
-      "id": "南投縣_201dd97cac37b140",
+      "id": "南投縣_4aee58992ab9d190",
       "city": "南投縣",
       "township": "草屯鎮",
       "village": null,
@@ -206,18 +206,18 @@
       "source_url": "https://tbocc.cyhg.gov.tw/Default.aspx"
     },
     {
-      "id": "花蓮縣_32de0125dc713319",
+      "id": "花蓮縣_3933ebe5407ee96e",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4376",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4406",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4376 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4406 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -319,9 +319,9 @@
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=47961"
     },
     {
-      "id": "新北市_fd72d4ea5f8d95f7",
+      "id": "新北市_5c9dad08adae4e0a",
       "city": "新北市",
-      "township": "社區",
+      "township": "主題燈區",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行",
@@ -411,12 +411,12 @@
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30"
     },
     {
-      "id": "花蓮縣_75a9ba05f7faf8c5",
+      "id": "花蓮縣_cf3b09bb84c4b218",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12230",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12246",
       "tags": [
         "親子",
         "展覽"
@@ -433,18 +433,18 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15216"
     },
     {
-      "id": "花蓮縣_270aec75558e6cb1",
+      "id": "花蓮縣_8d24ef8e371f0524",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4380",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4394",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4380 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4394 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -568,7 +568,7 @@
       "source_url": "http://www.skmpark.com/NewInfo/InfoIndex?LangCode=zhtw&MenuUUID=6ff6ae65-3fa3-4e3a-a11e-bf43fcb349ae"
     },
     {
-      "id": "台中市_84f24d1f5559673a",
+      "id": "台中市_0f59f57c04552ca1",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -818,7 +818,7 @@
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=55316"
     },
     {
-      "id": "嘉義市_0a6fc1ba381f0c52",
+      "id": "嘉義市_24624c1754725ea4",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -839,7 +839,7 @@
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1"
     },
     {
-      "id": "彰化縣_d8a0392a0bee0e9f",
+      "id": "彰化縣_a27772c584c7672e",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -994,7 +994,7 @@
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10402"
     },
     {
-      "id": "新北市_a9e22fe73726b30a",
+      "id": "新北市_2273ce44916be780",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -1084,7 +1084,7 @@
       "source_url": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店"
     },
     {
-      "id": "台中市_c9008586ecdd4ebe",
+      "id": "台中市_805e1320c23645de",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -1193,7 +1193,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811"
     },
     {
-      "id": "新北市_55366731109895f4",
+      "id": "新北市_b8cbab540bf5f3da",
       "city": "新北市",
       "township": "八里區",
       "village": null,
@@ -1214,7 +1214,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3993"
     },
     {
-      "id": "苗栗縣_c5dd804a919b4158",
+      "id": "苗栗縣_62f050d42288bb0e",
       "city": "苗栗縣",
       "township": "見遊憩區",
       "village": null,
@@ -1235,7 +1235,7 @@
       "source_url": "https://miaolitravel.net/Article.aspx?sNo=04008573"
     },
     {
-      "id": "新北市_de1ecd16ed8c8722",
+      "id": "新北市_ee3ac387d0221e42",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
