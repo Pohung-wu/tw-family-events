@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 03:08",
-  "total_count": 69,
+  "updated_at": "2026-12-09 03:20",
+  "total_count": 71,
   "events": [
     {
       "id": "台北市_0f1326e018abe30d",
@@ -24,6 +24,50 @@
       "recommended_age": null,
       "source_name": "兒童新樂園（樂園動物園）",
       "source_url": "https://www.tcap.taipei"
+    },
+    {
+      "id": "雲林縣_4d12fc3b3da466a6",
+      "city": "雲林縣",
+      "township": "雅軒及鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "北港觀光再添新亮點！武德殿歷史建築修復 2028年打造好食館",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "臺北市 北港觀光再添新亮點！武德殿歷史建築修復 2028年打造好食館 創新聞 創新聞/創小...",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-09",
+      "time_desc": "21:20",
+      "location_name": "雲林縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "慢遊雲林",
+      "source_url": "https://tour.yunlin.gov.tw/mainssl/wdb2/go.php?xmlid=1052977&urlxmlid=1052978"
+    },
+    {
+      "id": "南投縣_201dd97cac37b140",
+      "city": "南投縣",
+      "township": "草屯鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "薰衣草森林南投九九峰園區自法國引進全台唯一的繫留式觀光氦氣球，為目前全球現役營運中升空高度最高的氦氣球。",
+      "tags": [
+        "親子",
+        "購物",
+        "展覽"
+      ],
+      "summary": "Skip to content 九九峰氦氣球樂園 草屯鎮 ・ 📍 遊憩景區 0 grade...",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-11",
+      "time_desc": "09:00",
+      "location_name": "南投縣",
+      "address": "灣南投縣草屯鎮藝術路258號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%81%A3%E5%8D%97%E6%8A%95%E7%B8%A3%E8%8D%89%E5%B1%AF%E9%8E%AE%E8%97%9D%E8%A1%93%E8%B7%AF258%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "南投旅遊網",
+      "source_url": "https://travel.nantou.gov.tw/attractions/%e4%b9%9d%e4%b9%9d%e5%b3%b0%e6%b0%a6%e6%b0%a3%e7%90%83%e6%a8%82%e5%9c%92/"
     },
     {
       "id": "桃園市_5c11aaa05dd7837b",
@@ -162,18 +206,18 @@
       "source_url": "https://tbocc.cyhg.gov.tw/Default.aspx"
     },
     {
-      "id": "花蓮縣_ffbefb96e4fff468",
+      "id": "花蓮縣_8e450f8a17283765",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4370",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4374",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4370 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4374 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -275,7 +319,7 @@
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=47961"
     },
     {
-      "id": "新北市_e2c50d2439d95be9",
+      "id": "新北市_f94bbdce56f82636",
       "city": "新北市",
       "township": "主題燈區",
       "village": null,
@@ -367,12 +411,12 @@
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30"
     },
     {
-      "id": "花蓮縣_d29623e7c277d57c",
+      "id": "花蓮縣_c76f062080ecb4aa",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12222",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12228",
       "tags": [
         "親子",
         "展覽"
@@ -389,18 +433,18 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15216"
     },
     {
-      "id": "花蓮縣_0b9658c5649bba07",
+      "id": "花蓮縣_c1202d418ce83bb0",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4374",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4378",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4374 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4378 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -524,7 +568,7 @@
       "source_url": "http://www.skmpark.com/NewInfo/InfoIndex?LangCode=zhtw&MenuUUID=6ff6ae65-3fa3-4e3a-a11e-bf43fcb349ae"
     },
     {
-      "id": "台中市_29f7c158b58536cb",
+      "id": "台中市_6e274240eaf7c8a1",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -774,7 +818,7 @@
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=55316"
     },
     {
-      "id": "嘉義市_7e4b1be3e6756ed6",
+      "id": "嘉義市_37f60e7ced69ee8a",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -795,7 +839,7 @@
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1"
     },
     {
-      "id": "彰化縣_f2b3c63a70395be0",
+      "id": "彰化縣_7f50319a8c3001f5",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -950,7 +994,7 @@
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10402"
     },
     {
-      "id": "新北市_be1524569d1b1eb5",
+      "id": "新北市_93456ab9ae805686",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -1040,7 +1084,7 @@
       "source_url": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店"
     },
     {
-      "id": "台中市_2dc205de45f6271b",
+      "id": "台中市_c076a75c72ab9a70",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -1149,7 +1193,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811"
     },
     {
-      "id": "新北市_9ac05f89597109ea",
+      "id": "新北市_55366731109895f4",
       "city": "新北市",
       "township": "八里區",
       "village": null,
@@ -1170,7 +1214,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3993"
     },
     {
-      "id": "苗栗縣_444ca8c3e1268683",
+      "id": "苗栗縣_61c88b1610e233b9",
       "city": "苗栗縣",
       "township": "見遊憩區",
       "village": null,
@@ -1191,7 +1235,7 @@
       "source_url": "https://miaolitravel.net/Article.aspx?sNo=04008573"
     },
     {
-      "id": "新北市_26607b7f4c88fad7",
+      "id": "新北市_8004436b7c3b93d0",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
