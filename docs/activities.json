@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 01:13",
+  "updated_at": "2026-12-10 01:26",
   "total_count": 601,
   "events": [
     {
@@ -2136,18 +2136,18 @@
       "source_url": "https://www.kmfa.gov.tw/Exhibition.aspx"
     },
     {
-      "id": "花蓮縣_95082dc1d40fab0e",
+      "id": "花蓮縣_da4b8b231a89c9f3",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4548",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4552",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4548 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4552 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -4154,6 +4154,29 @@
       "recommended_age": null,
       "source_name": "苗栗縣苗北藝文中心（全國藝文）",
       "source_url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo"
+    },
+    {
+      "id": "新北市_5449cca1ff14aa00",
+      "city": "新北市",
+      "township": "主題燈區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行",
+      "tags": [
+        "親子",
+        "市集",
+        "購物"
+      ],
+      "summary": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行 定位點 分享到Facebook ...",
+      "start_date": "2026-11-13",
+      "end_date": "2026-12-27",
+      "time_desc": "17:30至23:00",
+      "location_name": "新北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "新北市觀光旅遊網",
+      "source_url": "https://newtaipei.travel/zh-tw/column/1107"
     },
     {
       "id": "台北市_8fdd26b9a6e6c423",
@@ -8906,12 +8929,12 @@
       "source_url": "https://www.facebook.com/share/p/1BhThkzGAU/"
     },
     {
-      "id": "花蓮縣_73fc4162259ddf62",
+      "id": "花蓮縣_80ab668f75986e63",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12298",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12302",
       "tags": [
         "親子",
         "展覽"
@@ -9470,18 +9493,18 @@
       "source_url": "https://www.ctwm.org.tw/"
     },
     {
-      "id": "花蓮縣_94202d16d205b343",
+      "id": "花蓮縣_b4ee1e79c1d2c4c6",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4434",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4436",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4434 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4436 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -10123,7 +10146,7 @@
       "source_url": "https://www.nine.com.tw/page/activity/index.aspx?kind=32&lang=TW"
     },
     {
-      "id": "台中市_ad24d2edaf7a6c0a",
+      "id": "台中市_17855ec446edde38",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -11645,7 +11668,7 @@
       "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOQV6P"
     },
     {
-      "id": "台中市_bcdfd0fcfaf11c05",
+      "id": "台中市_9d6d7c6d353cae2d",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -11667,30 +11690,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000602/"
     },
     {
-      "id": "高雄市_11a0018f6a069de0",
-      "city": "高雄市",
-      "township": "三民區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "【國立科學工藝博物館（科工館）】多功能大銀幕電影院",
-      "tags": [
-        "展覽",
-        "親子",
-        "購物"
-      ],
-      "summary": "多功能大銀幕電影院 最新影片 概況簡介 票價資訊 放映場次 跳到主要內容 Menu 訊息公...",
-      "start_date": "2026-07-01",
-      "end_date": "2027-02-28",
-      "time_desc": "上午10時",
-      "location_name": "國立科學工藝博物館（科工館）",
-      "address": "高雄市三民區九如一路720號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E4%B9%9D%E5%A6%82%E4%B8%80%E8%B7%AF720%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立科學工藝博物館（科工館）（特展）",
-      "source_url": "https://www.nstm.gov.tw/Reference/BigScreenMovie"
-    },
-    {
-      "id": "嘉義市_3dfd6f12dd152981",
+      "id": "嘉義市_272c1ed0f1015af4",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -11711,7 +11711,7 @@
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1"
     },
     {
-      "id": "彰化縣_f854e28bd3dc699a",
+      "id": "彰化縣_b4fcb995f7d76f9f",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -11732,7 +11732,7 @@
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5446&chk=e6980673-980f-4c97-a571-8edffd362c15&l=TW"
     },
     {
-      "id": "彰化縣_df782c057b6d422a",
+      "id": "彰化縣_93f51be4842c87b7",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -11908,7 +11908,7 @@
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10410"
     },
     {
-      "id": "新北市_a32d5d6ad344c76a",
+      "id": "新北市_6a182acdf8c50222",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -11930,7 +11930,7 @@
       "source_url": "https://www.ntl.edu.tw/wSite/ct?xItem=41580&ctNode=3195&mp=1"
     },
     {
-      "id": "台中市_3864c96bb7f29914",
+      "id": "台中市_af38e149f05002da",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -11976,7 +11976,7 @@
       "source_url": "https://www.leofoovillage.com.tw/Infos/News/2026-2027-year-end-party"
     },
     {
-      "id": "台中市_f61d0d598935d7d8",
+      "id": "台中市_70314b02c04042c0",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -11998,7 +11998,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000611/"
     },
     {
-      "id": "台中市_e0fe8cc40f239d41",
+      "id": "台中市_6a0f212f915f2c05",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12112,7 +12112,7 @@
       "source_url": "https://www.huashan1914.com/exhibition/2026 GAMFORCE"
     },
     {
-      "id": "台中市_ce4ef8737041b64a",
+      "id": "台中市_c611fff635b575de",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12157,6 +12157,28 @@
       "source_url": "https://www.huashan1914.com/exhibition/Garmin Playground"
     },
     {
+      "id": "苗栗縣_dcf45206f60f9154",
+      "city": "苗栗縣",
+      "township": "年公館鄉",
+      "village": null,
+      "venue_category": "圖書館",
+      "title": "閱讀環境與設備升級",
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "summary": "::: 現在位置 ： 首頁 > 書香苗栗 > 閱讀環境與設備升級 共 6 筆資料第 1/1...",
+      "start_date": "2026-11-14",
+      "end_date": "2027-04-13",
+      "time_desc": "",
+      "location_name": "年公館鄉立圖書館",
+      "address": null,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%20%E5%B9%B4%E5%85%AC%E9%A4%A8%E9%84%89%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8",
+      "recommended_age": "嬰幼兒",
+      "source_name": "苗栗縣立圖書館（總館及18鄉鎮市圖書館）",
+      "source_url": "https://lib.miaoli.gov.tw/wSite/lp?ctNode=314&mp=1&idPath=216_220_314"
+    },
+    {
       "id": "新北市_4eb26274fa5c6b8b",
       "city": "新北市",
       "township": "八里區",
@@ -12199,7 +12221,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811"
     },
     {
-      "id": "台中市_6e575c82f031a391",
+      "id": "台中市_72ddcb36f9cb00cf",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12221,7 +12243,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000605/"
     },
     {
-      "id": "新北市_9f0f96851a254fae",
+      "id": "新北市_43069dc5d4eaa129",
       "city": "新北市",
       "township": "八里區",
       "village": null,
@@ -12240,28 +12262,6 @@
       "recommended_age": null,
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3993"
-    },
-    {
-      "id": "台南市_529293fe95de76d3",
-      "city": "台南市",
-      "township": "藝術進區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "活動行事曆",
-      "tags": [
-        "購物",
-        "節慶"
-      ],
-      "summary": "::: 首頁 活動 活動行事曆 活動行事曆 台南重點年度活動 1-3月 4-6月 7-9月...",
-      "start_date": "2027-03-04",
-      "end_date": "2027-06-07",
-      "time_desc": "",
-      "location_name": "台南市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "台南旅遊網",
-      "source_url": "https://www.twtainan.net/zh-tw/event/touristcalendar/"
     },
     {
       "id": "台北市_a47866645d5705e1",
@@ -12448,7 +12448,7 @@
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a"
     },
     {
-      "id": "苗栗縣_26efde8899bfe21b",
+      "id": "苗栗縣_9f6683a649a0e180",
       "city": "苗栗縣",
       "township": "見遊憩區",
       "village": null,
@@ -12492,7 +12492,7 @@
       "source_url": "https://south.npm.gov.tw/Visit/Traffic/Drive.htm"
     },
     {
-      "id": "新北市_efa65e4ac2f86eb4",
+      "id": "新北市_f0038c401b679443",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
