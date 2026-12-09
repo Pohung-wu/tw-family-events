@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """
 清洗層：全免費 LLM 結構化萃取 + 本地規則日期、行政區（縣市/鄉鎮市區/村里）與場館圖書館門牌整合
-v11 修復重點：
-- 加入 JSON 回傳型別正規化 (_normalize_parsed_obj)：當 Gemini 回傳 list ([{...}]) 或非 dict 時自動解包，徹底解決 AttributeError: 'list' object has no attribute 'get'
-- 同時防護快取內既有非 dict 資料，自動重新解析並覆寫快取
+v12 修復重點：
+- 修復跨年日期解析（支援 11/28-2027/1/3 混搭格式，及無年份跨年區間結束日自動 +1 年）
+- 無門牌地址時維持 address=None 防幻覺，但自動以「縣市+場館地標」生成 map_url 方便手機導航
+- 升級快取版本鍵值為 tw_v12_crossyear_fix，換上新 API Key 後自動重算
 """
 import datetime
 import hashlib
@@ -31,14 +32,14 @@ SYSTEM_PROMPT = f"""你是一個嚴謹的台灣旅遊與親子活動資料結構
 6. village：活動所在的「村、里」（例如「上山村」、「文林村」、「東平里」）。只有原文或地址明確出現村里名稱時才填入，否則一律回傳 null。
 7. location_name：活動場地或圖書館分館名稱（例如「芎林鄉立圖書館」、「六福村主題遊樂園」）。
 8. address（極度嚴格）：
-   - 若輸入資料已提供 preset_address，請直接使用該地址；否則只有當原文明確出現「具體門牌地址（必須包含路/街/大道/段/巷/弄 以及 號）」時才填入。
-   - 若只有地標名稱、無門牌號碼，一律回傳 null！嚴禁自行補齊或猜測門牌。
+  - 若輸入資料已提供 preset_address，請直接使用該地址；否則只有當原文明確出現「具體門牌地址（必須包含路/街/大道/段/巷/弄 以及 號）」時才填入。
+  - 若只有地標名稱、無門牌號碼，一律回傳 null！嚴禁自行補齊或猜測門牌。
 9. recommended_age（極度嚴格）：
-   - 只有當原始資料明確出現歲數（如「0-3歲」、「3-12歲」、「12歲以下免費」、「6歲以上」）、學齡（如「幼幼班」、「國小學童」、「學齡前」、「嬰幼兒」）或明確年齡/身高限制時才填入。
-   - 若原文完全沒有提及年齡限制，一律回傳 null！
+  - 只有當原始資料明確出現歲數（如「0-3歲」、「3-12歲」、「12歲以下免費」、「6歲以上」）、學齡（如「幼幼班」、「國小學童」、「學齡前」、「嬰幼兒」）或明確年齡/身高限制時才填入。
+  - 若原文完全沒有提及年齡限制，一律回傳 null！
 10. audit_evidence：
-   - address_snippet：摘錄原文中提到地點、分館、鄉鎮村里與地址的完整句子。
-   - age_snippet：摘錄原文中提到年齡限制的完整句子；若無則填 "原文未提及年齡限制"。
+  - address_snippet：摘錄原文中提到地點、分館、鄉鎮村里與地址的完整句子。
+  - age_snippet：摘錄原文中提到年齡限制的完整句子；若無則填 "原文未提及年齡限制"。
 
 請只輸出合法的單一 JSON 物件，不要包含 Markdown 標記或額外文字。"""
 
@@ -56,7 +57,7 @@ def _normalize_parsed_obj(obj) -> Optional[Dict]:
 
 def _compute_hash(raw_item: Dict) -> str:
     payload = json.dumps({
-        "v": "tw_v11_lib_fix",
+        "v": "tw_v12_crossyear_fix",
         "city": raw_item.get("city"),
         "title": raw_item.get("raw_title"),
         "desc": raw_item.get("raw_description"),
@@ -80,7 +81,9 @@ def load_cache() -> Dict[str, Dict]:
 
 
 def save_cache(cache: Dict[str, Dict]) -> None:
-    os.makedirs(os.path.dirname(CACHE_FILE), exist_ok=True)
+    out_dir = os.path.dirname(CACHE_FILE)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
     with open(CACHE_FILE, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=2)
 
@@ -157,27 +160,58 @@ def _call_ollama(user_prompt: str) -> Dict:
 
 
 def _extract_dates_from_text(full_text: str):
+    today = datetime.date.today()
+
+    # 1. 優先處理「無年份起日 ~ 有年份迄日」的跨年混搭格式，例如 11/28-2027/1/3
+    m_mix = re.search(
+        r"(?<!\d)(\d{1,2})\s*[/月]\s*(\d{1,2})日?\s*[~～至\-–—]+\s*(202\d)\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})日?",
+        full_text
+    )
+    if m_mix:
+        sm, sd, ey, em, ed = map(int, m_mix.groups())
+        if 1 <= sm <= 12 and 1 <= sd <= 31 and 1 <= em <= 12 and 1 <= ed <= 31:
+            sy = ey - 1 if sm > em else ey
+            return f"{sy}-{sm:02d}-{sd:02d}", f"{ey}-{em:02d}-{ed:02d}"
+
+    # 2. 標準西元年月日
     norm_dates = []
     for y, m, d in re.findall(r"(202\d)\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})日?", full_text):
         if 1 <= int(m) <= 12 and 1 <= int(d) <= 31:
             norm_dates.append(f"{y}-{int(m):02d}-{int(d):02d}")
 
+    # 3. 民國年月日
     if not norm_dates:
         for ry, m, d in re.findall(r"(11[4-9])\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})日?", full_text):
             if 1 <= int(m) <= 12 and 1 <= int(d) <= 31:
                 norm_dates.append(f"{int(ry)+1911}-{int(m):02d}-{int(d):02d}")
 
-    if not norm_dates:
-        today = datetime.date.today()
-        for m, d in re.findall(r"(?<!\d)(\d{1,2})\s*[/月]\s*(\d{1,2})日?", full_text):
-            if 1 <= int(m) <= 12 and 1 <= int(d) <= 31:
-                yr = today.year + (1 if int(m) < today.month - 2 else 0)
-                norm_dates.append(f"{yr}-{int(m):02d}-{int(d):02d}")
+    if norm_dates:
+        norm_dates.sort()
+        return norm_dates[0], norm_dates[-1]
 
-    if not norm_dates:
+    # 4. 無年份區間（如 11/28-1/3 或 12/5-12/31）
+    m_range = re.search(
+        r"(?<!\d)(\d{1,2})\s*[/月]\s*(\d{1,2})日?\s*[~～至\-–—]+\s*(\d{1,2})\s*[/月]\s*(\d{1,2})日?",
+        full_text
+    )
+    if m_range:
+        sm, sd, em, ed = map(int, m_range.groups())
+        if 1 <= sm <= 12 and 1 <= sd <= 31 and 1 <= em <= 12 and 1 <= ed <= 31:
+            sy = today.year + (1 if sm < today.month - 2 else 0)
+            ey = sy + 1 if (em < sm or (em == sm and ed < sd)) else sy
+            return f"{sy}-{sm:02d}-{sd:02d}", f"{ey}-{em:02d}-{ed:02d}"
+
+    # 5. 無年份單一日期
+    single_dates = []
+    for m, d in re.findall(r"(?<!\d)(\d{1,2})\s*[/月]\s*(\d{1,2})日?", full_text):
+        if 1 <= int(m) <= 12 and 1 <= int(d) <= 31:
+            yr = today.year + (1 if int(m) < today.month - 2 else 0)
+            single_dates.append(f"{yr}-{int(m):02d}-{int(d):02d}")
+
+    if not single_dates:
         return None, None
-    norm_dates.sort()
-    return norm_dates[0], norm_dates[-1]
+    single_dates.sort()
+    return single_dates[0], single_dates[-1]
 
 
 def _extract_time_slot(full_text: str):
@@ -233,7 +267,7 @@ def _rule_based_fallback(raw_item: Dict) -> Dict:
         tags.append("購物")
     if any(k in full_text for k in ["展覽", "特展", "書展", "美術館", "博物館"]) and "展覽" not in tags:
         tags.append("展覽")
-    if any(k in full_text for k in ["燈會", "嘉年華", "祭", "節", "跨年", "花季"]) and "節慶" not in tags:
+    if any(k in full_text for k in ["燈會", "嘉年華", "祭", "節", "跨年", "花季", "聖誕", "耶誕"]) and "節慶" not in tags:
         tags.append("節慶")
     if not tags:
         tags.append("戶外")
@@ -333,9 +367,11 @@ def extract_structured_events(raw_events: List[Dict]) -> List[Dict]:
             village = village or fb_v
 
         addr = parsed.get("address") or raw.get("preset_address")
+        loc_name = parsed.get("location_name") or raw.get("preset_location") or raw["city"]
+        map_query = addr if addr else (f"{raw['city']} {loc_name}" if loc_name != raw["city"] else None)
         map_url = (
-            f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(addr)}"
-            if addr else None
+            f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(map_query)}"
+            if map_query else None
         )
 
         merged_tags = []
@@ -360,7 +396,7 @@ def extract_structured_events(raw_events: List[Dict]) -> List[Dict]:
             "start_date": parsed.get("start_date"),
             "end_date": parsed.get("end_date"),
             "time_desc": parsed.get("time_desc") or "",
-            "location_name": parsed.get("location_name") or raw.get("preset_location") or raw["city"],
+            "location_name": loc_name,
             "address": addr,
             "map_url": map_url,
             "recommended_age": parsed.get("recommended_age"),

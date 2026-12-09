@@ -409,34 +409,56 @@
         .filter(ev => ev._cd && !ev._cd.expired);
     }
 
+    // 嚴格 AND 交集輔助函式：忽略指定維度（'category' | 'city' | 'township' | 'tag'），套用其餘所有條件
+    function filterByCrossConditions(activeEvents, ignoreDim) {
+      const kw = keyword.trim().toLowerCase();
+      return activeEvents.filter(ev => {
+        const cat = ev.venue_category || "縣市官方觀光";
+        if (ignoreDim !== "category" && selectedCategory !== "全部場域" && cat !== selectedCategory) return false;
+        if (ignoreDim !== "city" && selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
+        if (ignoreDim !== "township" && ignoreDim !== "city" && selectedCity !== "全部縣市" && selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
+        if (ignoreDim !== "tag" && selectedTag !== "全部類型") {
+          if (!(ev.tags || []).includes(selectedTag)) return false;
+        }
+        if (kw) {
+          const hay = `${ev.title} ${ev.summary} ${ev.location_name} ${ev.address || ""} ${ev.city} ${ev.township || ""} ${ev.village || ""} ${cat}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+    }
+
     function renderFilterChips() {
       const activeEvents = getActiveEvents();
 
+      // 1. 場域類型計數（套用：搜尋字 + 縣市 + 鄉鎮 + 活動類型）
+      const baseForCat = filterByCrossConditions(activeEvents, "category");
       const catCountMap = {};
-      activeEvents.forEach(ev => {
+      baseForCat.forEach(ev => {
         const cat = ev.venue_category || "縣市官方觀光";
         catCountMap[cat] = (catCountMap[cat] || 0) + 1;
       });
 
+      if (selectedCategory !== "全部場域" && !(catCountMap[selectedCategory] > 0)) {
+        selectedCategory = "全部場域";
+      }
+
       const visibleCats = ALL_CATEGORIES.filter(c => c === "全部場域" || (catCountMap[c] || 0) > 0);
       const catSelect = document.getElementById("categorySelect");
       catSelect.innerHTML = visibleCats.map(cat => {
-        const cnt = cat === "全部場域" ? activeEvents.length : (catCountMap[cat] || 0);
+        const cnt = cat === "全部場域" ? baseForCat.length : (catCountMap[cat] || 0);
         return `<option value="${escapeHtml(cat)}">${escapeHtml(cat)}（${cnt}）</option>`;
       }).join("");
       catSelect.value = selectedCategory;
 
-      const eventsByCat = activeEvents.filter(ev => {
-        const cat = ev.venue_category || "縣市官方觀光";
-        return selectedCategory === "全部場域" || cat === selectedCategory;
-      });
-
+      // 2. 縣市區域計數（套用：搜尋字 + 場域類型 + 活動類型）
+      const baseForCity = filterByCrossConditions(activeEvents, "city");
       const cityCountMap = {};
-      eventsByCat.forEach(ev => {
+      baseForCity.forEach(ev => {
         cityCountMap[ev.city] = (cityCountMap[ev.city] || 0) + 1;
       });
 
-      if (selectedCity !== "全部縣市" && !cityCountMap[selectedCity]) {
+      if (selectedCity !== "全部縣市" && !(cityCountMap[selectedCity] > 0)) {
         selectedCity = "全部縣市";
         selectedTownship = "全部鄉鎮";
       }
@@ -444,17 +466,18 @@
       const visibleCities = ALL_CITIES.filter(city => city === "全部縣市" || (cityCountMap[city] || 0) > 0);
       const citySelect = document.getElementById("citySelect");
       citySelect.innerHTML = visibleCities.map(city => {
-        const cnt = city === "全部縣市" ? eventsByCat.length : (cityCountMap[city] || 0);
+        const cnt = city === "全部縣市" ? baseForCity.length : (cityCountMap[city] || 0);
         return `<option value="${escapeHtml(city)}">${escapeHtml(city)}（${cnt}）</option>`;
       }).join("");
       citySelect.value = selectedCity;
 
+      // 2.5 鄉鎮市區計數（套用：搜尋字 + 場域類型 + 已選縣市 + 活動類型）
       const townshipBox = document.getElementById("townshipBox");
       const townshipSelect = document.getElementById("townshipSelect");
       if (selectedCity !== "全部縣市") {
-        const cityEvents = eventsByCat.filter(ev => ev.city === selectedCity);
+        const baseForTown = filterByCrossConditions(activeEvents, "township");
         const townCountMap = {};
-        cityEvents.forEach(ev => {
+        baseForTown.forEach(ev => {
           if (ev.township) townCountMap[ev.township] = (townCountMap[ev.township] || 0) + 1;
         });
         const towns = Object.keys(townCountMap);
@@ -465,7 +488,7 @@
           townshipBox.classList.add("visible");
           const townOptions = ["全部鄉鎮", ...towns];
           townshipSelect.innerHTML = townOptions.map(tw => {
-            const cnt = tw === "全部鄉鎮" ? cityEvents.length : townCountMap[tw];
+            const cnt = tw === "全部鄉鎮" ? baseForTown.length : townCountMap[tw];
             return `<option value="${escapeHtml(tw)}">${escapeHtml(tw)}（${cnt}）</option>`;
           }).join("");
           townshipSelect.value = selectedTownship;
@@ -478,14 +501,10 @@
         townshipBox.classList.remove("visible");
       }
 
-      const eventsByRegion = eventsByCat.filter(ev => {
-        if (selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
-        if (selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
-        return true;
-      });
-
+      // 3. 活動類型計數（套用：搜尋字 + 場域類型 + 縣市 + 鄉鎮）
+      const baseForTag = filterByCrossConditions(activeEvents, "tag");
       const tagCountMap = {};
-      eventsByRegion.forEach(ev => {
+      baseForTag.forEach(ev => {
         (ev.tags || []).forEach(t => {
           tagCountMap[t] = (tagCountMap[t] || 0) + 1;
         });
@@ -497,10 +516,10 @@
 
       const visibleTags = ALL_TAGS.filter(t => (tagCountMap[t] || 0) > 0);
       const tagSelect = document.getElementById("tagSelect");
-      const tagOptions = ["全部類型", ...(visibleTags.length > 0 ? visibleTags : ALL_TAGS)];
+      const tagOptions = ["全部類型", ...visibleTags];
       tagSelect.innerHTML = tagOptions.map(tag => {
         if (tag === "全部類型") {
-          return `<option value="全部類型">全部類型（${eventsByRegion.length}）</option>`;
+          return `<option value="全部類型">全部類型（${baseForTag.length}）</option>`;
         }
         const cnt = tagCountMap[tag] || 0;
         return `<option value="${escapeHtml(tag)}">${escapeHtml(tag)}（${cnt}）</option>`;
@@ -535,23 +554,7 @@
 
     function renderCards() {
       const container = document.getElementById("cardsContainer");
-      const kw = keyword.trim().toLowerCase();
-
-      const filtered = getActiveEvents().filter(ev => {
-        const cat = ev.venue_category || "縣市官方觀光";
-        if (selectedCategory !== "全部場域" && cat !== selectedCategory) return false;
-        if (selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
-        if (selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
-        if (selectedTag !== "全部類型") {
-          const hasTag = (ev.tags || []).includes(selectedTag);
-          if (!hasTag) return false;
-        }
-        if (kw) {
-          const hay = `${ev.title} ${ev.summary} ${ev.location_name} ${ev.address || ""} ${ev.city} ${ev.township || ""} ${ev.village || ""} ${cat}`.toLowerCase();
-          if (!hay.includes(kw)) return false;
-        }
-        return true;
-      });
+      const filtered = filterByCrossConditions(getActiveEvents(), null);
 
       document.getElementById("resultCount").textContent = `顯示 ${filtered.length} 筆進行中／即將登場活動`;
 
@@ -640,7 +643,6 @@
 
       document.getElementById("categorySelect").addEventListener("change", e => {
         selectedCategory = e.target.value;
-        selectedTownship = "全部鄉鎮";
         renderFilterChips();
         renderCards();
       });
@@ -666,6 +668,7 @@
 
       document.getElementById("searchInput").addEventListener("input", e => {
         keyword = e.target.value;
+        renderFilterChips();
         renderCards();
       });
 
@@ -684,7 +687,7 @@
         const resp = await fetch("./activities.json?t=" + Date.now());
         const data = await resp.json();
         rawEvents = data.events || [];
-        document.getElementById("updatedAt").textContent = `資料更新：${data.updated_at || "剛剛"}`;
+        document.getElementById("updatedAt").textContent = `資料更新：${data.generated_at || data.updated_at || "剛剛"}`;
         renderFilterChips();
         renderCards();
       } catch (err) {

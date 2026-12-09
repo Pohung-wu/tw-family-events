@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 全台 22 縣市＋鄉鎮村里＋行政標案攔截版）
+自我驗證閘門（Validation Gate - 全台 22 縣市＋知名場館地址補全＋行政標案精準攔截版）
 """
 import datetime
 import json
 import os
 import re
+import urllib.parse
 from typing import Dict, List, Tuple
 from config import OUTPUT_JSON, CITY_ORDER
 
@@ -14,8 +15,43 @@ STRICT_ADDRESS_REGEX = re.compile(
 )
 
 ADMIN_NOISE_REGEX = re.compile(
-    r"(?:BOT|招商|說明會|公聽會|招標|決標|採購|標租|促參|委外|評選|開標|流標|廢標|徵才|人事|政令|預算|決算)"
+    r"(?:BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書)"
 )
+
+# 全台常見親子場館／百貨／公園地標門牌補全表（當官網未寫門牌時自動補齊）
+KNOWN_VENUE_ADDRESSES = {
+    "六福村": "新竹縣關西鎮仁安里拱子溝60號",
+    "小叮噹科學主題樂園": "新竹縣新豐鄉康和路199號",
+    "綠世界": "新竹縣北埔鄉大湖村7鄰20號",
+    "遠東巨城": "新竹市東區中央路229號",
+    "Big City": "新竹市東區中央路229號",
+    "遠東百貨竹北": "新竹縣竹北市莊敬北路18號",
+    "遠百竹北": "新竹縣竹北市莊敬北路18號",
+    "新竹縣政府文化局": "新竹縣竹北市縣政九路146號",
+    "新瓦屋": "新竹縣竹北市文興路一段123號",
+    "新竹市立動物園": "新竹市東區食品路66號",
+    "新竹水道取水口展示館": "新竹市東區東勢街4號",
+    "青草湖": "新竹市東區明湖路775巷",
+    "南寮漁港": "新竹市北區南寮街261號",
+    "新竹漁港": "新竹市北區南寮街261號",
+    "臺北市立動物園": "台北市文山區新光路二段30號",
+    "兒童新樂園": "台北市士林區承德路五段55號",
+    "科教館": "台北市士林區士商路189號",
+    "華山1914": "台北市中正區八德路一段1號",
+    "松山文創園區": "台北市信義區光復南路133號",
+    "Xpark": "桃園市中壢區春德路105號",
+    "華泰名品城": "桃園市中壢區春德路189號",
+    "小人國": "桃園市龍潭區高原路891號",
+    "麗寶樂園": "台中市后里區福容路8號",
+    "科博館": "台中市北區館前路1號",
+    "自然科學博物館": "台中市北區館前路1號",
+    "奇美博物館": "台南市仁德區文華路二段66號",
+    "駁二": "高雄市鹽埕區大勇路1號",
+    "衛武營": "高雄市鳳山區三多一路1號",
+    "科工館": "高雄市三民區九如一路720號",
+    "海生館": "屏東縣車城鄉後灣路2號",
+    "遠雄海洋公園": "花蓮縣壽豐鄉鹽寮村福德189號",
+}
 
 
 def is_valid_strict_address(addr: str) -> bool:
@@ -27,11 +63,36 @@ def is_valid_strict_address(addr: str) -> bool:
     return bool(STRICT_ADDRESS_REGEX.search(addr))
 
 
+def _enrich_known_address(ev: Dict) -> None:
+    """若缺門牌地址，嘗試從知名場館字典自動補齊；無門牌時仍保留場館地圖搜尋連結"""
+    raw_addr = ev.get("address")
+    if raw_addr and is_valid_strict_address(raw_addr):
+        if not ev.get("map_url"):
+            ev["map_url"] = f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(raw_addr)}"
+        return
+
+    haystack = f"{ev.get('location_name', '')} {ev.get('title', '')}"
+    for venue_key, fixed_addr in KNOWN_VENUE_ADDRESSES.items():
+        if venue_key in haystack:
+            ev["address"] = fixed_addr
+            ev["map_url"] = f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(fixed_addr)}"
+            return
+
+    ev["address"] = None
+    loc_name = (ev.get("location_name") or "").strip()
+    city = (ev.get("city") or "").strip()
+    if loc_name and loc_name != city:
+        query = f"{city} {loc_name}".strip()
+        ev["map_url"] = f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(query)}"
+    else:
+        ev["map_url"] = None
+
+
 def _parse_date(date_str: str):
     if not date_str:
         return None
     try:
-        return datetime.date.fromisoformat(date_str[:10])
+        return datetime.date.fromisoformat(str(date_str)[:10])
     except ValueError:
         return None
 
@@ -66,7 +127,6 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
     seen_keys = set()
 
     for ev in new_events:
-        # 雙重攔截政府 BOT / 招商 / 說明會 / 招標等非旅遊活動公告
         if ADMIN_NOISE_REGEX.search(f"{ev.get('title', '')} {ev.get('summary', '')}"):
             audit_metrics["dropped_admin_noise"] += 1
             continue
@@ -82,14 +142,13 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
             audit_metrics["dropped_expired"] += 1
             continue
 
-        raw_addr = ev.get("address")
-        if raw_addr and not is_valid_strict_address(raw_addr):
+        orig_addr = ev.get("address")
+        _enrich_known_address(ev)
+        if orig_addr and ev.get("address") is None:
             audit_metrics["stripped_fake_addresses"].append({
                 "title": ev["title"],
-                "rejected_address": raw_addr
+                "rejected_address": orig_addr
             })
-            ev["address"] = None
-            ev["map_url"] = None
 
         norm_title = re.sub(r"[\W_]+", "", ev["title"])
         dedup_key = f"{ev['city']}_{norm_title}_{s_date.isoformat()}"

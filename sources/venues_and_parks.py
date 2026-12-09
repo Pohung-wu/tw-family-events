@@ -1,19 +1,16 @@
 # -*- coding: utf-8 -*-
 """
-資料源：全台五大類固定實體場館與園區平行採集器
+資料源：全台五大類固定實體場館與園區 ＋ 全國文化藝文活動平行採集器
 涵蓋：
-1. 全台遊樂園、動物園、水族館
+1. 全台遊樂園、動物園、水族館（含六福村 /Events/ 與 /Infos/News/ 雙路徑）
 2. 休閒農場、高山農場、生態牧場
-3. 指標文創園區、大型百貨快閃
+3. 指標文創園區、大型百貨檔期（含巨城、遠百竹北、新竹縣市文化局等）
 4. 全台 8 大 Outlet 購物中心
 5. 科博館、美術館與主流特展
-
-特性：
-- 每個場館均預先綁定精確的「縣市、鄉鎮市區、門牌地址、預設標籤、場域類型」
-- 自動過濾「設施維修、休園保養、常態票價表、徵才招標」等非活動公告
-- 支援 6 執行緒平行採集與系統 curl 防火牆繞過
+6. 文化部全國藝文活動資訊系統多分類接口（涵蓋音樂/戲劇/舞蹈/親子/展覽/電影/綜藝等 9 大分類並逐場展開巡迴場次）
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import datetime
 import re
 import subprocess
 import urllib.parse
@@ -30,16 +27,11 @@ HEADERS = {
     "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
 }
 
-INCLUDE_KEYWORDS = [
-    "活動", "優惠", "慶", "節", "展", "快閃", "市集", "親子", "兒童", "壽星",
-    "免費", "嘉年華", "燈會", "季", "體驗", "導覽", "見面會", "特賣", "週年慶",
-    "限定", "花季", "螢火蟲", "採果", "露營", "煙火", "派對", "主題", "開幕"
-]
-
 EXCLUDE_KEYWORDS = [
     "維修", "保養", "休園", "暫停開放", "票價表", "營業時間", "交通指引",
     "徵才", "招募", "招標", "決標", "採購", "公告欄", "隱私權", "會員條款",
-    "遺失物", "失物招領", "防疫", "地震", "颱風停班", "常見問題", "聯絡我們"
+    "遺失物", "失物招領", "防疫", "地震", "颱風停班", "常見問題", "聯絡我們",
+    "關於我們", "組織架構", "政令宣導", "網站導覽", "雙語詞彙"
 ]
 
 # 場館設定格式：
@@ -52,7 +44,8 @@ VENUES_CATALOG = [
     ("小人國主題樂園", "樂園動物園", "桃園市", "龍潭區", "桃園市龍潭區高原路891號", ["親子", "戶外"], "https://www.wow.com.tw/news/", False, "/news/"),
     ("新竹市立動物園", "樂園動物園", "新竹市", "東區", "新竹市東區食品路66號", ["親子", "戶外"], "https://zoo-info.hccg.gov.tw/news", True, ""),
     ("小叮噹科學主題樂園", "樂園動物園", "新竹縣", "新豐鄉", "新竹縣新豐鄉康和路199號", ["親子", "戶外"], "https://www.ding-dong.com.tw/news", False, ""),
-    ("六福村主題遊樂園", "樂園動物園", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "戶外"], "https://www.leofoovillage.com.tw/News", True, ""),
+    ("六福村主題遊樂園", "樂園動物園", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "戶外", "節慶"], "https://www.leofoovillage.com.tw/Events/", True, "/Events/"),
+    ("六福村主題遊樂園（最新檔期）", "樂園動物園", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "戶外", "節慶"], "https://www.leofoovillage.com.tw/Infos/News/", True, "/Infos/News/"),
     ("尚順育樂世界", "樂園動物園", "苗栗縣", "頭份市", "苗栗縣頭份市育樂街6-6號", ["親子", "室內"], "https://www.ss-plaza.com.tw/news.php", False, ""),
     ("麗寶樂園渡假區", "樂園動物園", "台中市", "后里區", "台中市后里區福容路8號", ["親子", "戶外"], "https://www.lihpaoresort.com/LihpaolandApp/News/List", True, "/News/"),
     ("九族文化村", "樂園動物園", "南投縣", "魚池鄉", "南投縣魚池鄉金天巷45號", ["親子", "戶外"], "https://www.nine.com.tw/page/news/index.aspx", False, ""),
@@ -77,15 +70,18 @@ VENUES_CATALOG = [
     ("新光兆豐休閒農場", "休閒農場", "花蓮縣", "鳳林鎮", "花蓮縣鳳林鎮永福街20號", ["親子", "戶外"], "https://www.skcf.com.tw/news", False, ""),
     ("初鹿牧場", "休閒農場", "台東縣", "卑南鄉", "台東縣卑南鄉明峰村牧場1號", ["親子", "戶外"], "https://www.chuluranch.com.tw/news", False, ""),
 
-    # === 3. 百貨、文創園區類型 ===
+    # === 3. 百貨、文創園區與地方文化館 ===
     ("華山1914文化創意產業園區", "百貨文創", "台北市", "中正區", "台北市中正區八德路一段1號", ["展覽", "市集", "快閃"], "https://www.huashan1914.com/w/huashan1914/exhibition", True, "/exhibition/"),
     ("松山文創園區", "百貨文創", "台北市", "信義區", "台北市信義區光復南路133號", ["展覽", "市集", "快閃"], "https://www.songshanculturalpark.org/exhibition", True, "/exhibition/"),
     ("中原文創園區", "百貨文創", "桃園市", "中壢區", "桃園市中壢區忠仁路33號", ["展覽", "市集", "親子"], "https://cycc.tycg.gov.tw/News.aspx?n=15537&sms=17263", True, "News_Content"),
-    ("Big City 遠東巨城購物中心", "百貨文創", "新竹市", "東區", "新竹市東區中央路229號", ["購物", "快閃", "親子"], "https://www.febigcity.com/events", True, ""),
-    ("遠東百貨竹北店", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市莊敬北路18號", ["購物", "親子", "快閃"], "https://www.feds.com.tw/tw/55/Event", True, ""),
+    ("Big City 遠東巨城購物中心", "百貨文創", "新竹市", "東區", "新竹市東區中央路229號", ["購物", "快閃", "親子", "節慶"], "https://www.febigcity.com/events", True, ""),
+    ("新竹市文化局藝文活動", "百貨文創", "新竹市", "北區", "新竹市北區東大路二段15巷1號", ["藝文", "親子", "展覽"], "https://culture.hccg.gov.tw/ch/home.jsp?id=14&parentpath=0,3", True, "display"),
+    ("遠東百貨竹北店", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市莊敬北路18號", ["購物", "親子", "快閃", "節慶"], "https://www.feds.com.tw/tw/55/Event", True, ""),
+    ("新竹縣政府文化局（演藝廳／新瓦屋）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "市集"], "https://www.hchcc.gov.tw/News.aspx?n=45&sms=9042", True, "News_Content"),
     ("審計新村文創聚落", "百貨文創", "台中市", "西區", "台中市西區民生路368巷", ["市集", "藝文"], "https://www.shenji368.com.tw/news", False, ""),
     ("藍晒圖文創園區", "百貨文創", "台南市", "南區", "台南市南區西門路一段689巷12號", ["市集", "藝文"], "https://bcp.culture.tainan.gov.tw/news", False, ""),
     ("駁二藝術特區", "百貨文創", "高雄市", "鹽埕區", "高雄市鹽埕區大勇路1號", ["展覽", "市集", "藝文"], "https://pier2.org/exhibition/", True, "/exhibition/"),
+    ("衛武營國家藝術文化中心", "百貨文創", "高雄市", "鳳山區", "高雄市鳳山區三多一路1號", ["藝文", "親子", "市集"], "https://www.npac-weiwuying.org/programs", True, "/programs/"),
     ("花蓮文化創意產業園區", "百貨文創", "花蓮縣", "花蓮市", "花蓮縣花蓮市中華路144號", ["展覽", "市集"], "https://www.hualien1913.com.tw/events", False, ""),
 
     # === 4. 全台 8 大 Outlet ===
@@ -109,6 +105,15 @@ VENUES_CATALOG = [
     ("國立科學工藝博物館（科工館）", "特展", "高雄市", "三民區", "高雄市三民區九如一路720號", ["展覽", "親子"], "https://www.nstm.gov.tw/Exhibition/SpecialExhibition.htm", True, ""),
     ("高雄市立美術館（高美館）", "特展", "高雄市", "鼓山區", "高雄市鼓山區美術館路80號", ["展覽", "藝文"], "https://www.kmfa.gov.tw/ExhibitionListC001100.aspx", True, ""),
 ]
+
+CULTURE_TAGS_KEYWORDS = {
+    "親子": ["親子", "兒童", "寶寶", "幼兒", "故事", "繪本", "劇團", "闖關", "體驗", "營隊", "小豬探", "紙風車", "巧虎"],
+    "市集": ["市集", "文創", "攤位", "農夫", "餐車"],
+    "展覽": ["展", "特展", "美術館", "博物館", "裝置", "光影"],
+    "節慶": ["聖誕", "耶誕", "跨年", "燈會", "元宵", "春節", "端午", "中秋", "節", "慶"],
+    "戶外": ["廣場", "公園", "戶外", "草坪", "健行", "路跑", "生態"],
+    "藝文": ["音樂", "劇場", "戲劇", "舞蹈", "講座", "導覽", "演出", "劇"],
+}
 
 
 def _curl_get(url: str, timeout: int = 16, referer: str = "") -> str:
@@ -150,15 +155,44 @@ def _fetch_detail_text(url: str, timeout: int = 12, use_curl: bool = False, refe
         return ""
     try:
         soup = BeautifulSoup(html, "html.parser")
+        alt_notes = []
+        for img in soup.find_all("img", alt=True):
+            alt_txt = re.sub(r"\s+", " ", img.get("alt", "")).strip()
+            if len(alt_txt) >= 6:
+                alt_notes.append(alt_txt)
+
         for tag in soup(["script", "style", "nav", "footer", "header", "aside"]):
             tag.decompose()
         main_block = soup.select_one(
             "main, article, .content, .detail, .news-detail, #content, .editor, .view-content, .page-content, .exhibition-content"
         ) or soup.body
         text = main_block.get_text(" ", strip=True) if main_block else ""
-        return re.sub(r"\s+", " ", text)[:2200]
+        merged = f"{text} {' '.join(alt_notes[:8])}".strip()
+        return re.sub(r"\s+", " ", merged)[:2500]
     except Exception:
         return ""
+
+
+def _extract_anchor_title_and_card(a_tag) -> Tuple[str, str]:
+    """從 <a> 與其外層卡片同時擷取標題與列表摘要，避免純海報圖連結抓不到標題"""
+    title = re.sub(r"\s+", " ", a_tag.get_text(" ", strip=True))
+    if len(title) < 5:
+        title = (a_tag.get("title") or a_tag.get("aria-label") or "").strip()
+    if len(title) < 5:
+        img = a_tag.find("img", alt=True)
+        if img:
+            title = re.sub(r"\s+", " ", img.get("alt", "")).strip()
+
+    card_text = ""
+    parent = a_tag.find_parent(["li", "article", "tr", "div"])
+    if parent:
+        card_text = re.sub(r"\s+", " ", parent.get_text(" ", strip=True))[:450]
+        if len(title) < 5:
+            heading = parent.find(["h1", "h2", "h3", "h4", "strong"])
+            if heading:
+                title = re.sub(r"\s+", " ", heading.get_text(" ", strip=True))
+
+    return title, card_text
 
 
 def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
@@ -180,31 +214,26 @@ def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
             if href == list_url or urllib.parse.urlparse(href).netloc != base_domain:
                 continue
 
-            title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
-            if not title:
-                title = (a.get("title") or a.get("aria-label") or "").strip()
-
+            title, card_text = _extract_anchor_title_and_card(a)
             if len(title) < 5 or any(x in title for x in EXCLUDE_KEYWORDS):
                 continue
 
-            if hint and hint in href:
-                candidates.append((title, href))
-            elif any(k in title for k in INCLUDE_KEYWORDS):
-                candidates.append((title, href))
+            if not hint or hint in href:
+                candidates.append((title, href, card_text))
 
         items = []
         seen = set()
-        for title, href in candidates:
+        for title, href, card_text in candidates:
             if href in seen:
                 continue
             seen.add(href)
 
             detail_text = _fetch_detail_text(href, timeout=11, use_curl=use_curl, referer=list_url)
-            if len(detail_text) < 35:
+            merged_desc = detail_text if len(detail_text) >= 35 else card_text
+            if len(merged_desc) < 12:
                 continue
 
-            # 避免抓取整頁導覽雜訊而無任何日期資訊的頁面
-            if not re.search(r"(202\d|11[4-9]|\d{1,2}[/月]\d{1,2})", f"{title} {detail_text}"):
+            if not re.search(r"(202\d|11[4-9]|\d{1,2}[/月]\d{1,2})", f"{title} {merged_desc}"):
                 continue
 
             full_title = title if venue_name[:3] in title else f"【{venue_name}】{title}"
@@ -217,7 +246,7 @@ def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
                 "preset_location": venue_name,
                 "preset_tags": default_tags,
                 "raw_title": full_title[:95],
-                "raw_description": detail_text,
+                "raw_description": f"{card_text} {merged_desc}".strip()[:2500],
                 "raw_start_date": "",
                 "raw_end_date": "",
                 "raw_location": venue_name,
@@ -225,7 +254,7 @@ def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
                 "source_url": href,
                 "organizer": venue_name,
             })
-            if len(items) >= 4:
+            if len(items) >= 8:
                 break
 
         return f"{category}_{venue_name}", items, f"OK ({len(items)} 筆)"
@@ -233,8 +262,103 @@ def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
         return f"{category}_{venue_name}", [], f"WARN: {type(e).__name__}"
 
 
+def fetch_moc_culture_opendata() -> Tuple[List[Dict], str]:
+    """
+    串接文化部「全國藝文活動資訊系統」OpenData 多分類接口（音樂/戲劇/舞蹈/親子/獨立音樂/展覽/電影/綜藝/其他），
+    解決 category=all 漏掉戲劇與親子專場的問題，一次補齊全台 22 縣市劇團、演出與特展。
+    """
+    categories = [1, 2, 3, 4, 5, 6, 8, 11, 15]
+    today_str = datetime.date.today().strftime("%Y/%m/%d")
+    raw_records = []
+    seen_uids = set()
+
+    def _fetch_cat(cat_id: int):
+        url = f"https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJ&category={cat_id}"
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=20, verify=False)
+            resp.raise_for_status()
+            data = resp.json()
+            return data if isinstance(data, list) else []
+        except Exception:
+            return []
+
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        for batch in ex.map(_fetch_cat, categories):
+            for rec in batch:
+                uid = rec.get("UID") or f"{rec.get('title')}_{rec.get('startDate')}"
+                if uid not in seen_uids:
+                    seen_uids.add(uid)
+                    raw_records.append(rec)
+
+    items = []
+    for rec in raw_records:
+        title = (rec.get("title") or "").strip()
+        if not title or any(x in title for x in EXCLUDE_KEYWORDS):
+            continue
+
+        show_infos = rec.get("showInfo") or []
+        if not show_infos:
+            continue
+
+        for info in show_infos:
+            start_raw = (info.get("time") or rec.get("startDate") or "")[:10].replace("-", "/")
+            end_raw = (info.get("endTime") or rec.get("endDate") or start_raw)[:10].replace("-", "/")
+            if end_raw and end_raw < today_str:
+                continue
+
+            location = (info.get("location") or "").strip()
+            location_name = (info.get("locationName") or "").strip()
+            full_loc_text = f"{location} {location_name}"
+
+            city_match = re.search(
+                r"(基隆市|臺北市|台北市|新北市|桃園市|新竹市|新竹縣|苗栗縣|臺中市|台中市|彰化縣|南投縣|雲林縣|嘉義市|嘉義縣|臺南市|台南市|高雄市|屏東縣|宜蘭縣|花蓮縣|臺東縣|台東縣|澎湖縣|金門縣|連江縣)",
+                full_loc_text
+            )
+            if not city_match:
+                continue
+            city = city_match.group(1).replace("臺", "台")
+
+            town_match = re.search(r"(?:市|縣)([\u4e00-\u9fa5]{1,3}[鄉鎮市區])", location)
+            township = town_match.group(1) if town_match else ""
+
+            desc = re.sub(r"<[^>]+>", " ", rec.get("descriptionFilterHtml") or rec.get("description") or "")
+            desc = re.sub(r"\s+", " ", desc).strip()
+            combined_text = f"{title} {desc} {location_name}"
+
+            matched_tags = []
+            for tag_name, kws in CULTURE_TAGS_KEYWORDS.items():
+                if any(k in combined_text for k in kws):
+                    matched_tags.append(tag_name)
+            if not matched_tags:
+                matched_tags = ["藝文"]
+
+            venue_cat = "特展" if "展覽" in matched_tags else "百貨文創"
+            source_url = (rec.get("sourceWebPromote") or rec.get("webSales") or "").strip()
+            unit_name = (rec.get("masterUnit") or ["文化部全國藝文網"])[0] if isinstance(rec.get("masterUnit"), list) else "文化部全國藝文網"
+
+            items.append({
+                "source_name": f"{unit_name}（全國藝文）",
+                "venue_category": venue_cat,
+                "city": city,
+                "preset_township": township,
+                "preset_address": location,
+                "preset_location": location_name or location,
+                "preset_tags": matched_tags[:4],
+                "raw_title": title[:95],
+                "raw_description": f"{desc} 場次時間：{info.get('time', '')} ~ {info.get('endTime', '')}".strip()[:2500],
+                "raw_start_date": start_raw.replace("/", "-"),
+                "raw_end_date": end_raw.replace("/", "-"),
+                "raw_location": location_name or location,
+                "raw_address": location,
+                "source_url": source_url,
+                "organizer": unit_name,
+            })
+
+    return items, f"OK ({len(items)} 筆，涵蓋 {len(categories)} 大藝文分類)"
+
+
 def fetch_all_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
-    """6 執行緒平行採集全台遊樂園、動物園、農場、百貨文創、Outlet、特展"""
+    """6 執行緒平行採集全台遊樂園、動物園、農場、百貨文創、Outlet、特展 ＋ 文化部全國藝文 OpenData"""
     all_items = []
     status_log = {}
 
@@ -247,5 +371,10 @@ def fetch_all_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
             if rows:
                 print(f"[OK] {key}: 取得 {len(rows)} 筆")
 
-    print(f"[INFO] 場館園區採集完畢：共掃描 {len(VENUES_CATALOG)} 個據點，取得 {len(all_items)} 筆候選活動")
+    moc_items, moc_status = fetch_moc_culture_opendata()
+    all_items.extend(moc_items)
+    status_log["全國藝文活動OpenData"] = moc_status
+    print(f"[INFO] 文化部全國藝文 OpenData：{moc_status}")
+
+    print(f"[INFO] 場館園區採集完畢：共掃描 {len(VENUES_CATALOG)} 個據點＋全國藝文網，取得 {len(all_items)} 筆候選活動")
     return all_items, status_log
