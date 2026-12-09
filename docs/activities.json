@@ -1,7 +1,28 @@
 {
-  "updated_at": "2026-12-10 02:11",
-  "total_count": 633,
+  "updated_at": "2026-12-10 02:27",
+  "total_count": 594,
   "events": [
+    {
+      "id": "雲林縣_122d1025cd4eae2f",
+      "city": "雲林縣",
+      "township": "雅軒及鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "北港觀光再添新亮點！武德殿歷史建築修復 2028年打造好食館",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "臺北市 北港觀光再添新亮點！武德殿歷史建築修復 2028年打造好食館 創新聞 創新聞/創小...",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-10",
+      "time_desc": "21:20",
+      "location_name": "雲林縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "慢遊雲林",
+      "source_url": "https://tour.yunlin.gov.tw/mainssl/wdb2/go.php?xmlid=1052977&urlxmlid=1052978"
+    },
     {
       "id": "高雄市_bbfc6d16378944cd",
       "city": "高雄市",
@@ -647,12 +668,12 @@
       "source_url": "https://www.huashan1914.com/exhibition/淡水河流域共創"
     },
     {
-      "id": "新竹縣_5369a0f893a02cda",
+      "id": "新竹縣_29b8e6e5baa04ecd",
       "city": "新竹縣",
       "township": "竹北市",
       "village": null,
       "venue_category": "百貨文創",
-      "title": "【新竹縣政府文化局演藝廳（近期節目）】2026/12/12 ~2026/12/12 ◷ 10:30/19:30 演 如果兒童劇團-小豬探3「小露營大驚奇」 表演藝術科 | 發布日期：2026",
+      "title": "【新竹縣政府文化局演藝廳】2026/12/12 ~2026/12/12 ◷ 10:30/19:30 演 如果兒童劇團-小豬探3「小露營大驚奇」 表演藝術科 | 發布日期：2026-09-15",
       "tags": [
         "藝文",
         "親子",
@@ -662,34 +683,11 @@
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
       "time_desc": "10:30",
-      "location_name": "新竹縣政府文化局演藝廳（近期節目）",
+      "location_name": "新竹縣政府文化局演藝廳",
       "address": "新竹縣竹北市縣政九路146號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
       "recommended_age": "5歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（近期節目）（百貨文創）",
-      "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=5ee59a90-3261-4c2d-a0c4-694d562fa2a7"
-    },
-    {
-      "id": "新竹縣_f5ac80c99fc5939e",
-      "city": "新竹縣",
-      "township": "竹北市",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【新竹縣政府文化局演藝廳（檔期預告）】2026/12/12 ~2026/12/12 ◷ 10:30/19:30 演 如果兒童劇團-小豬探3「小露營大驚奇」 表演藝術科 | 發布日期：2026",
-      "tags": [
-        "藝文",
-        "親子",
-        "展覽"
-      ],
-      "summary": "打開漢堡選單 新竹縣政府文化局 關鍵字 大 中 小 ::: 首頁 | 網站導覽 | 相關連...",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "time_desc": "10:30",
-      "location_name": "新竹縣政府文化局演藝廳（檔期預告）",
-      "address": "新竹縣竹北市縣政九路146號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
-      "recommended_age": "5歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（檔期預告）（百貨文創）",
+      "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=5ee59a90-3261-4c2d-a0c4-694d562fa2a7"
     },
     {
@@ -1077,12 +1075,12 @@
       "source_url": "https://www.npac-weiwuying.org/programs/6a792e31d9f99a000814f5d4?lang=zh"
     },
     {
-      "id": "新竹縣_2f1febb671a7dd9e",
+      "id": "新竹縣_c51261d0f699660a",
       "city": "新竹縣",
       "township": "竹北市",
       "village": null,
       "venue_category": "百貨文創",
-      "title": "【新竹縣政府文化局演藝廳（近期節目）】2026/12/13 ~2026/12/13 ◷ 14:30 演 維也納銅管樂團《LIVE》2026臺灣巡演-新竹站 表演藝術科 | 發布日期：2026",
+      "title": "【新竹縣政府文化局演藝廳】2026/12/13 ~2026/12/13 ◷ 14:30 演 維也納銅管樂團《LIVE》2026臺灣巡演-新竹站 表演藝術科 | 發布日期：2026-10-20",
       "tags": [
         "藝文",
         "親子",
@@ -1092,34 +1090,11 @@
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
       "time_desc": "14:30",
-      "location_name": "新竹縣政府文化局演藝廳（近期節目）",
+      "location_name": "新竹縣政府文化局演藝廳",
       "address": "新竹縣竹北市縣政九路146號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
       "recommended_age": "5歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（近期節目）（百貨文創）",
-      "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=00a1e3ae-ddca-48bf-b8f6-d732f8878560"
-    },
-    {
-      "id": "新竹縣_93413cf8157bbe53",
-      "city": "新竹縣",
-      "township": "竹北市",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【新竹縣政府文化局演藝廳（檔期預告）】2026/12/13 ~2026/12/13 ◷ 14:30 演 維也納銅管樂團《LIVE》2026臺灣巡演-新竹站 表演藝術科 | 發布日期：2026",
-      "tags": [
-        "藝文",
-        "親子",
-        "展覽"
-      ],
-      "summary": "打開漢堡選單 新竹縣政府文化局 關鍵字 大 中 小 ::: 首頁 | 網站導覽 | 相關連...",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "time_desc": "14:30",
-      "location_name": "新竹縣政府文化局演藝廳（檔期預告）",
-      "address": "新竹縣竹北市縣政九路146號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
-      "recommended_age": "5歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（檔期預告）（百貨文創）",
+      "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=00a1e3ae-ddca-48bf-b8f6-d732f8878560"
     },
     {
@@ -2274,18 +2249,18 @@
       "source_url": "https://www.kmfa.gov.tw/Exhibition.aspx"
     },
     {
-      "id": "花蓮縣_65dde7164062338f",
+      "id": "花蓮縣_5380d0d262b9179b",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4560",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4562",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4560 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4562 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -2297,12 +2272,12 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15783"
     },
     {
-      "id": "新竹縣_fb951e99ef6ca5e5",
+      "id": "新竹縣_421e4887f918dc51",
       "city": "新竹縣",
       "township": "竹北市",
       "village": null,
       "venue_category": "百貨文創",
-      "title": "【新竹縣政府文化局演藝廳（近期節目）】2026/12/18 ~2026/12/19 ◷ 19:30/15:00 演 面白大丈夫劇團-職男人生3-達成激笑 表演藝術科 | 發布日期：2026-",
+      "title": "【新竹縣政府文化局演藝廳】2026/12/18 ~2026/12/19 ◷ 19:30/15:00 演 面白大丈夫劇團-職男人生3-達成激笑 表演藝術科 | 發布日期：2026-09-16 ",
       "tags": [
         "藝文",
         "親子",
@@ -2312,34 +2287,11 @@
       "start_date": "2026-12-18",
       "end_date": "2026-12-19",
       "time_desc": "19:30",
-      "location_name": "新竹縣政府文化局演藝廳（近期節目）",
+      "location_name": "新竹縣政府文化局演藝廳",
       "address": "新竹縣竹北市縣政九路146號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
       "recommended_age": "12歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（近期節目）（百貨文創）",
-      "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=6d8af5b0-f86f-4a05-8423-3e6e4214c298"
-    },
-    {
-      "id": "新竹縣_77cb0813a3d1c83d",
-      "city": "新竹縣",
-      "township": "竹北市",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【新竹縣政府文化局演藝廳（檔期預告）】2026/12/18 ~2026/12/19 ◷ 19:30/15:00 演 面白大丈夫劇團-職男人生3-達成激笑 表演藝術科 | 發布日期：2026-",
-      "tags": [
-        "藝文",
-        "親子",
-        "展覽"
-      ],
-      "summary": "打開漢堡選單 新竹縣政府文化局 關鍵字 大 中 小 ::: 首頁 | 網站導覽 | 相關連...",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-19",
-      "time_desc": "19:30",
-      "location_name": "新竹縣政府文化局演藝廳（檔期預告）",
-      "address": "新竹縣竹北市縣政九路146號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
-      "recommended_age": "12歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（檔期預告）（百貨文創）",
+      "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=6d8af5b0-f86f-4a05-8423-3e6e4214c298"
     },
     {
@@ -3431,7 +3383,7 @@
       "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4F"
     },
     {
-      "id": "新竹縣_738f0f98ae72afd2",
+      "id": "新竹縣_d6b09610090d382c",
       "city": "新竹縣",
       "township": "竹北市",
       "village": null,
@@ -3446,15 +3398,15 @@
       "start_date": "2026-07-11",
       "end_date": "2026-12-24",
       "time_desc": "23:59",
-      "location_name": "新竹縣政府文化局演藝廳（近期節目）",
+      "location_name": "新竹縣政府文化局演藝廳",
       "address": "新竹縣竹北市縣政九路146號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
       "recommended_age": null,
-      "source_name": "新竹縣政府文化局演藝廳（近期節目）（百貨文創）",
+      "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=0e935906-d6a4-4667-85e1-e26083c51642"
     },
     {
-      "id": "新竹縣_fc96354a193d15d5",
+      "id": "新竹縣_da4bf17ee35be3a9",
       "city": "新竹縣",
       "township": "竹北市",
       "village": null,
@@ -3469,11 +3421,11 @@
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
       "time_desc": "19:30",
-      "location_name": "新竹縣政府文化局演藝廳（近期節目）",
+      "location_name": "新竹縣政府文化局演藝廳",
       "address": "新竹縣竹北市縣政九路146號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
       "recommended_age": "6歲以上",
-      "source_name": "新竹縣政府文化局演藝廳（近期節目）（百貨文創）",
+      "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=4e48d056-7109-46e0-9603-340ab7c681c2"
     },
     {
@@ -4409,7 +4361,7 @@
       "source_url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo"
     },
     {
-      "id": "新北市_9f384f010d528502",
+      "id": "新北市_f29ccd4bcdfded32",
       "city": "新北市",
       "township": "主題燈區",
       "village": null,
@@ -9228,12 +9180,12 @@
       "source_url": "https://www.facebook.com/share/p/1BhThkzGAU/"
     },
     {
-      "id": "花蓮縣_199980249ba57c70",
+      "id": "花蓮縣_8c3b94f35d239de7",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12308",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12310",
       "tags": [
         "親子",
         "展覽"
@@ -9792,18 +9744,18 @@
       "source_url": "https://www.ctwm.org.tw/"
     },
     {
-      "id": "花蓮縣_46ba34fc20d7c756",
+      "id": "花蓮縣_4cc133dfb3d0d623",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4442",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4444",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4442 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4444 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -10399,12 +10351,12 @@
       "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ"
     },
     {
-      "id": "新竹縣_9cdfd6986a496a8f",
+      "id": "新竹縣_56eb718f83827756",
       "city": "新竹縣",
       "township": "關西鎮",
       "village": "仁安里",
       "venue_category": "樂園動物園",
-      "title": "【六福村主題遊樂園（最新檔期）】【現場購票】最新專屬優惠總整理",
+      "title": "【六福村主題遊樂園】【現場購票】最新專屬優惠總整理",
       "tags": [
         "親子",
         "戶外",
@@ -10414,11 +10366,11 @@
       "start_date": "2026-01-01",
       "end_date": "2027-01-03",
       "time_desc": "下午1點",
-      "location_name": "六福村主題遊樂園（最新檔期）",
+      "location_name": "六福村主題遊樂園",
       "address": "新竹縣關西鎮仁安里拱子溝60號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
       "recommended_age": "40歲以上",
-      "source_name": "六福村主題遊樂園（最新檔期）（樂園動物園）",
+      "source_name": "六福村主題遊樂園（樂園動物園）",
       "source_url": "https://www.leofoovillage.com.tw/Infos/News/onsitesales"
     },
     {
@@ -10468,7 +10420,7 @@
       "source_url": "https://www.nine.com.tw/page/activity/index.aspx?kind=32"
     },
     {
-      "id": "新竹縣_34ca2ee08d8d5fc5",
+      "id": "新竹縣_4b72b31370b849cf",
       "city": "新竹縣",
       "township": "關西鎮",
       "village": "仁安里",
@@ -10483,11 +10435,11 @@
       "start_date": "2026-11-28",
       "end_date": "2027-01-03",
       "time_desc": "",
-      "location_name": "六福村主題遊樂園（最新檔期）",
+      "location_name": "六福村主題遊樂園",
       "address": "新竹縣關西鎮仁安里拱子溝60號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
       "recommended_age": null,
-      "source_name": "六福村主題遊樂園（最新檔期）（樂園動物園）",
+      "source_name": "六福村主題遊樂園（樂園動物園）",
       "source_url": "https://www.leofoovillage.com.tw/Infos/News/2026-snoopy-christmas"
     },
     {
@@ -10514,7 +10466,7 @@
       "source_url": "https://www.nine.com.tw/page/activity/index.aspx?kind=32&lang=TW"
     },
     {
-      "id": "台中市_c13bf32870736437",
+      "id": "台中市_a7d3b4f67b3e07ef",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12059,7 +12011,7 @@
       "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOQV6P"
     },
     {
-      "id": "台中市_1d51665093c5cb60",
+      "id": "台中市_bf5a244af1b835ed",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12081,7 +12033,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000602/"
     },
     {
-      "id": "嘉義市_191b69e0cab641a6",
+      "id": "嘉義市_1744e8caf1fb7e75",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -12102,7 +12054,7 @@
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1"
     },
     {
-      "id": "彰化縣_4e7522829b55e531",
+      "id": "彰化縣_4109d24d4b495772",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -12123,7 +12075,7 @@
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5446&chk=e6980673-980f-4c97-a571-8edffd362c15&l=TW"
     },
     {
-      "id": "彰化縣_64f0bca596d127d3",
+      "id": "彰化縣_3889b1a37d10e185",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -12367,7 +12319,7 @@
       "source_url": "https://south.npm.gov.tw/Japanese"
     },
     {
-      "id": "新北市_acd1a04d7455a3f4",
+      "id": "新北市_fa8ec7d4471dd65f",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -12389,7 +12341,7 @@
       "source_url": "https://www.ntl.edu.tw/wSite/ct?xItem=41580&ctNode=3195&mp=1"
     },
     {
-      "id": "台中市_87fc90f90df0d723",
+      "id": "台中市_78755775277b975c",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12412,7 +12364,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000609/"
     },
     {
-      "id": "新竹縣_7b4b31d8deaf4cd3",
+      "id": "新竹縣_6094091f60a6215e",
       "city": "新竹縣",
       "township": "關西鎮",
       "village": "仁安里",
@@ -12427,11 +12379,11 @@
       "start_date": "2026-12-01",
       "end_date": "2027-03-31",
       "time_desc": "",
-      "location_name": "六福村主題遊樂園（最新檔期）",
+      "location_name": "六福村主題遊樂園",
       "address": "新竹縣關西鎮仁安里拱子溝60號",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
       "recommended_age": null,
-      "source_name": "六福村主題遊樂園（最新檔期）（樂園動物園）",
+      "source_name": "六福村主題遊樂園（樂園動物園）",
       "source_url": "https://www.leofoovillage.com.tw/Infos/News/2026-2027-year-end-party"
     },
     {
@@ -12481,7 +12433,7 @@
       "source_url": "https://hsinchu-zhubei-life.tw/a/event-hsinchu-czech-glass-2027"
     },
     {
-      "id": "台中市_dabed50e7a461996",
+      "id": "台中市_5b2c56c01fb1aa3d",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12503,7 +12455,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000611/"
     },
     {
-      "id": "台中市_aaa495a8331bc787",
+      "id": "台中市_cf63c69978197f96",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12548,7 +12500,7 @@
       "source_url": "https://south.npm.gov.tw/Floor.aspx?appname=Floor"
     },
     {
-      "id": "嘉義縣_af442a033c4d461e",
+      "id": "嘉義縣_dda83dc0243adae8",
       "city": "嘉義縣",
       "township": "太保市",
       "village": null,
@@ -12640,7 +12592,7 @@
       "source_url": "https://www.huashan1914.com/exhibition/2026 GAMFORCE"
     },
     {
-      "id": "台中市_53a87c609951f57a",
+      "id": "台中市_2b4d6879f83a36de",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12749,7 +12701,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811"
     },
     {
-      "id": "台中市_6be5fdc89f560d7a",
+      "id": "台中市_291c1c8408fc356a",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -12771,7 +12723,7 @@
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000605/"
     },
     {
-      "id": "新北市_efa6a7fb0aa79c80",
+      "id": "新北市_875553a49ce35e41",
       "city": "新北市",
       "township": "八里區",
       "village": null,
@@ -12881,842 +12833,6 @@
       "recommended_age": null,
       "source_name": "台南旅遊網",
       "source_url": "https://www.twtainan.net/zh-tw/event/touristcalendar/"
-    },
-    {
-      "id": "台北市_a47866645d5705e1",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/757e4366-eb9c-4bf5-b199-c41487afb885"
-    },
-    {
-      "id": "台北市_27e4bf3ab92cfd5e",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】XR 沉浸玩家｜《1874 那一夜：印象派在巴黎》、《生命的紀元》、《消失的法老》VR 沉浸體驗 2026-01-29 - 2027-06-30",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2"
-    },
-    {
-      "id": "台北市_58f9d79bf0541243",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】松菸夜光花園 光影展 THE LUMINOUS GARDEN 2026-01-31 - 2026-12-31",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30"
-    },
-    {
-      "id": "台北市_bfb99b1a3e0d4f2d",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】毛孩藝術生活節 FURever Art Festival : IM”PAW”SIBLE 2026-12-18 - 2026-12-20",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1"
-    },
-    {
-      "id": "台北市_fb819cb9a1d84096",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】High Street Italia Taipei 巧有義思 2026-10-17 - 2027-03-26",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c"
-    },
-    {
-      "id": "台北市_70f69bae01549bf6",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】學美 CONNECTING 2026-11-10 - 2027-02-14",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be"
-    },
-    {
-      "id": "台北市_9bec9ef8596128a4",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "松山文創園區藝術窗框計畫一海潮如息：水、土地與我們 2026-11-06 - 2027-01-03",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5"
-    },
-    {
-      "id": "台北市_a8323958b3f1ff00",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】2026 金點設計展 2026-11-17 - 2027-04-25",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a"
-    },
-    {
-      "id": "台北市_ceb03d80f7b86edd",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】咒術迴戰 快閃店 2026-10-28 - 2026-12-13",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2"
-    },
-    {
-      "id": "台北市_0ea83416891e93c9",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】2026 台灣角川偶像盛典感謝祭 2026-12-11 - 2026-12-14",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/1cfc3b34-109a-476c-923f-b76842bd62fa"
-    },
-    {
-      "id": "台北市_795d713b05365c6d",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION 2026-12-25 - 2027-03-28",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc"
-    },
-    {
-      "id": "台北市_03c534fa5a7df877",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【松山文創園區】THE ZODIAC｜十二生肖展 2026-11-26 - 2027-01-31",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "松山文創園區- 12月展演攻略 2026-12-01 - 2026-12-31 XR 沉浸...",
-      "start_date": "2026-01-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d"
-    },
-    {
-      "id": "苗栗縣_b30e00d5bed62547",
-      "city": "苗栗縣",
-      "township": "見遊憩區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "天氣漸涼 #台灣觀光100亮點 帶大家來趟暖心的苗栗小旅行！",
-      "tags": [
-        "節慶"
-      ],
-      "summary": "天氣漸涼 #台灣觀光100亮點 帶大家來趟暖心的苗栗小旅行！ 發布日期： 2026-12-...",
-      "start_date": "2026-10-29",
-      "end_date": "2027-06-30",
-      "time_desc": "",
-      "location_name": "苗栗縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "苗栗文化觀光旅遊網",
-      "source_url": "https://miaolitravel.net/Article.aspx?sNo=04008573"
-    },
-    {
-      "id": "嘉義縣_941e2994c0436f70",
-      "city": "嘉義縣",
-      "township": "太保市",
-      "village": null,
-      "venue_category": "特展",
-      "title": "【國立故宮博物院（南部院區）】自行開車/大客車",
-      "tags": [
-        "展覽",
-        "藝文",
-        "親子"
-      ],
-      "summary": "自行開車/大客車 跳到主要內容 ::: 首頁 參觀資訊 交通指南 自行開車/大客車 自行開...",
-      "start_date": "2027-07-20",
-      "end_date": "2027-07-20",
-      "time_desc": "",
-      "location_name": "國立故宮博物院（南部院區）",
-      "address": "嘉義縣太保市故宮大道888號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E5%A4%AA%E4%BF%9D%E5%B8%82%E6%95%85%E5%AE%AE%E5%A4%A7%E9%81%93888%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立故宮博物院（南部院區）（特展）",
-      "source_url": "https://south.npm.gov.tw/Visit/Traffic/Drive.htm"
-    },
-    {
-      "id": "新北市_ce798a8bf781501e",
-      "city": "新北市",
-      "township": "中和區",
-      "village": "中安里",
-      "venue_category": "圖書館",
-      "title": "使用無線網路",
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "summary": "::: 友善列印 回上一頁 國立臺灣圖書館無線網路使用管理要點 更新日期:2013/08/...",
-      "start_date": "2027-03-30",
-      "end_date": "2027-08-16",
-      "time_desc": "",
-      "location_name": "國立臺灣圖書館",
-      "address": "新北市中和區中安街85號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%B8%AD%E5%AE%89%E8%A1%9785%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立臺灣圖書館（含親子資料中心）",
-      "source_url": "https://www.ntl.edu.tw/wSite/ct?xItem=7930&ctNode=3233&mp=1"
-    },
-    {
-      "id": "嘉義縣_84349bc68b974e2f",
-      "city": "嘉義縣",
-      "township": "太保市",
-      "village": null,
-      "venue_category": "特展",
-      "title": "【國立故宮博物院（南部院區）】南院興建歷程",
-      "tags": [
-        "展覽",
-        "藝文"
-      ],
-      "summary": "南院興建歷程 跳到主要內容 ::: 首頁 關於我們 南院興建歷程 南院興建歷程 略過字型切...",
-      "start_date": "2026-10-22",
-      "end_date": "2027-08-30",
-      "time_desc": "",
-      "location_name": "國立故宮博物院（南部院區）",
-      "address": "嘉義縣太保市故宮大道888號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E5%A4%AA%E4%BF%9D%E5%B8%82%E6%95%85%E5%AE%AE%E5%A4%A7%E9%81%93888%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立故宮博物院（南部院區）（特展）",
-      "source_url": "https://south.npm.gov.tw/AboutUs/Process.htm"
-    },
-    {
-      "id": "新竹縣_29cd10c720f1a196",
-      "city": "新竹縣",
-      "township": "新豐鄉",
-      "village": null,
-      "venue_category": "樂園動物園",
-      "title": "【小叮噹科學主題樂園】季節限定 Season Limted",
-      "tags": [
-        "親子",
-        "戶外",
-        "快閃"
-      ],
-      "summary": "季節限定 Season Limted 季節限定 Season Limted 首頁 科學主題...",
-      "start_date": "2027-07-01",
-      "end_date": "2027-08-30",
-      "time_desc": "",
-      "location_name": "小叮噹科學主題樂園",
-      "address": "新竹縣新豐鄉康和路199號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "小叮噹科學主題樂園（樂園動物園）",
-      "source_url": "https://www.ding-dong.com.tw/park/Season"
-    },
-    {
-      "id": "新竹縣_2a6a3a3659cc3c8c",
-      "city": "新竹縣",
-      "township": "新豐鄉",
-      "village": null,
-      "venue_category": "樂園動物園",
-      "title": "【小叮噹科學主題樂園】來唷~「住宿券」回娘家!!直升「豪華營地車」",
-      "tags": [
-        "親子",
-        "戶外",
-        "快閃"
-      ],
-      "summary": "來唷~「住宿券」回娘家!!直升「豪華營地車」 首頁 最新消息 來唷~「住宿券」回娘家!!直...",
-      "start_date": "2027-07-01",
-      "end_date": "2027-08-31",
-      "time_desc": "",
-      "location_name": "小叮噹科學主題樂園",
-      "address": "新竹縣新豐鄉康和路199號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "小叮噹科學主題樂園（樂園動物園）",
-      "source_url": "https://www.ding-dong.com.tw/news/2465"
-    },
-    {
-      "id": "嘉義縣_1a8bc0dbcc075d68",
-      "city": "嘉義縣",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "阿里山日出印象音樂會",
-      "tags": [
-        "節慶"
-      ],
-      "summary": "配天宮賞燈花 最後異動時間：112/8/31 下午 04:14:00 發布單位：文化觀光局...",
-      "start_date": "2027-08-31",
-      "end_date": "2027-08-31",
-      "time_desc": "下午 04:14",
-      "location_name": "嘉義縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/CusScheduleContent.aspx?n=100712&s=523277&sms=110372"
-    },
-    {
-      "id": "南投縣_4af403d6455f99c7",
-      "city": "南投縣",
-      "township": "報名專區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "2026南投星空季",
-      "tags": [
-        "親子"
-      ],
-      "summary": "2026南投星空季 2026南投星空季即將登場！今年活動將結合清境、日月潭、杉林溪、東埔等...",
-      "start_date": "2027-04-25",
-      "end_date": "2027-09-05",
-      "time_desc": "10:00-19:00",
-      "location_name": "南投縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "南投旅遊網",
-      "source_url": "https://travel.nantou.gov.tw/nsnf/"
-    },
-    {
-      "id": "高雄市_435b2b7b33f4204f",
-      "city": "高雄市",
-      "township": "鹽埕區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【駁二藝術特區】駁二當代館",
-      "tags": [
-        "展覽",
-        "市集",
-        "藝文"
-      ],
-      "summary": "駁二當代館 展演 關鍵字搜尋 LIVE WAREHOUSE VR體感劇院 哈瑪星台灣鐵道館...",
-      "start_date": "2026-11-12",
-      "end_date": "2027-09-10",
-      "time_desc": "",
-      "location_name": "駁二藝術特區",
-      "address": "高雄市鹽埕區大勇路1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "駁二藝術特區（百貨文創）",
-      "source_url": "https://pier2.org/exhibition/list/contemp/"
-    },
-    {
-      "id": "高雄市_5429190286447fd2",
-      "city": "高雄市",
-      "township": "鹽埕區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【駁二藝術特區】正港小劇場",
-      "tags": [
-        "展覽",
-        "市集",
-        "藝文"
-      ],
-      "summary": "正港小劇場 展演 關鍵字搜尋 LIVE WAREHOUSE VR體感劇院 哈瑪星台灣鐵道館...",
-      "start_date": "2026-11-12",
-      "end_date": "2027-09-10",
-      "time_desc": "",
-      "location_name": "駁二藝術特區",
-      "address": "高雄市鹽埕區大勇路1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "駁二藝術特區（百貨文創）",
-      "source_url": "https://pier2.org/exhibition/list/ket/"
-    },
-    {
-      "id": "新北市_1030913030a6f2bb",
-      "city": "新北市",
-      "township": null,
-      "village": null,
-      "venue_category": "圖書館",
-      "title": "【全市】閱讀集點新體驗！「新北好讀點」10月1日正式上線",
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "summary": "為維護讀者資訊安全，於112年9月14日(星期四)起， 本館登入密碼規則修改(長度至少8碼...",
-      "start_date": "2026-10-01",
-      "end_date": "2027-09-14",
-      "time_desc": "",
-      "location_name": "新北市立圖書館",
-      "address": null,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8",
-      "recommended_age": null,
-      "source_name": "新北市立圖書館（總館及29區分館）",
-      "source_url": "https://www.library.ntpc.gov.tw/singlehtml/Info?cntId=29e248e955484125865017a79c4df1a3"
-    },
-    {
-      "id": "新北市_ad62cf03219a8ac0",
-      "city": "新北市",
-      "township": null,
-      "village": null,
-      "venue_category": "圖書館",
-      "title": "活動報名網",
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "summary": "為維護讀者資訊安全，於112年9月14日(星期四)起， 本館登入密碼規則修改(長度至少8碼...",
-      "start_date": "2027-08-08",
-      "end_date": "2027-09-14",
-      "time_desc": "1：",
-      "location_name": "新北市立圖書館",
-      "address": null,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8",
-      "recommended_age": null,
-      "source_name": "新北市立圖書館（總館及29區分館）",
-      "source_url": "https://www.library.ntpc.gov.tw/link/3b25ec56a8d2476f8b342bd179f14365"
-    },
-    {
-      "id": "新北市_ce1e02280118cfdc",
-      "city": "新北市",
-      "township": null,
-      "village": null,
-      "venue_category": "圖書館",
-      "title": "新北市圖總圖1F光影閱讀(另開視窗)",
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "summary": "為維護讀者資訊安全，於112年9月14日(星期四)起， 本館登入密碼規則修改(長度至少8碼...",
-      "start_date": "2027-09-14",
-      "end_date": "2027-09-14",
-      "time_desc": "",
-      "location_name": "新北市立圖書館",
-      "address": null,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8",
-      "recommended_age": null,
-      "source_name": "新北市立圖書館（總館及29區分館）",
-      "source_url": "https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=dc88121272914791be0c19deef10053b"
-    },
-    {
-      "id": "新北市_8cb68924c8fef78c",
-      "city": "新北市",
-      "township": null,
-      "village": null,
-      "venue_category": "圖書館",
-      "title": "新北市療癒系閱讀天堂-泰山分館(另開視窗)",
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "summary": "為維護讀者資訊安全，於112年9月14日(星期四)起， 本館登入密碼規則修改(長度至少8碼...",
-      "start_date": "2027-09-14",
-      "end_date": "2027-09-14",
-      "time_desc": "",
-      "location_name": "泰山分館",
-      "address": null,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%20%E6%B3%B0%E5%B1%B1%E5%88%86%E9%A4%A8",
-      "recommended_age": null,
-      "source_name": "新北市立圖書館（總館及29區分館）",
-      "source_url": "https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=12a6af39e58141d48e4af250720ba636"
-    },
-    {
-      "id": "桃園市_fc03835bb3b0adfb",
-      "city": "桃園市",
-      "township": "楊梅區",
-      "village": null,
-      "venue_category": "休閒農場",
-      "title": "【埔心牧場】牧場公佈欄 News",
-      "tags": [
-        "親子",
-        "戶外",
-        "節慶"
-      ],
-      "summary": "牧場公佈欄 News 活動快報 最新消息 營運公告 漢諾威馬 Horse 暫時休園網路公告...",
-      "start_date": "2027-09-15",
-      "end_date": "2027-09-15",
-      "time_desc": "",
-      "location_name": "埔心牧場",
-      "address": "桃園市楊梅區幼獅路一段439號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%B9%BC%E7%8D%85%E8%B7%AF%E4%B8%80%E6%AE%B5439%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "埔心牧場（休閒農場）",
-      "source_url": "https://www.pushin-ranch.com/news/"
-    },
-    {
-      "id": "屏東縣_632af20984382dc7",
-      "city": "屏東縣",
-      "township": null,
-      "village": null,
-      "venue_category": "圖書館",
-      "title": "南風音樂節",
-      "tags": [
-        "親子",
-        "藝文",
-        "節慶"
-      ],
-      "summary": "::: 資訊總覽 最新消息 便民服務 節慶活動 藝文館所 關於本處 影音與出版品 ::: ...",
-      "start_date": "2026-10-03",
-      "end_date": "2027-09-19",
-      "time_desc": "14 : 00",
-      "location_name": "屏東縣立圖書館總館",
-      "address": null,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%20%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%B8%BD%E9%A4%A8",
-      "recommended_age": null,
-      "source_name": "屏東縣立圖書館總館（及33鄉鎮市圖書館）",
-      "source_url": "https://www.cultural.pthg.gov.tw/News_Content.aspx?n=E47F62D496CD077C&sms=F1D1B7B7227C18DE&s=1A1C6396FCEFB474"
-    },
-    {
-      "id": "高雄市_28496e4bb15850fb",
-      "city": "高雄市",
-      "township": "鼓山區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "【高雄市立美術館（高美館）】兒童美術館",
-      "tags": [
-        "展覽",
-        "藝文",
-        "親子"
-      ],
-      "summary": "兒童美術館 Menu 最新訊息 參觀資訊 參觀須知 開館時間 參觀票價與須知 交通資訊 更...",
-      "start_date": "2026-10-14",
-      "end_date": "2027-09-23",
-      "time_desc": "09:00-10:20",
-      "location_name": "高雄市立美術館（高美館）",
-      "address": "高雄市鼓山區美術館路80號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E7%BE%8E%E8%A1%93%E9%A4%A8%E8%B7%AF80%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "高雄市立美術館（高美館）（特展）",
-      "source_url": "https://www.kmfa.gov.tw/Visit/navigation/navigation02.htm"
-    },
-    {
-      "id": "桃園市_252eb61a89f2a3cb",
-      "city": "桃園市",
-      "township": "中壢區",
-      "village": null,
-      "venue_category": "樂園動物園",
-      "title": "2026-10-01 Xpark × UNIQLO聯名再登場！「UTme!」推出Xpark獨家限定系列 雙十連假去哪裡玩？Xpark × UNIQLO聯名再登場！ UNIQLO客製服務「UT",
-      "tags": [
-        "親子",
-        "展覽",
-        "快閃"
-      ],
-      "summary": "2026-10-05 『Zoom-in!生物微百科』登場 解鎖青埔秋日新玩法！ 換個角度、...",
-      "start_date": "2026-10-01",
-      "end_date": "2027-10-31",
-      "time_desc": "",
-      "location_name": "Xpark 都會型水生公園",
-      "address": "桃園市中壢區春德路105號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%98%A5%E5%BE%B7%E8%B7%AF105%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "Xpark 都會型水生公園（樂園動物園）",
-      "source_url": "https://www.xpark.com.tw/news/77"
-    },
-    {
-      "id": "台中市_0dcb1ed04db931bc",
-      "city": "台中市",
-      "township": "西區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "【國立臺灣美術館（國美館）】抱歉！請您再重新檢視輸入的網址是否正確。",
-      "tags": [
-        "展覽",
-        "藝文",
-        "節慶"
-      ],
-      "summary": "抱歉！請您再重新檢視輸入的網址是否正確。 您也可以回到 上一頁 或 首頁 。 Sorry....",
-      "start_date": "2026-09-12",
-      "end_date": "2027-12-26",
-      "time_desc": "14 時",
-      "location_name": "國立臺灣美術館（國美館）",
-      "address": "台中市西區五權西路一段2號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BA%94%E6%AC%8A%E8%A5%BF%E8%B7%AF%E4%B8%80%E6%AE%B52%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立臺灣美術館（國美館）（特展）",
-      "source_url": "https://www.ntmofa.gov.tw/default.aspx"
-    },
-    {
-      "id": "高雄市_20bc8ea94d46e810",
-      "city": "高雄市",
-      "township": "鼓山區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "【高雄市立美術館（高美館）】參觀票價與須知",
-      "tags": [
-        "展覽",
-        "藝文",
-        "親子"
-      ],
-      "summary": "參觀票價與須知 Menu 最新訊息 參觀資訊 參觀須知 開館時間 參觀票價與須知 交通資訊...",
-      "start_date": "2027-08-24",
-      "end_date": "2027-12-31",
-      "time_desc": "09:30 - 17:00",
-      "location_name": "高雄市立美術館（高美館）",
-      "address": "高雄市鼓山區美術館路80號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E7%BE%8E%E8%A1%93%E9%A4%A8%E8%B7%AF80%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "高雄市立美術館（高美館）（特展）",
-      "source_url": "https://www.kmfa.gov.tw/Visit/VisitorInfo/TicketPrices.htm"
-    },
-    {
-      "id": "新竹縣_f9e98f5d05874e0a",
-      "city": "新竹縣",
-      "township": "北埔鄉",
-      "village": "大湖村",
-      "venue_category": "休閒農場",
-      "title": "11/06 2026 【2026台北國際旅展】綠世界雙人套票只要＄699！11/6 【2026台北國際旅展】綠世界雙人套票只要＄699！11/6～11/9 旅展瘋搶特惠！優惠內容： 綠世界生",
-      "tags": [
-        "親子",
-        "戶外",
-        "市集"
-      ],
-      "summary": "11/06 2026 【2026台北國際旅展】綠世界雙人套票只要＄699！11/6 【20...",
-      "start_date": "2027-11-10",
-      "end_date": "2027-12-31",
-      "time_desc": "",
-      "location_name": "綠世界生態農場",
-      "address": "新竹縣北埔鄉大湖村7鄰20號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%8C%97%E5%9F%94%E9%84%89%E5%A4%A7%E6%B9%96%E6%9D%917%E9%84%B020%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "綠世界生態農場（休閒農場）",
-      "source_url": "https://www.green-world.com.tw/news_main.php?sn=2132"
-    },
-    {
-      "id": "台中市_ec4c8f1f2feed4b7",
-      "city": "台中市",
-      "township": "北區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
-      "tags": [
-        "親子",
-        "展覽"
-      ],
-      "summary": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營...",
-      "start_date": "2026-12-10",
-      "end_date": "2028-12-31",
-      "time_desc": "09:00",
-      "location_name": "人類文化廳二樓",
-      "address": "台中市北區館前路1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%A4%A8%E5%89%8D%E8%B7%AF1%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立自然科學博物館（全國藝文）",
-      "source_url": "http://www.nmns.edu.tw/ch/visit/price.htm"
-    },
-    {
-      "id": "台南市_cf3824d68492d400",
-      "city": "台南市",
-      "township": null,
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "魔幻琺瑯/七宝烧體驗課程",
-      "tags": [
-        "親子",
-        "市集"
-      ],
-      "summary": "琺瑯工藝/Enamel Process 琺瑯器即金屬胎琺瑯器，是一種集金屬製作與琺瑯釉料加...",
-      "start_date": "2026-12-12",
-      "end_date": "2029-12-30",
-      "time_desc": "00:00",
-      "location_name": "藍晒圖文創園區",
-      "address": "臺南市西門路一段６８９巷５９號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8D%97%E5%B8%82%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5%EF%BC%96%EF%BC%98%EF%BC%99%E5%B7%B7%EF%BC%95%EF%BC%99%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "築好玩藝（全國藝文）",
-      "source_url": "https://www.facebook.com/pg/juhauwanyi/events/"
-    },
-    {
-      "id": "台中市_3896ea04a8db8399",
-      "city": "台中市",
-      "township": "北區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "科博館《奇幻自然》常設展",
-      "tags": [
-        "親子",
-        "展覽",
-        "藝文"
-      ],
-      "summary": "國立自然科學博物館迎來生命科學廳的華麗轉身，全新常設展《奇幻自然》即日起開幕，展區規劃5大...",
-      "start_date": "2024-01-19",
-      "end_date": "2034-12-31",
-      "time_desc": "09:00",
-      "location_name": "國立自然科學博物館",
-      "address": "臺中市北區館前路1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%A4%A8%E5%89%8D%E8%B7%AF1%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立自然科學博物館（全國藝文）",
-      "source_url": "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/fantastic/"
-    },
-    {
-      "id": "台中市_96313e8613758d7c",
-      "city": "台中市",
-      "township": "北區",
-      "village": null,
-      "venue_category": "特展",
-      "title": "科博館《大地瑰寶》礦物常設展",
-      "tags": [
-        "親子",
-        "展覽"
-      ],
-      "summary": "歷時5年籌劃，國立自然科學博物館即日起隆重推出臺灣首座大型礦物常設展《大地瑰寶》，展區分為...",
-      "start_date": "2025-09-17",
-      "end_date": "2035-12-31",
-      "time_desc": "00:00",
-      "location_name": "國立自然科學博物館",
-      "address": "臺中市北區館前路1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%A4%A8%E5%89%8D%E8%B7%AF1%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立自然科學博物館（全國藝文）",
-      "source_url": "https://web3.nmns.edu.tw/Exhibits/114/2025earths-treasures/"
     }
   ]
 }
