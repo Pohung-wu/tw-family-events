@@ -233,7 +233,7 @@ ALL_TAIWAN_PORTALS = [
     ("雲林縣_慢遊雲林", "雲林縣", "慢遊雲林", "雲林縣政府文化觀光處", "https://tour.yunlin.gov.tw/", False, [], "", False),
     ("嘉義市_嘉義市觀光旅遊網", "嘉義市", "嘉義市觀光旅遊網", "嘉義市政府觀光新聞處", "https://travel.chiayi.gov.tw/", False, [], "", False),
     ("嘉義縣_慢遊嘉義", "嘉義縣", "慢遊嘉義", "嘉義縣文化觀光局", "https://tbocc.cyhg.gov.tw/", False, [], "", False),
-    ("台南市_台南旅遊網", "台南市", "台南旅遊網", "台南市政府觀光旅遊局", "https://www.twtainan.net/", False, [], "", False),
+    ("台南市_台南旅遊網", "台南市", "台南旅遊網", "台南市政府觀光旅遊局", "https://www.twtainan.net/zh-tw/event/activity", False, [], "", False),
     ("高雄市_高雄旅遊網", None, None, None, None, True, [], "", True),
     ("屏東縣_屏東旅遊網", "屏東縣", "屏東旅遊網", "屏東縣政府交通旅遊處", "https://www.i-pingtung.com/", False, [], "", False),
     ("宜蘭縣_宜蘭勁好玩", "宜蘭縣", "宜蘭勁好玩", "宜蘭縣政府工商旅遊處", "https://travel.yilan.tw/zh-tw", True, ["https://travel.yilan.tw/zh-tw/event/calendars", "https://travel.yilan.tw/zh-tw/news"], "", True),
