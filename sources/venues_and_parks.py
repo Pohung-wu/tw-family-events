@@ -4,10 +4,10 @@
 涵蓋：
 1. 全台遊樂園、動物園、水族館（含六福村 /Events/ 與 /Infos/News/ 雙路徑）
 2. 休閒農場、高山農場、生態牧場
-3. 指標文創園區、大型百貨檔期（含巨城、遠百竹北、新竹縣市文化局等）
+3. 指標文創園區、大型百貨檔期、各縣市文化局演藝廳展演系統（含竹北演藝廳 ArtMuseum/ActDetail）
 4. 全台 8 大 Outlet 購物中心
 5. 科博館、美術館與主流特展
-6. 文化部全國藝文活動資訊系統多分類接口（涵蓋音樂/戲劇/舞蹈/親子/展覽/電影/綜藝等 9 大分類並逐場展開巡迴場次）
+6. 文化部全國藝文活動資訊系統多分類接口（9 大分類並逐場展開巡迴場次）
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime
@@ -34,8 +34,6 @@ EXCLUDE_KEYWORDS = [
     "關於我們", "組織架構", "政令宣導", "網站導覽", "雙語詞彙"
 ]
 
-# 場館設定格式：
-# (場館名稱, 類別, 縣市, 鄉鎮市區, 精確門牌地址, 預設標籤清單, 活動列表網址, 強制curl, 內頁網址特徵)
 VENUES_CATALOG = [
     # === 1. 全台遊樂園、動物園、水族館 ===
     ("臺北市立動物園", "樂園動物園", "台北市", "文山區", "台北市文山區新光路二段30號", ["親子", "戶外"], "https://www.zoo.gov.taipei/News.aspx?n=27AD558132B7838B&sms=72544237BBE4C5F6", True, "News_Content"),
@@ -70,14 +68,16 @@ VENUES_CATALOG = [
     ("新光兆豐休閒農場", "休閒農場", "花蓮縣", "鳳林鎮", "花蓮縣鳳林鎮永福街20號", ["親子", "戶外"], "https://www.skcf.com.tw/news", False, ""),
     ("初鹿牧場", "休閒農場", "台東縣", "卑南鄉", "台東縣卑南鄉明峰村牧場1號", ["親子", "戶外"], "https://www.chuluranch.com.tw/news", False, ""),
 
-    # === 3. 百貨、文創園區與地方文化館 ===
+    # === 3. 百貨、文創園區與地方文化局演藝廳 ===
     ("華山1914文化創意產業園區", "百貨文創", "台北市", "中正區", "台北市中正區八德路一段1號", ["展覽", "市集", "快閃"], "https://www.huashan1914.com/w/huashan1914/exhibition", True, "/exhibition/"),
     ("松山文創園區", "百貨文創", "台北市", "信義區", "台北市信義區光復南路133號", ["展覽", "市集", "快閃"], "https://www.songshanculturalpark.org/exhibition", True, "/exhibition/"),
     ("中原文創園區", "百貨文創", "桃園市", "中壢區", "桃園市中壢區忠仁路33號", ["展覽", "市集", "親子"], "https://cycc.tycg.gov.tw/News.aspx?n=15537&sms=17263", True, "News_Content"),
     ("Big City 遠東巨城購物中心", "百貨文創", "新竹市", "東區", "新竹市東區中央路229號", ["購物", "快閃", "親子", "節慶"], "https://www.febigcity.com/events", True, ""),
     ("新竹市文化局藝文活動", "百貨文創", "新竹市", "北區", "新竹市北區東大路二段15巷1號", ["藝文", "親子", "展覽"], "https://culture.hccg.gov.tw/ch/home.jsp?id=14&parentpath=0,3", True, "display"),
     ("遠東百貨竹北店", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市莊敬北路18號", ["購物", "親子", "快閃", "節慶"], "https://www.feds.com.tw/tw/55/Event", True, ""),
-    ("新竹縣政府文化局（演藝廳／新瓦屋）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "市集"], "https://www.hchcc.gov.tw/News.aspx?n=45&sms=9042", True, "News_Content"),
+    ("新竹縣政府文化局（最新公告）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "市集"], "https://www.hchcc.gov.tw/News.aspx?n=45&sms=9042", True, "News_Content"),
+    ("新竹縣政府文化局演藝廳（展演節目）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "展覽"], "https://www.hchcc.gov.tw/ArtMuseum/ActList?n=48&sms=9045", True, "ActDetail"),
+    ("新竹竹北LIFE（週末在地活動）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市", ["親子", "市集", "藝文", "節慶"], "https://hsinchu-zhubei-life.tw/", True, ""),
     ("審計新村文創聚落", "百貨文創", "台中市", "西區", "台中市西區民生路368巷", ["市集", "藝文"], "https://www.shenji368.com.tw/news", False, ""),
     ("藍晒圖文創園區", "百貨文創", "台南市", "南區", "台南市南區西門路一段689巷12號", ["市集", "藝文"], "https://bcp.culture.tainan.gov.tw/news", False, ""),
     ("駁二藝術特區", "百貨文創", "高雄市", "鹽埕區", "高雄市鹽埕區大勇路1號", ["展覽", "市集", "藝文"], "https://pier2.org/exhibition/", True, "/exhibition/"),
@@ -164,7 +164,7 @@ def _fetch_detail_text(url: str, timeout: int = 12, use_curl: bool = False, refe
         for tag in soup(["script", "style", "nav", "footer", "header", "aside"]):
             tag.decompose()
         main_block = soup.select_one(
-            "main, article, .content, .detail, .news-detail, #content, .editor, .view-content, .page-content, .exhibition-content"
+            "main, article, .content, .detail, .news-detail, #content, .editor, .view-content, .page-content, .exhibition-content, .entry-content"
         ) or soup.body
         text = main_block.get_text(" ", strip=True) if main_block else ""
         merged = f"{text} {' '.join(alt_notes[:8])}".strip()
@@ -174,7 +174,6 @@ def _fetch_detail_text(url: str, timeout: int = 12, use_curl: bool = False, refe
 
 
 def _extract_anchor_title_and_card(a_tag) -> Tuple[str, str]:
-    """從 <a> 與其外層卡片同時擷取標題與列表摘要，避免純海報圖連結抓不到標題"""
     title = re.sub(r"\s+", " ", a_tag.get_text(" ", strip=True))
     if len(title) < 5:
         title = (a_tag.get("title") or a_tag.get("aria-label") or "").strip()
@@ -254,7 +253,7 @@ def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
                 "source_url": href,
                 "organizer": venue_name,
             })
-            if len(items) >= 8:
+            if len(items) >= 12:
                 break
 
         return f"{category}_{venue_name}", items, f"OK ({len(items)} 筆)"
@@ -263,10 +262,7 @@ def _scrape_single_venue(venue_cfg) -> Tuple[str, List[Dict], str]:
 
 
 def fetch_moc_culture_opendata() -> Tuple[List[Dict], str]:
-    """
-    串接文化部「全國藝文活動資訊系統」OpenData 多分類接口（音樂/戲劇/舞蹈/親子/獨立音樂/展覽/電影/綜藝/其他），
-    解決 category=all 漏掉戲劇與親子專場的問題，一次補齊全台 22 縣市劇團、演出與特展。
-    """
+    """串接文化部全國藝文 OpenData 9 大分類接口並逐場展開巡迴場次"""
     categories = [1, 2, 3, 4, 5, 6, 8, 11, 15]
     today_str = datetime.date.today().strftime("%Y/%m/%d")
     raw_records = []
