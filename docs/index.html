@@ -386,7 +386,7 @@
       const msPerDay = 1000 * 60 * 60 * 24;
       const diffEnd = Math.round((eDate - today) / msPerDay);
 
-      if (diffEnd < 0) return { expired: true };
+      if (diffEnd < 0 || diffEnd > 180) return { expired: true };
 
       if (sDate && sDate > today) {
         const diffStart = Math.round((sDate - today) / msPerDay);

@@ -138,7 +138,7 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
             audit_metrics["dropped_invalid_date"] += 1
             continue
 
-        if e_date < today:
+        if e_date < today or (e_date - today).days > 180:
             audit_metrics["dropped_expired"] += 1
             continue
 
