@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 全台 22 縣市＋知名場館地址補全＋行政標案精準攔截版）
+自我驗證閘門（Validation Gate - 全台 22 縣市＋知名場館地址補全＋行政標案精準攔截＋同檔期多場次合併版）
 """
 import datetime
 import json
@@ -97,6 +97,43 @@ def _parse_date(date_str: str):
         return None
 
 
+def _merge_event_list(events_pool: List[Dict]) -> List[Dict]:
+    """將同縣市＋同標題的多日多場次活動合併為單一區間卡片"""
+    merged: Dict[str, Dict] = {}
+    for ev in events_pool:
+        item = dict(ev)
+        norm_title = re.sub(r"[\W_]+", "", item.get("title", ""))
+        dedup_key = f"{item.get('city', '')}_{norm_title}"
+
+        if dedup_key in merged:
+            existing = merged[dedup_key]
+            old_s = _parse_date(existing.get("start_date"))
+            old_e = _parse_date(existing.get("end_date")) or old_s
+            new_s = _parse_date(item.get("start_date"))
+            new_e = _parse_date(item.get("end_date")) or new_s
+
+            if old_s and new_s and new_s < old_s:
+                existing["start_date"] = new_s.isoformat()
+            if old_e and new_e and new_e > old_e:
+                existing["end_date"] = new_e.isoformat()
+
+            existing["_session_count"] = existing.get("_session_count", 1) + 1
+        else:
+            item["_session_count"] = 1
+            merged[dedup_key] = item
+
+    result: List[Dict] = []
+    for item in merged.values():
+        cnt = item.pop("_session_count", 1)
+        if cnt > 1:
+            summary = item.get("summary") or ""
+            tag = f"（全檔期共 {cnt} 場次）"
+            if tag not in summary:
+                item["summary"] = f"{tag} {summary}".strip()
+        result.append(item)
+    return result
+
+
 def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
     today = datetime.date.today()
     audit_metrics = {
@@ -123,8 +160,7 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
         except Exception:
             previous_events = []
 
-    valid_events = []
-    seen_keys = set()
+    raw_valid_events = []
 
     for ev in new_events:
         if ADMIN_NOISE_REGEX.search(f"{ev.get('title', '')} {ev.get('summary', '')}"):
@@ -150,22 +186,23 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
                 "rejected_address": orig_addr
             })
 
-        norm_title = re.sub(r"[\W_]+", "", ev["title"])
-        dedup_key = f"{ev['city']}_{norm_title}_{s_date.isoformat()}"
-        if dedup_key in seen_keys:
-            continue
-        seen_keys.add(dedup_key)
-
         ev["start_date"] = s_date.isoformat()
         ev["end_date"] = e_date.isoformat()
-        valid_events.append(ev)
+        raw_valid_events.append(ev)
+
+    valid_events = _merge_event_list(raw_valid_events)
 
     for city in CITY_ORDER:
         curr_count = sum(1 for e in valid_events if e["city"] == city)
-        prev_city_events = [
-            e for e in previous_events
-            if e["city"] == city and (_parse_date(e.get("end_date")) or today) >= today
-        ]
+        prev_city_raw = []
+        for e in previous_events:
+            if e.get("city") != city:
+                continue
+            pe = _parse_date(e.get("end_date")) or today
+            if today <= pe and (pe - today).days <= 180:
+                prev_city_raw.append(e)
+
+        prev_city_events = _merge_event_list(prev_city_raw)
         prev_count = len(prev_city_events)
 
         if curr_count == 0 and prev_count > 0:
