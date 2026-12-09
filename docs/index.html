@@ -26,11 +26,7 @@
       margin: 0;
       padding: 0;
     }
-    html {
-      max-width: 100%;
-      overflow-x: hidden;
-    }
-    body {
+    html, body {
       font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
       background: var(--bg);
       color: var(--text);
@@ -92,7 +88,6 @@
       min-width: 0;
     }
 
-    /* 篩選面板：桌機緊湊多行、手機觸控放大＋橫向滑動省空間 */
     .filter-panel {
       background: var(--card);
       border-radius: 12px;
@@ -105,7 +100,7 @@
       overflow: hidden;
     }
     .search-row {
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       max-width: 100%;
       min-width: 0;
     }
@@ -113,7 +108,7 @@
       width: 100%;
       max-width: 100%;
       min-width: 0;
-      height: 36px;
+      height: 40px;
       padding: 0 12px;
       border: 1px solid #cbd5e1;
       border-radius: 8px;
@@ -127,132 +122,65 @@
       box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
     }
 
-    .filter-row {
+    .select-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 6px;
-      padding: 8px 0;
+      gap: 10px;
+      padding-top: 8px;
       border-top: 1px solid #f1f5f9;
       min-width: 0;
       max-width: 100%;
     }
-    .filter-row > div {
+    @media (min-width: 768px) {
+      .select-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .select-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
       min-width: 0;
       max-width: 100%;
-    }
-    @media (min-width: 768px) {
-      .filter-row {
-        grid-template-columns: 92px minmax(0, 1fr);
-        align-items: baseline;
-        gap: 10px;
-        padding: 7px 0;
-      }
     }
     .filter-label {
       font-size: 12px;
       font-weight: 700;
       color: #64748b;
-      white-space: nowrap;
     }
-
-    .chip-flex {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
+    .filter-select {
+      width: 100%;
       max-width: 100%;
       min-width: 0;
-    }
-    @media (min-width: 768px) {
-      .chip-flex {
-        gap: 5px;
-      }
-    }
-
-    /* 手機版專屬：單行橫向滑動（不佔垂直高度且不撐破外層），桌機版自動展開多行 */
-    @media (max-width: 767px) {
-      .chip-scroll-mobile {
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        padding-bottom: 2px;
-        max-width: 100%;
-        min-width: 0;
-      }
-      .chip-scroll-mobile::-webkit-scrollbar {
-        display: none;
-      }
-    }
-
-    /* 預設（手機優先）：32px 高度方便拇指單手點擊；桌機自動縮回 26px 緊湊版 */
-    .chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      height: 32px;
-      padding: 0 11px;
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--text-sub);
+      height: 40px;
+      padding: 0 10px;
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 500;
-      cursor: pointer;
-      transition: all 0.12s;
-      user-select: none;
-      white-space: nowrap;
-      flex-shrink: 0;
+      color: var(--text);
+      background-color: #fff;
+      outline: none;
     }
-    @media (min-width: 768px) {
-      .chip {
-        height: 26px;
-        padding: 0 9px;
-        border-radius: 6px;
-        font-size: 12.5px;
-        gap: 3px;
-      }
-    }
-    .chip:hover {
-      border-color: #93c5fd;
-      background: #f8fafc;
-    }
-    .chip.has-data {
-      border-color: #cbd5e1;
-    }
-    .chip.active {
-      background: var(--primary);
-      color: #fff;
+    .filter-select:focus {
       border-color: var(--primary);
-      font-weight: 600;
-    }
-    .chip-cnt {
-      font-size: 11px;
-      opacity: 0.85;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
     }
 
     .township-wrap {
-      margin-top: 8px;
+      margin-top: 10px;
       background: #f8fafc;
       border: 1px dashed #cbd5e1;
       border-radius: 8px;
       padding: 8px 10px;
       display: none;
+      flex-direction: column;
+      gap: 4px;
       max-width: 100%;
       min-width: 0;
     }
     .township-wrap.visible {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
-    .township-title {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-right: 4px;
-      white-space: nowrap;
-      flex-shrink: 0;
     }
 
     .result-summary {
@@ -276,8 +204,8 @@
       background: #fff;
       border: 1px solid #cbd5e1;
       color: #475569;
-      height: 30px;
-      padding: 0 11px;
+      height: 32px;
+      padding: 0 12px;
       border-radius: 7px;
       font-size: 12.5px;
       font-weight: 600;
@@ -285,20 +213,11 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
-    @media (min-width: 768px) {
-      .reset-btn {
-        height: 26px;
-        padding: 0 10px;
-        border-radius: 6px;
-        font-size: 12px;
-      }
-    }
     .reset-btn:hover {
       border-color: var(--primary);
       color: var(--primary);
     }
 
-    /* 手機 1 欄、平板/展開內螢幕 2 欄、桌機寬螢幕 3 欄 */
     .cards-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
@@ -397,25 +316,26 @@
         <input type="text" id="searchInput" class="search-input" placeholder="搜尋圖書館、樂園、農場、Outlet、特展、鄉鎮村里（如：芎林、竹北、六福村）..." />
       </div>
 
-      <div class="filter-row">
-        <div class="filter-label">1. 場域類型</div>
-        <div class="chip-flex chip-scroll-mobile" id="categoryFilters"></div>
-      </div>
+      <div class="select-grid">
+        <div class="select-field">
+          <label for="categorySelect" class="filter-label">1. 場域類型</label>
+          <select id="categorySelect" class="filter-select"></select>
+        </div>
 
-      <div class="filter-row">
-        <div class="filter-label">2. 縣市區域</div>
-        <div>
-          <div class="chip-flex chip-scroll-mobile" id="cityFilters"></div>
-          <div class="township-wrap" id="townshipBox">
-            <span class="township-title">鄉鎮市區：</span>
-            <div class="chip-flex chip-scroll-mobile" id="townshipFilters"></div>
-          </div>
+        <div class="select-field">
+          <label for="citySelect" class="filter-label">2. 縣市區域</label>
+          <select id="citySelect" class="filter-select"></select>
+        </div>
+
+        <div class="select-field">
+          <label for="tagSelect" class="filter-label">3. 活動類型</label>
+          <select id="tagSelect" class="filter-select"></select>
         </div>
       </div>
 
-      <div class="filter-row">
-        <div class="filter-label">3. 活動類型</div>
-        <div class="chip-flex chip-scroll-mobile" id="tagFilters"></div>
+      <div class="township-wrap" id="townshipBox">
+        <label for="townshipSelect" class="filter-label">鄉鎮市區</label>
+        <select id="townshipSelect" class="filter-select"></select>
       </div>
     </section>
 
@@ -443,7 +363,7 @@
     let selectedCategory = "全部場域";
     let selectedCity = "全部縣市";
     let selectedTownship = "全部鄉鎮";
-    let selectedTags = new Set();
+    let selectedTag = "全部類型";
     let keyword = "";
 
     function getTodayMidnight() {
@@ -499,22 +419,12 @@
       });
 
       const visibleCats = ALL_CATEGORIES.filter(c => c === "全部場域" || (catCountMap[c] || 0) > 0);
-      const catContainer = document.getElementById("categoryFilters");
-      catContainer.innerHTML = visibleCats.map(cat => {
+      const catSelect = document.getElementById("categorySelect");
+      catSelect.innerHTML = visibleCats.map(cat => {
         const cnt = cat === "全部場域" ? activeEvents.length : (catCountMap[cat] || 0);
-        return `<button type="button" class="chip has-data ${selectedCategory === cat ? "active" : ""}" data-cat="${cat}">
-          <span>${cat}</span><span class="chip-cnt">(${cnt})</span>
-        </button>`;
+        return `<option value="${escapeHtml(cat)}">${escapeHtml(cat)}（${cnt}）</option>`;
       }).join("");
-
-      catContainer.querySelectorAll(".chip").forEach(btn => {
-        btn.addEventListener("click", () => {
-          selectedCategory = btn.dataset.cat;
-          selectedTownship = "全部鄉鎮";
-          renderFilterChips();
-          renderCards();
-        });
-      });
+      catSelect.value = selectedCategory;
 
       const eventsByCat = activeEvents.filter(ev => {
         const cat = ev.venue_category || "縣市官方觀光";
@@ -532,25 +442,15 @@
       }
 
       const visibleCities = ALL_CITIES.filter(city => city === "全部縣市" || (cityCountMap[city] || 0) > 0);
-      const cityContainer = document.getElementById("cityFilters");
-      cityContainer.innerHTML = visibleCities.map(city => {
+      const citySelect = document.getElementById("citySelect");
+      citySelect.innerHTML = visibleCities.map(city => {
         const cnt = city === "全部縣市" ? eventsByCat.length : (cityCountMap[city] || 0);
-        return `<button type="button" class="chip has-data ${selectedCity === city ? "active" : ""}" data-city="${city}">
-          <span>${city}</span><span class="chip-cnt">(${cnt})</span>
-        </button>`;
+        return `<option value="${escapeHtml(city)}">${escapeHtml(city)}（${cnt}）</option>`;
       }).join("");
-
-      cityContainer.querySelectorAll(".chip").forEach(btn => {
-        btn.addEventListener("click", () => {
-          selectedCity = btn.dataset.city;
-          selectedTownship = "全部鄉鎮";
-          renderFilterChips();
-          renderCards();
-        });
-      });
+      citySelect.value = selectedCity;
 
       const townshipBox = document.getElementById("townshipBox");
-      const townshipContainer = document.getElementById("townshipFilters");
+      const townshipSelect = document.getElementById("townshipSelect");
       if (selectedCity !== "全部縣市") {
         const cityEvents = eventsByCat.filter(ev => ev.city === selectedCity);
         const townCountMap = {};
@@ -564,19 +464,11 @@
           }
           townshipBox.classList.add("visible");
           const townOptions = ["全部鄉鎮", ...towns];
-          townshipContainer.innerHTML = townOptions.map(tw => {
+          townshipSelect.innerHTML = townOptions.map(tw => {
             const cnt = tw === "全部鄉鎮" ? cityEvents.length : townCountMap[tw];
-            return `<button type="button" class="chip ${selectedTownship === tw ? "active" : ""}" data-town="${tw}">
-              <span>${tw}</span><span class="chip-cnt">(${cnt})</span>
-            </button>`;
+            return `<option value="${escapeHtml(tw)}">${escapeHtml(tw)}（${cnt}）</option>`;
           }).join("");
-          townshipContainer.querySelectorAll(".chip").forEach(btn => {
-            btn.addEventListener("click", () => {
-              selectedTownship = btn.dataset.town;
-              renderFilterChips();
-              renderCards();
-            });
-          });
+          townshipSelect.value = selectedTownship;
         } else {
           selectedTownship = "全部鄉鎮";
           townshipBox.classList.remove("visible");
@@ -599,29 +491,21 @@
         });
       });
 
-      Array.from(selectedTags).forEach(t => {
-        if (!tagCountMap[t]) selectedTags.delete(t);
-      });
+      if (selectedTag !== "全部類型" && !(tagCountMap[selectedTag] > 0)) {
+        selectedTag = "全部類型";
+      }
 
       const visibleTags = ALL_TAGS.filter(t => (tagCountMap[t] || 0) > 0);
-      const tagContainer = document.getElementById("tagFilters");
-      tagContainer.innerHTML = (visibleTags.length > 0 ? visibleTags : ALL_TAGS).map(tag => {
+      const tagSelect = document.getElementById("tagSelect");
+      const tagOptions = ["全部類型", ...(visibleTags.length > 0 ? visibleTags : ALL_TAGS)];
+      tagSelect.innerHTML = tagOptions.map(tag => {
+        if (tag === "全部類型") {
+          return `<option value="全部類型">全部類型（${eventsByRegion.length}）</option>`;
+        }
         const cnt = tagCountMap[tag] || 0;
-        const cntHtml = cnt > 0 ? `<span class="chip-cnt">(${cnt})</span>` : "";
-        return `<button type="button" class="chip ${cnt > 0 ? "has-data" : ""} ${selectedTags.has(tag) ? "active" : ""}" data-tag="${tag}">
-          <span>${tag}</span>${cntHtml}
-        </button>`;
+        return `<option value="${escapeHtml(tag)}">${escapeHtml(tag)}（${cnt}）</option>`;
       }).join("");
-
-      tagContainer.querySelectorAll(".chip").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const t = btn.dataset.tag;
-          if (selectedTags.has(t)) selectedTags.delete(t);
-          else selectedTags.add(t);
-          renderFilterChips();
-          renderCards();
-        });
-      });
+      tagSelect.value = selectedTag;
     }
 
     function escapeHtml(str) {
@@ -658,8 +542,8 @@
         if (selectedCategory !== "全部場域" && cat !== selectedCategory) return false;
         if (selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
         if (selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
-        if (selectedTags.size > 0) {
-          const hasTag = (ev.tags || []).some(t => selectedTags.has(t));
+        if (selectedTag !== "全部類型") {
+          const hasTag = (ev.tags || []).includes(selectedTag);
           if (!hasTag) return false;
         }
         if (kw) {
@@ -753,15 +637,43 @@
 
     async function init() {
       renderFilterChips();
+
+      document.getElementById("categorySelect").addEventListener("change", e => {
+        selectedCategory = e.target.value;
+        selectedTownship = "全部鄉鎮";
+        renderFilterChips();
+        renderCards();
+      });
+
+      document.getElementById("citySelect").addEventListener("change", e => {
+        selectedCity = e.target.value;
+        selectedTownship = "全部鄉鎮";
+        renderFilterChips();
+        renderCards();
+      });
+
+      document.getElementById("townshipSelect").addEventListener("change", e => {
+        selectedTownship = e.target.value;
+        renderFilterChips();
+        renderCards();
+      });
+
+      document.getElementById("tagSelect").addEventListener("change", e => {
+        selectedTag = e.target.value;
+        renderFilterChips();
+        renderCards();
+      });
+
       document.getElementById("searchInput").addEventListener("input", e => {
         keyword = e.target.value;
         renderCards();
       });
+
       document.getElementById("resetBtn").addEventListener("click", () => {
         selectedCategory = "全部場域";
         selectedCity = "全部縣市";
         selectedTownship = "全部鄉鎮";
-        selectedTags.clear();
+        selectedTag = "全部類型";
         keyword = "";
         document.getElementById("searchInput").value = "";
         renderFilterChips();

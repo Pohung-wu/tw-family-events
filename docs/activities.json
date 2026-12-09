@@ -1,53 +1,9 @@
 {
-  "updated_at": "2026-12-09 06:02",
-  "total_count": 71,
+  "updated_at": "2026-12-10 00:27",
+  "total_count": 69,
   "events": [
     {
-      "id": "台北市_0f1326e018abe30d",
-      "city": "台北市",
-      "township": "士林區",
-      "village": null,
-      "venue_category": "樂園動物園",
-      "title": "兒童新樂園",
-      "tags": [
-        "親子",
-        "戶外",
-        "快閃"
-      ],
-      "summary": "跳到主要內容區塊 搜尋 搜尋 進階搜尋 分享 您的瀏覽器不支援JavaScript功能，若...",
-      "start_date": "2026-01-20",
-      "end_date": "2026-12-09",
-      "time_desc": "",
-      "location_name": "兒童新樂園",
-      "address": "台北市士林區承德路五段55號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%BA%94%E6%AE%B555%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "兒童新樂園（樂園動物園）",
-      "source_url": "https://www.tcap.taipei"
-    },
-    {
-      "id": "雲林縣_4d12fc3b3da466a6",
-      "city": "雲林縣",
-      "township": "雅軒及鎮",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "北港觀光再添新亮點！武德殿歷史建築修復 2028年打造好食館",
-      "tags": [
-        "節慶"
-      ],
-      "summary": "臺北市 北港觀光再添新亮點！武德殿歷史建築修復 2028年打造好食館 創新聞 創新聞/創小...",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-09",
-      "time_desc": "21:20",
-      "location_name": "雲林縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "慢遊雲林",
-      "source_url": "https://tour.yunlin.gov.tw/mainssl/wdb2/go.php?xmlid=1052977&urlxmlid=1052978"
-    },
-    {
-      "id": "南投縣_4aee58992ab9d190",
+      "id": "南投縣_5948d704a4f0609c",
       "city": "南投縣",
       "township": "草屯鎮",
       "village": null,
@@ -116,7 +72,7 @@
       "source_url": "https://www.huashan1914.com/exhibition/淡水河流域共創"
     },
     {
-      "id": "澎湖縣_13fe05510ad5973a",
+      "id": "澎湖縣_8052d7029c9aafc3",
       "city": "澎湖縣",
       "township": "央內容區",
       "village": null,
@@ -138,7 +94,7 @@
       "source_url": "https://www.phhcc.gov.tw/home.jsp?id=60"
     },
     {
-      "id": "澎湖縣_d30eb1ca4d3c79d7",
+      "id": "澎湖縣_da676580708ad176",
       "city": "澎湖縣",
       "township": "央內容區",
       "village": null,
@@ -160,7 +116,7 @@
       "source_url": "https://www.phhcc.gov.tw/home.jsp?id=50"
     },
     {
-      "id": "台中市_e0cc69db4c82f62c",
+      "id": "台中市_cb333087aec0008e",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -172,8 +128,8 @@
         "節慶"
       ],
       "summary": "::: 首頁 最新消息 活動行事曆 點選喜歡 0 點選喜歡 放大字級 預設字級 縮小字級 ...",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
       "time_desc": "0 點",
       "location_name": "國立自然科學博物館（科博館）",
       "address": "台中市北區館前路1號",
@@ -183,41 +139,18 @@
       "source_url": "https://www.nmns.edu.tw/ch/information/calendar/"
     },
     {
-      "id": "嘉義縣_9ef60428e11f1402",
-      "city": "嘉義縣",
-      "township": "要內容區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "嘉義縣文化觀光局",
-      "tags": [
-        "親子",
-        "購物",
-        "節慶"
-      ],
-      "summary": "跳到主要內容區塊 手機版選單 搜尋 搜尋 進階搜尋 觀光資源 認識嘉義縣 旅遊指南 探索1...",
-      "start_date": "2025-01-17",
-      "end_date": "2026-12-18",
-      "time_desc": "下午2時",
-      "location_name": "嘉義縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/Default.aspx"
-    },
-    {
-      "id": "花蓮縣_3933ebe5407ee96e",
+      "id": "花蓮縣_0ea7dfef25cd562c",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4406",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 2026-12-19 4542",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4406 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4542 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -229,7 +162,30 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15783"
     },
     {
-      "id": "台北市_03f38d578802f4fd",
+      "id": "台北市_8731ed4f34b425cd",
+      "city": "台北市",
+      "township": "中正區",
+      "village": null,
+      "venue_category": "百貨文創",
+      "title": "【華山1914文化創意產業園區】2026.12.12 - 2026.12.13 Uber East 十週年 金八廣場 / 華山劇場 / 忠孝三角 / 中三前廣場 / 樹前草地",
+      "tags": [
+        "展覽",
+        "市集",
+        "快閃"
+      ],
+      "summary": "活動 Uber East 十週年 A A A 收藏活動 Uber Eats 登台十週年，一...",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-20",
+      "time_desc": "",
+      "location_name": "華山1914文化創意產業園區",
+      "address": "台北市中正區八德路一段1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "華山1914文化創意產業園區（百貨文創）",
+      "source_url": "https://www.huashan1914.com/exhibition/Uber East 十週年"
+    },
+    {
+      "id": "台北市_2137269c9d26c3da",
       "city": "台北市",
       "township": "中正區",
       "village": null,
@@ -319,9 +275,9 @@
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=47961"
     },
     {
-      "id": "新北市_5c9dad08adae4e0a",
+      "id": "新北市_b2ac16666d55195d",
       "city": "新北市",
-      "township": "主題燈區",
+      "township": "貢寮區",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行",
@@ -411,12 +367,12 @@
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30"
     },
     {
-      "id": "花蓮縣_cf3b09bb84c4b218",
+      "id": "花蓮縣_0d850b8952439fe1",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12246",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 2026-03-14～12-31 12292",
       "tags": [
         "親子",
         "展覽"
@@ -433,18 +389,18 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15216"
     },
     {
-      "id": "花蓮縣_8d24ef8e371f0524",
+      "id": "花蓮縣_a6c13f0c6e189067",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4394",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 2026-09-13～12-31 4428",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4394 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4428 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -568,7 +524,7 @@
       "source_url": "http://www.skmpark.com/NewInfo/InfoIndex?LangCode=zhtw&MenuUUID=6ff6ae65-3fa3-4e3a-a11e-bf43fcb349ae"
     },
     {
-      "id": "台中市_0f59f57c04552ca1",
+      "id": "台中市_9c227029641f00aa",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -818,7 +774,7 @@
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=55316"
     },
     {
-      "id": "嘉義市_24624c1754725ea4",
+      "id": "嘉義市_755cc42c8eb30e06",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -839,7 +795,7 @@
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1"
     },
     {
-      "id": "彰化縣_a27772c584c7672e",
+      "id": "彰化縣_a7b8210014b6bf24",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -858,6 +814,28 @@
       "recommended_age": null,
       "source_name": "彰化旅遊資訊網",
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5446&chk=e6980673-980f-4c97-a571-8edffd362c15&l=TW"
+    },
+    {
+      "id": "彰化縣_f495f8ed2e58c596",
+      "city": "彰化縣",
+      "township": "要內容區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "☁️ 2027彰化月影燈季｜miffy 快閃店登場！彰化限定玩偶萌翻你的心！ 🐰",
+      "tags": [
+        "快閃",
+        "購物"
+      ],
+      "summary": "跳到主要內容區塊 您的瀏覽器不支援javascript，但不影響網頁內容陳述，如開啟Jav...",
+      "start_date": "2026-12-09",
+      "end_date": "2027-02-28",
+      "time_desc": "17:30",
+      "location_name": "彰化縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "彰化旅遊資訊網",
+      "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5449&chk=35c9ef58-7ed2-451b-af0b-609924ee4cdc&l=TW"
     },
     {
       "id": "高雄市_fe60d4db18e1251a",
@@ -905,7 +883,7 @@
       "source_url": "https://travel.chiayi.gov.tw/StaticPage/ChiayiCalendar"
     },
     {
-      "id": "桃園市_b8d41d7ce6db11a1",
+      "id": "桃園市_0a9986e1b53a309c",
       "city": "桃園市",
       "township": "八德區",
       "village": null,
@@ -927,7 +905,7 @@
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10202"
     },
     {
-      "id": "桃園市_649731add063b085",
+      "id": "桃園市_25b0f2bee11ff723",
       "city": "桃園市",
       "township": "或桃園市",
       "village": null,
@@ -949,7 +927,7 @@
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10324"
     },
     {
-      "id": "桃園市_d69082ab7ac2275d",
+      "id": "桃園市_c5f1e74bf113df71",
       "city": "桃園市",
       "township": "桃園市",
       "village": null,
@@ -971,30 +949,7 @@
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10303"
     },
     {
-      "id": "桃園市_2735df955c7507dd",
-      "city": "桃園市",
-      "township": "八德區",
-      "village": null,
-      "venue_category": "圖書館",
-      "title": "【八德區-景雲分館】1/9(六)14:00-16:00新春玩墨過好年·創意春聯 2027.01.09 其他活動 八德區",
-      "tags": [
-        "親子",
-        "藝文",
-        "節慶"
-      ],
-      "summary": "::: ::: 其他活動 【八德區-景雲分館】1/9(六)14:00-16:00新春玩墨過...",
-      "start_date": "2026-12-04",
-      "end_date": "2027-03-12",
-      "time_desc": "14:00-16:00",
-      "location_name": "景雲分館",
-      "address": "桃園市八德區廣福路218號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%85%AB%E5%BE%B7%E5%8D%80%E5%BB%A3%E7%A6%8F%E8%B7%AF218%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "桃園市立圖書館（總館及13區分館）",
-      "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10402"
-    },
-    {
-      "id": "新北市_2273ce44916be780",
+      "id": "新北市_e1bc0fb75d17c8c9",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -1061,7 +1016,7 @@
       "source_url": "https://south.npm.gov.tw/ExhibitionsDetailC003110.aspx?Cond=39beb118-6ab1-41b4-aa69-b656038980b3&appname=&State="
     },
     {
-      "id": "台北市_19cbd8e42b8e6b4b",
+      "id": "台北市_e21bd91d03559049",
       "city": "台北市",
       "township": "中正區",
       "village": null,
@@ -1073,7 +1028,7 @@
         "快閃"
       ],
       "summary": "快閃店 Hello Kitty台灣感性 快閃店 A A A 收藏活動 Hello Kitt...",
-      "start_date": "2026-10-30",
+      "start_date": "2026-11-09",
       "end_date": "2027-04-06",
       "time_desc": "",
       "location_name": "華山1914文化創意產業園區",
@@ -1084,7 +1039,7 @@
       "source_url": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店"
     },
     {
-      "id": "台中市_805e1320c23645de",
+      "id": "台中市_45088a4136e88638",
       "city": "台中市",
       "township": "北區",
       "village": null,
@@ -1104,29 +1059,6 @@
       "recommended_age": null,
       "source_name": "國立自然科學博物館（科博館）（特展）",
       "source_url": "https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000623/"
-    },
-    {
-      "id": "台北市_8dfb87f393eb7cd3",
-      "city": "台北市",
-      "township": "中正區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "【華山1914文化創意產業園區】2026.12.12 - 2026.12.13 Garmin Playground 運動生活遊樂場 中4B館 米酒作業場",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "summary": "展覽 活動 Garmin Playground 運動生活遊樂場 A A A 收藏活動 《G...",
-      "start_date": "2026-12-12",
-      "end_date": "2027-04-06",
-      "time_desc": "10:00",
-      "location_name": "華山1914文化創意產業園區",
-      "address": "台北市中正區八德路一段1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "華山1914文化創意產業園區（百貨文創）",
-      "source_url": "https://www.huashan1914.com/exhibition/Garmin Playground"
     },
     {
       "id": "苗栗縣_6f8200e56c000193",
@@ -1151,27 +1083,6 @@
       "source_url": "https://lib.miaoli.gov.tw/wSite/lp?ctNode=314&mp=1&idPath=216_220_314"
     },
     {
-      "id": "新北市_2d9e3900214384a1",
-      "city": "新北市",
-      "township": "八里區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "阮ê海海人生-臺韓海洋文化交流特展",
-      "tags": [
-        "展覽"
-      ],
-      "summary": "阮ê海海人生-臺韓海洋文化交流特展 定位點 分享到Facebook 推一下! LINE 給...",
-      "start_date": "2025-11-08",
-      "end_date": "2027-04-18",
-      "time_desc": "",
-      "location_name": "新北市",
-      "address": "新北市八里區博物館路200號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80%E5%8D%9A%E7%89%A9%E9%A4%A8%E8%B7%AF200%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "新北市觀光旅遊網",
-      "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3760"
-    },
-    {
       "id": "新北市_88a1fc2901d9619a",
       "city": "新北市",
       "township": "新莊區",
@@ -1193,7 +1104,28 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811"
     },
     {
-      "id": "新北市_b8cbab540bf5f3da",
+      "id": "新北市_2d9e3900214384a1",
+      "city": "新北市",
+      "township": "八里區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "阮ê海海人生-臺韓海洋文化交流特展",
+      "tags": [
+        "展覽"
+      ],
+      "summary": "阮ê海海人生-臺韓海洋文化交流特展 定位點 分享到Facebook 推一下! LINE 給...",
+      "start_date": "2025-11-08",
+      "end_date": "2027-04-18",
+      "time_desc": "",
+      "location_name": "新北市",
+      "address": "新北市八里區博物館路200號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80%E5%8D%9A%E7%89%A9%E9%A4%A8%E8%B7%AF200%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "新北市觀光旅遊網",
+      "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3760"
+    },
+    {
+      "id": "新北市_73793f960ff586fb",
       "city": "新北市",
       "township": "八里區",
       "village": null,
@@ -1214,7 +1146,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3993"
     },
     {
-      "id": "苗栗縣_62f050d42288bb0e",
+      "id": "苗栗縣_dc80b0c07e0485f9",
       "city": "苗栗縣",
       "township": "見遊憩區",
       "village": null,
@@ -1235,7 +1167,7 @@
       "source_url": "https://miaolitravel.net/Article.aspx?sNo=04008573"
     },
     {
-      "id": "新北市_ee3ac387d0221e42",
+      "id": "新北市_6673bc0186400fa2",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -1278,6 +1210,27 @@
       "recommended_age": null,
       "source_name": "小叮噹科學主題樂園（樂園動物園）",
       "source_url": "https://www.ding-dong.com.tw/park/Season"
+    },
+    {
+      "id": "嘉義縣_e70913f434671cbc",
+      "city": "嘉義縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "阿里山日出印象音樂會",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "配天宮賞燈花 最後異動時間：112/8/31 下午 04:14:00 發布單位：文化觀光局...",
+      "start_date": "2027-08-31",
+      "end_date": "2027-08-31",
+      "time_desc": "下午 04:14",
+      "location_name": "嘉義縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "慢遊嘉義",
+      "source_url": "https://tbocc.cyhg.gov.tw/CusScheduleContent.aspx?n=100712&s=523277&sms=110372"
     },
     {
       "id": "南投縣_391d6e61b2389cf0",
@@ -1526,7 +1479,7 @@
       "source_url": "https://www.xpark.com.tw/news/77"
     },
     {
-      "id": "台中市_ee84874d53c6dfd6",
+      "id": "台中市_d5a3fe881d53664a",
       "city": "台中市",
       "township": "北區",
       "village": null,
