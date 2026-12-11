@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 全台 22 縣市＋知名場館地址補全＋行政標案精準攔截＋同檔期多場次合併版）
+自我驗證閘門（Validation Gate - 全台 22 縣市＋知名場館與親子飯店地址補全＋雜訊攔截＋標題瘦身＋同檔期多場次合併版）
 """
 import datetime
 import json
@@ -14,13 +14,34 @@ STRICT_ADDRESS_REGEX = re.compile(
     r"(?:路|街|大道|段|巷|弄).*?\d+.*?(?:號|樓)"
 )
 
+# 攔截行政標案、常態票價/營運須知、無主題單日講座與網頁分頁導覽列殘骸
 ADMIN_NOISE_REGEX = re.compile(
-    r"(?:BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書)"
+    r"(?:"
+    r"BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書"
+    r"|現場購票|購票優惠總整理|最新專屬優惠|票價表|營業時間|交通指引|入園須知|休園公告|年度行事曆|會員招募"
+    r"|華山文旅學|下一頁\s*>|<\s*上一頁|消息列表|News\s*List"
+    r")",
+    re.IGNORECASE,
 )
 
-# 全台常見親子場館／百貨／公園地標門牌補全表（當官網未寫門牌時自動補齊）
+# 判斷是否為旅宿／親子飯店相關活動
+HOTEL_KEYWORD_REGEX = re.compile(
+    r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊)"
+)
+
+# 標題清洗規則
+_DATE_RANGE_IN_TITLE = re.compile(
+    r"(?:20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*[~～\-–—]\s*(?:20\d{2}[./-])?\d{1,2}[./-]\d{1,2}|20\d{2}[./-]\d{1,2}[./-]\d{1,2})"
+)
+_TIME_IN_TITLE = re.compile(r"[🕒⏰]?\s*\d{1,2}:\d{2}(?:\s*/\s*\d{1,2}:\d{2})*\s*演?")
+_TAIL_NOISE_IN_TITLE = re.compile(
+    r"(?:\s*[|｜]\s*發布日期[:：].*$|\s+(?:表演藝術科|視覺藝術科|展覽演出科|推廣教育科)\b.*$|\s+《[^》]{1,12}\.\.\.\s*活動$|\s+活動$)"
+)
+
+# 全台常見親子場館／百貨／公園／親子飯店地標門牌補全表
 KNOWN_VENUE_ADDRESSES = {
     "六福村": "新竹縣關西鎮仁安里拱子溝60號",
+    "六福莊": "新竹縣關西鎮仁安里拱子溝60號",
     "小叮噹科學主題樂園": "新竹縣新豐鄉康和路199號",
     "綠世界": "新竹縣北埔鄉大湖村7鄰20號",
     "遠東巨城": "新竹市東區中央路229號",
@@ -34,23 +55,48 @@ KNOWN_VENUE_ADDRESSES = {
     "青草湖": "新竹市東區明湖路775巷",
     "南寮漁港": "新竹市北區南寮街261號",
     "新竹漁港": "新竹市北區南寮街261號",
+    "煙波大飯店新竹湖濱館": "新竹市東區明湖路773號",
     "臺北市立動物園": "台北市文山區新光路二段30號",
     "兒童新樂園": "台北市士林區承德路五段55號",
     "科教館": "台北市士林區士商路189號",
     "華山1914": "台北市中正區八德路一段1號",
     "松山文創園區": "台北市信義區光復南路133號",
+    "淡水福容": "新北市淡水區觀海路83號",
+    "板橋凱撒": "新北市板橋區縣民大道二段8號",
     "Xpark": "桃園市中壢區春德路105號",
     "華泰名品城": "桃園市中壢區春德路189號",
     "小人國": "桃園市龍潭區高原路891號",
+    "名人堂花園大飯店": "桃園市龍潭區民生路141巷150號",
+    "大溪笠復威斯汀": "桃園市大溪區日新路166號",
+    "尚順君樂飯店": "苗栗縣頭份市中央路103號",
+    "享沐時光": "苗栗縣苑裡鎮錦山八鄰8-1號",
     "麗寶樂園": "台中市后里區福容路8號",
+    "麗寶福容": "台中市后里區福容路88號",
+    "台中鳳凰酒店": "台中市中區民權路162號",
     "科博館": "台中市北區館前路1號",
     "自然科學博物館": "台中市北區館前路1號",
+    "雲品溫泉酒店": "南投縣魚池鄉中正路23號",
+    "溪頭米堤": "南投縣鹿谷鄉內湖村米堤街1號",
+    "嘉義新悦花園酒店": "嘉義市東區保順路69號",
     "奇美博物館": "台南市仁德區文華路二段66號",
+    "和逸飯店台南西門館": "台南市中西區西門路一段658之2號",
+    "台南晶英酒店": "台南市中西區和意路1號",
     "駁二": "高雄市鹽埕區大勇路1號",
     "衛武營": "高雄市鳳山區三多一路1號",
     "科工館": "高雄市三民區九如一路720號",
+    "義大皇家酒店": "高雄市大樹區學城路一段153號",
+    "義大天悅飯店": "高雄市大樹區義大八街100號",
     "海生館": "屏東縣車城鄉後灣路2號",
+    "墾丁悠活": "屏東縣恆春鎮萬里路27-8號",
+    "墾丁凱撒": "屏東縣恆春鎮墾丁路6號",
+    "蘭城晶英": "宜蘭縣宜蘭市民權路二段36號",
+    "長榮鳳凰酒店": "宜蘭縣礁溪鄉健康路77號",
+    "礁溪老爺": "宜蘭縣礁溪鄉大忠村五峰路69號",
     "遠雄海洋公園": "花蓮縣壽豐鄉鹽寮村福德189號",
+    "遠雄悅來": "花蓮縣壽豐鄉山嶺18號",
+    "瑞穗天合": "花蓮縣瑞穗鄉溫泉路二段368號",
+    "知本老爺": "台東縣卑南鄉龍泉路113巷23號",
+    "台東桂田喜來登": "台東縣台東市正氣路316號",
 }
 
 
@@ -86,6 +132,51 @@ def _enrich_known_address(ev: Dict) -> None:
         ev["map_url"] = f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(query)}"
     else:
         ev["map_url"] = None
+
+
+def _clean_event_fields(ev: Dict) -> None:
+    """清洗冗長標題（剝除日期、場次時間、科室、發布日），並修正年齡誤判與飯店自動歸類"""
+    raw_title = (ev.get("title") or "").strip()
+
+    # 若標題內嵌場次時間且時間欄為空，先抽出填入 time
+    time_m = _TIME_IN_TITLE.search(raw_title)
+    if time_m:
+        extracted_time = re.sub(r"[🕒⏰演\s]", "", time_m.group(0)).replace("/", " / ")
+        if not ev.get("time"):
+            ev["time"] = extracted_time
+        raw_title = _TIME_IN_TITLE.sub(" ", raw_title)
+
+    raw_title = _DATE_RANGE_IN_TITLE.sub(" ", raw_title)
+    raw_title = _TAIL_NOISE_IN_TITLE.sub("", raw_title)
+    raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜")
+    ev["title"] = raw_title
+
+    # 修正推薦歲數誤判（排除週年慶如「40歲以上」等非兒童適齡數字）
+    age_str = str(ev.get("age_range") or "")
+    age_num_m = re.search(r"(\d+)\s*歲", age_str)
+    if age_num_m and int(age_num_m.group(1)) > 18:
+        ev["age_range"] = None
+
+    # 若屬於親子飯店／度假村，自動歸類為「親子飯店」並加上「住宿」標籤
+    combined_text = f"{ev.get('location_name', '')} {ev.get('title', '')}"
+    if HOTEL_KEYWORD_REGEX.search(combined_text):
+        ev["category"] = "親子飯店"
+        tags = list(ev.get("tags") or [])
+        if "住宿" not in tags:
+            tags.append("住宿")
+        if "親子" not in tags:
+            tags.insert(0, "親子")
+        ev["tags"] = tags
+
+
+def _is_garbage_title(title: str) -> bool:
+    """檢查清洗後的標題是否仍為無意義的分頁導覽或空標題"""
+    core = re.sub(r"^【[^】]+】\s*", "", title).strip()
+    if len(core) < 3:
+        return True
+    if re.fullmatch(r"[\d\s<>＞＜\-–—./]+", core):
+        return True
+    return False
 
 
 def _parse_date(date_str: str):
@@ -152,11 +243,14 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
         try:
             with open(OUTPUT_JSON, "r", encoding="utf-8") as f:
                 old_payload = json.load(f)
-                previous_events = [
-                    e for e in old_payload.get("events", [])
-                    if "_demo" not in str(e.get("id", ""))
-                    and not ADMIN_NOISE_REGEX.search(f"{e.get('title', '')} {e.get('summary', '')}")
-                ]
+                for e in old_payload.get("events", []):
+                    if "_demo" in str(e.get("id", "")):
+                        continue
+                    if ADMIN_NOISE_REGEX.search(f"{e.get('title', '')} {e.get('summary', '')}"):
+                        continue
+                    _clean_event_fields(e)
+                    if not _is_garbage_title(e.get("title", "")):
+                        previous_events.append(e)
         except Exception:
             previous_events = []
 
@@ -164,6 +258,11 @@ def validate_and_merge(new_events: List[Dict]) -> Tuple[List[Dict], Dict]:
 
     for ev in new_events:
         if ADMIN_NOISE_REGEX.search(f"{ev.get('title', '')} {ev.get('summary', '')}"):
+            audit_metrics["dropped_admin_noise"] += 1
+            continue
+
+        _clean_event_fields(ev)
+        if _is_garbage_title(ev.get("title", "")):
             audit_metrics["dropped_admin_noise"] += 1
             continue
 

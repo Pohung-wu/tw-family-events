@@ -2,333 +2,315 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <title>台灣親子與週末活動雷達（全台 22 縣市・圖書館・五大園區特展版）</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣親子與週末活動雷達</title>
   <style>
     :root {
       --bg: #f1f5f9;
-      --card: #ffffff;
-      --primary: #2563eb;
-      --primary-light: #eff6ff;
-      --text: #0f172a;
-      --text-sub: #334155;
+      --card-bg: #ffffff;
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --text: #1e293b;
       --muted: #64748b;
       --border: #e2e8f0;
-      --urgent: #dc2626;
-      --urgent-bg: #fef2f2;
-      --soon: #d97706;
-      --soon-bg: #fffbeb;
-      --ok: #059669;
-      --ok-bg: #ecfdf5;
     }
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    html, body {
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
       padding-bottom: 48px;
-      max-width: 100%;
-      overflow-x: hidden;
     }
     header {
-      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
       color: #fff;
-      padding: 12px 16px;
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.14);
-      max-width: 100%;
+      padding: 20px 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15);
     }
     .header-inner {
-      max-width: 1280px;
-      width: 100%;
+      max-width: 1120px;
       margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-      min-width: 0;
-    }
-    .header-inner > div {
-      min-width: 0;
-      max-width: 100%;
     }
     header h1 {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      overflow-wrap: anywhere;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
     }
-    .meta-sub {
-      font-size: 12px;
-      opacity: 0.88;
-      overflow-wrap: anywhere;
+    header p {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-top: 4px;
     }
-    .meta-badge {
-      background: rgba(255, 255, 255, 0.16);
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      max-width: 100%;
-      white-space: nowrap;
-    }
-
     .container {
-      max-width: 1280px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 12px 16px 0;
-      min-width: 0;
+      max-width: 1120px;
+      margin: 16px auto 0;
+      padding: 0 12px;
     }
-
     .filter-panel {
-      background: var(--card);
-      border-radius: 12px;
-      padding: 12px 14px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
       border: 1px solid var(--border);
-      margin-bottom: 12px;
-      max-width: 100%;
-      min-width: 0;
-      overflow: hidden;
     }
     .search-row {
-      margin-bottom: 10px;
-      max-width: 100%;
-      min-width: 0;
+      margin-bottom: 12px;
     }
     .search-input {
       width: 100%;
-      max-width: 100%;
-      min-width: 0;
-      height: 40px;
-      padding: 0 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
+      padding: 11px 14px;
       font-size: 14px;
-      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
       outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      background: #f8fafc;
     }
     .search-input:focus {
+      border-color: var(--accent);
       background: #fff;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
     }
-
+    /* 強制手機版與桌面版皆為左・中・右三欄等寬並排 */
     .select-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 10px;
-      padding-top: 8px;
-      border-top: 1px solid #f1f5f9;
-      min-width: 0;
-      max-width: 100%;
-    }
-    @media (min-width: 768px) {
-      .select-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
     }
     .select-field {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
       min-width: 0;
-      max-width: 100%;
     }
     .filter-label {
-      font-size: 12px;
+      display: block;
+      font-size: 11px;
       font-weight: 700;
-      color: #64748b;
+      color: var(--muted);
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .filter-select {
       width: 100%;
-      max-width: 100%;
-      min-width: 0;
-      height: 40px;
-      padding: 0 10px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 500;
+      padding: 8px 20px 8px 8px;
+      font-size: 13px;
+      font-weight: 600;
       color: var(--text);
       background-color: #fff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
       outline: none;
+      cursor: pointer;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
     }
     .filter-select:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+      border-color: var(--accent);
     }
-
     .township-wrap {
-      margin-top: 10px;
-      background: #f8fafc;
-      border: 1px dashed #cbd5e1;
-      border-radius: 8px;
-      padding: 8px 10px;
       display: none;
-      flex-direction: column;
-      gap: 4px;
-      max-width: 100%;
-      min-width: 0;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
     }
-    .township-wrap.visible {
-      display: flex;
+    .township-wrap.active {
+      display: block;
     }
-
     .result-summary {
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
+      margin: 14px 2px;
       font-size: 13px;
-      color: #475569;
-      margin-bottom: 10px;
-      padding: 0 2px;
-      gap: 8px;
-      max-width: 100%;
-      min-width: 0;
-    }
-    #resultCount {
-      min-width: 0;
-      overflow-wrap: anywhere;
+      color: var(--muted);
+      font-weight: 600;
     }
     .reset-btn {
       background: #fff;
       border: 1px solid #cbd5e1;
-      color: #475569;
-      height: 32px;
-      padding: 0 12px;
-      border-radius: 7px;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
-      white-space: nowrap;
-      flex-shrink: 0;
     }
     .reset-btn:hover {
-      border-color: var(--primary);
-      color: var(--primary);
+      background: #f8fafc;
+      border-color: #94a3b8;
     }
-
     .cards-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr);
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
       gap: 14px;
-      max-width: 100%;
-      min-width: 0;
     }
-    @media (min-width: 680px) {
-      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-    @media (min-width: 1040px) {
-      .cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-
-    .card {
-      background: var(--card);
-      border-radius: 12px;
-      padding: 15px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    .event-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 16px;
       border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.15s, box-shadow 0.15s;
-      max-width: 100%;
-      min-width: 0;
-      overflow: hidden;
-    }
-    .card > div {
-      min-width: 0;
-      max-width: 100%;
-    }
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
     }
     .card-top {
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 8px;
       margin-bottom: 8px;
-      min-width: 0;
-      max-width: 100%;
     }
     .badges {
       display: flex;
       flex-wrap: wrap;
-      gap: 4px;
-      min-width: 0;
-      max-width: 100%;
+      gap: 5px;
     }
-    .city-badge { background: #1e293b; color: #fff; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
-    .town-badge { background: #334155; color: #f8fafc; font-size: 11.5px; font-weight: 500; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
-    .cat-badge { background: #fef3c7; color: #92400e; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
-    .tag-badge { background: var(--primary-light); color: var(--primary); font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px; max-width: 100%; overflow-wrap: anywhere; }
-    .countdown { font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; flex-shrink: 0; max-width: 100%; }
-    .cd-urgent { background: var(--urgent-bg); color: var(--urgent); }
-    .cd-soon   { background: var(--soon-bg); color: var(--soon); }
-    .cd-ok     { background: var(--ok-bg); color: var(--ok); }
-    .cd-upcoming { background: #f1f5f9; color: #475569; }
-    .card-title { font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 6px; line-height: 1.4; overflow-wrap: anywhere; word-break: break-word; }
-    .card-summary { font-size: 13px; color: #475569; margin-bottom: 10px; overflow-wrap: anywhere; word-break: break-word; }
-    .info-list { list-style: none; border-top: 1px dashed var(--border); padding-top: 8px; font-size: 13px; display: flex; flex-direction: column; gap: 5px; min-width: 0; max-width: 100%; }
-    .info-list li { display: flex; align-items: flex-start; gap: 6px; min-width: 0; max-width: 100%; }
-    .info-list li > span:last-child,
-    .info-list li > div { min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
-    .info-icon { flex-shrink: 0; width: 18px; text-align: center; }
-    .map-link { color: var(--primary); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(37, 99, 235, 0.35); overflow-wrap: anywhere; word-break: break-word; }
-    .map-link:hover { border-bottom-color: var(--primary); }
-    .no-addr-note { color: var(--muted); font-size: 12px; }
-    .age-pill { display: inline-block; background: #fdf4ff; color: #86198f; border: 1px solid #f5d0fe; padding: 1px 7px; border-radius: 5px; font-size: 12px; font-weight: 600; max-width: 100%; overflow-wrap: anywhere; }
-    .age-none { color: var(--muted); }
-    .card-footer { margin-top: 10px; padding-top: 8px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); gap: 8px; min-width: 0; max-width: 100%; }
-    .source-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
-    .source-link { color: var(--primary); font-weight: 500; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
-    .source-link:hover { text-decoration: underline; }
-    .empty-state { grid-column: 1 / -1; text-align: center; padding: 48px 16px; background: var(--card); border-radius: 12px; color: var(--muted); overflow-wrap: anywhere; }
+    .badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .badge-city { background: #0f172a; color: #fff; }
+    .badge-town { background: #334155; color: #fff; }
+    .badge-cat { background: #fef3c7; color: #92400e; }
+    .badge-tag { background: #eff6ff; color: #2563eb; }
+    .cd-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cd-urgent { background: #fee2e2; color: #dc2626; }
+    .cd-upcoming { background: #e0f2fe; color: #0284c7; }
+    .cd-normal { background: #dcfce7; color: #16a34a; }
+    .card-venue-sub {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #475569;
+      margin: 4px 0 3px 0;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .card-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+    .card-summary {
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-divider {
+      border: 0;
+      border-top: 1px dashed var(--border);
+      margin: 8px 0 10px;
+    }
+    .meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 13.5px;
+    }
+    .meta-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .meta-label {
+      font-weight: 700;
+      color: #334155;
+      white-space: nowrap;
+    }
+    .meta-val {
+      color: #1e293b;
+      word-break: break-word;
+    }
+    .map-link {
+      color: var(--accent);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+    .age-pill {
+      display: inline-block;
+      background: #fae8ff;
+      color: #86198f;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 1px 8px;
+      border-radius: 6px;
+      border: 1px solid #f0abfc;
+    }
+    .card-footer {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid #f1f5f9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .ext-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .ext-link:hover {
+      text-decoration: underline;
+    }
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 16px;
+      background: #fff;
+      border-radius: 16px;
+      color: var(--muted);
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="header-inner">
-      <div>
-        <h1>台灣親子與週末活動雷達</h1>
-        <div class="meta-sub">全台 22 縣市・圖書館・遊樂園・農場・Outlet・文創・特展彙整</div>
-      </div>
-      <span class="meta-badge" id="updatedAt">載入中...</span>
+      <h1>台灣親子與週末活動雷達</h1>
+      <p id="updatedSubtitle">全台 22 縣市親子場館・親子飯店・樂園・特展・每日自動更新</p>
     </div>
   </header>
 
   <main class="container">
     <section class="filter-panel">
       <div class="search-row">
-        <input type="text" id="searchInput" class="search-input" placeholder="搜尋圖書館、樂園、農場、Outlet、特展、鄉鎮村里（如：芎林、竹北、六福村）..." />
+        <input type="text" id="searchInput" class="search-input" placeholder="搜尋樂園、親子飯店、農場、Outlet、特展、鄉鎮..." />
       </div>
 
       <div class="select-grid">
         <div class="select-field">
-          <label for="categorySelect" class="filter-label">1. 場域類型</label>
+          <label for="categorySelect" class="filter-label">1. 場域</label>
           <select id="categorySelect" class="filter-select"></select>
         </div>
 
         <div class="select-field">
-          <label for="citySelect" class="filter-label">2. 縣市區域</label>
+          <label for="citySelect" class="filter-label">2. 縣市</label>
           <select id="citySelect" class="filter-select"></select>
         </div>
 
         <div class="select-field">
-          <label for="tagSelect" class="filter-label">3. 活動類型</label>
+          <label for="tagSelect" class="filter-label">3. 類型</label>
           <select id="tagSelect" class="filter-select"></select>
         </div>
       </div>
@@ -348,8 +330,8 @@
   </main>
 
   <script>
-    const ALL_CATEGORIES = ["全部場域", "縣市官方觀光", "圖書館", "樂園動物園", "休閒農場", "百貨文創", "Outlet", "特展"];
-    const ALL_TAGS = ["親子", "購物", "快閃", "市集", "展覽", "戶外", "節慶", "藝文"];
+    const ALL_CATEGORIES = ["全部場域", "親子飯店", "樂園動物園", "休閒農場", "百貨文創", "Outlet", "特展", "圖書館", "縣市官方觀光"];
+    const ALL_TAGS = ["全部類型", "親子", "住宿", "購物", "快閃", "市集", "展覽", "戶外", "節慶", "藝文"];
     const ALL_CITIES = [
       "全部縣市",
       "基隆市", "台北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣",
@@ -359,12 +341,23 @@
       "澎湖縣", "金門縣", "連江縣"
     ];
 
-    let rawEvents = [];
-    let selectedCategory = "全部場域";
-    let selectedCity = "全部縣市";
-    let selectedTownship = "全部鄉鎮";
-    let selectedTag = "全部類型";
-    let keyword = "";
+    let allEvents = [];
+    const state = {
+      keyword: "",
+      category: "全部場域",
+      city: "全部縣市",
+      township: "全部鄉鎮",
+      tag: "全部類型"
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
 
     function getTodayMidnight() {
       const now = new Date();
@@ -374,6 +367,7 @@
     function parseLocalDate(isoStr) {
       if (!isoStr) return null;
       const [y, m, d] = isoStr.split("-").map(Number);
+      if (!y || !m || !d) return null;
       return new Date(y, m - 1, d);
     }
 
@@ -390,248 +384,176 @@
 
       if (sDate && sDate > today) {
         const diffStart = Math.round((sDate - today) / msPerDay);
+        const duration = Math.round((eDate - sDate) / msPerDay) + 1;
         return {
           expired: false,
-          label: `${diffStart} 天後開始（共持續 ${Math.round((eDate - sDate) / msPerDay) + 1} 天）`,
+          label: `${diffStart} 天後開始（共持續 ${duration} 天）`,
           cls: "cd-upcoming"
         };
       }
 
       if (diffEnd === 0) return { expired: false, label: "最後 1 天！今日結束", cls: "cd-urgent" };
       if (diffEnd <= 3) return { expired: false, label: `倒數 ${diffEnd} 天結束`, cls: "cd-urgent" };
-      if (diffEnd <= 7) return { expired: false, label: `剩餘 ${diffEnd} 天`, cls: "cd-soon" };
-      return { expired: false, label: `剩餘 ${diffEnd} 天`, cls: "cd-ok" };
+      return { expired: false, label: `剩餘 ${diffEnd} 天`, cls: "cd-normal" };
     }
 
-    function getActiveEvents() {
-      return rawEvents
-        .map(ev => ({ ...ev, _cd: computeCountdown(ev.start_date, ev.end_date) }))
-        .filter(ev => ev._cd && !ev._cd.expired);
-    }
-
-    // 嚴格 AND 交集輔助函式：忽略指定維度（'category' | 'city' | 'township' | 'tag'），套用其餘所有條件
-    function filterByCrossConditions(activeEvents, ignoreDim) {
-      const kw = keyword.trim().toLowerCase();
-      return activeEvents.filter(ev => {
-        const cat = ev.venue_category || "縣市官方觀光";
-        if (ignoreDim !== "category" && selectedCategory !== "全部場域" && cat !== selectedCategory) return false;
-        if (ignoreDim !== "city" && selectedCity !== "全部縣市" && ev.city !== selectedCity) return false;
-        if (ignoreDim !== "township" && ignoreDim !== "city" && selectedCity !== "全部縣市" && selectedTownship !== "全部鄉鎮" && ev.township !== selectedTownship) return false;
-        if (ignoreDim !== "tag" && selectedTag !== "全部類型") {
-          if (!(ev.tags || []).includes(selectedTag)) return false;
-        }
-        if (kw) {
-          const hay = `${ev.title} ${ev.summary} ${ev.location_name} ${ev.address || ""} ${ev.city} ${ev.township || ""} ${ev.village || ""} ${cat}`.toLowerCase();
-          if (!hay.includes(kw)) return false;
-        }
-        return true;
-      });
-    }
-
-    function renderFilterChips() {
-      const activeEvents = getActiveEvents();
-
-      // 1. 場域類型計數（套用：搜尋字 + 縣市 + 鄉鎮 + 活動類型）
-      const baseForCat = filterByCrossConditions(activeEvents, "category");
-      const catCountMap = {};
-      baseForCat.forEach(ev => {
-        const cat = ev.venue_category || "縣市官方觀光";
-        catCountMap[cat] = (catCountMap[cat] || 0) + 1;
-      });
-
-      if (selectedCategory !== "全部場域" && !(catCountMap[selectedCategory] > 0)) {
-        selectedCategory = "全部場域";
+    function matchesFilters(ev, ignoreDim = null) {
+      if (ignoreDim !== "keyword" && state.keyword) {
+        const kw = state.keyword.toLowerCase();
+        const hay = [
+          ev.title, ev.city, ev.township, ev.category,
+          ev.location_name, ev.address, ev.summary, ...(ev.tags || [])
+        ].join(" ").toLowerCase();
+        if (!hay.includes(kw)) return false;
       }
+      if (ignoreDim !== "category" && state.category !== "全部場域") {
+        if (ev.category !== state.category) return false;
+      }
+      if (ignoreDim !== "city" && state.city !== "全部縣市") {
+        if (ev.city !== state.city) return false;
+        if (ignoreDim !== "township" && state.township !== "全部鄉鎮") {
+          if ((ev.township || "") !== state.township) return false;
+        }
+      }
+      if (ignoreDim !== "tag" && state.tag !== "全部類型") {
+        if (!(ev.tags || []).includes(state.tag)) return false;
+      }
+      return true;
+    }
 
-      const visibleCats = ALL_CATEGORIES.filter(c => c === "全部場域" || (catCountMap[c] || 0) > 0);
+    function populateSelect(selectEl, items, currentVal, countFn) {
+      selectEl.innerHTML = items.map(val => {
+        const cnt = countFn(val);
+        const selected = val === currentVal ? "selected" : "";
+        return `<option value="${escapeHtml(val)}" ${selected}>${escapeHtml(val)} (${cnt})</option>`;
+      }).join("");
+    }
+
+    function renderUI() {
       const catSelect = document.getElementById("categorySelect");
-      catSelect.innerHTML = visibleCats.map(cat => {
-        const cnt = cat === "全部場域" ? baseForCat.length : (catCountMap[cat] || 0);
-        return `<option value="${escapeHtml(cat)}">${escapeHtml(cat)}（${cnt}）</option>`;
-      }).join("");
-      catSelect.value = selectedCategory;
-
-      // 2. 縣市區域計數（套用：搜尋字 + 場域類型 + 活動類型）
-      const baseForCity = filterByCrossConditions(activeEvents, "city");
-      const cityCountMap = {};
-      baseForCity.forEach(ev => {
-        cityCountMap[ev.city] = (cityCountMap[ev.city] || 0) + 1;
-      });
-
-      if (selectedCity !== "全部縣市" && !(cityCountMap[selectedCity] > 0)) {
-        selectedCity = "全部縣市";
-        selectedTownship = "全部鄉鎮";
-      }
-
-      const visibleCities = ALL_CITIES.filter(city => city === "全部縣市" || (cityCountMap[city] || 0) > 0);
       const citySelect = document.getElementById("citySelect");
-      citySelect.innerHTML = visibleCities.map(city => {
-        const cnt = city === "全部縣市" ? baseForCity.length : (cityCountMap[city] || 0);
-        return `<option value="${escapeHtml(city)}">${escapeHtml(city)}（${cnt}）</option>`;
-      }).join("");
-      citySelect.value = selectedCity;
-
-      // 2.5 鄉鎮市區計數（套用：搜尋字 + 場域類型 + 已選縣市 + 活動類型）
+      const tagSelect = document.getElementById("tagSelect");
       const townshipBox = document.getElementById("townshipBox");
       const townshipSelect = document.getElementById("townshipSelect");
-      if (selectedCity !== "全部縣市") {
-        const baseForTown = filterByCrossConditions(activeEvents, "township");
-        const townCountMap = {};
-        baseForTown.forEach(ev => {
-          if (ev.township) townCountMap[ev.township] = (townCountMap[ev.township] || 0) + 1;
-        });
-        const towns = Object.keys(townCountMap);
+
+      populateSelect(catSelect, ALL_CATEGORIES, state.category, val =>
+        allEvents.filter(ev => matchesFilters(ev, "category") && (val === "全部場域" || ev.category === val)).length
+      );
+
+      populateSelect(citySelect, ALL_CITIES, state.city, val =>
+        allEvents.filter(ev => matchesFilters(ev, "city") && (val === "全部縣市" || ev.city === val)).length
+      );
+
+      populateSelect(tagSelect, ALL_TAGS, state.tag, val =>
+        allEvents.filter(ev => matchesFilters(ev, "tag") && (val === "全部類型" || (ev.tags || []).includes(val))).length
+      );
+
+      if (state.city !== "全部縣市") {
+        const cityEvents = allEvents.filter(ev => matchesFilters(ev, "township"));
+        const towns = Array.from(new Set(cityEvents.map(e => e.township).filter(Boolean)));
         if (towns.length > 0) {
-          if (selectedTownship !== "全部鄉鎮" && !towns.includes(selectedTownship)) {
-            selectedTownship = "全部鄉鎮";
-          }
-          townshipBox.classList.add("visible");
+          townshipBox.classList.add("active");
           const townOptions = ["全部鄉鎮", ...towns];
-          townshipSelect.innerHTML = townOptions.map(tw => {
-            const cnt = tw === "全部鄉鎮" ? baseForTown.length : townCountMap[tw];
-            return `<option value="${escapeHtml(tw)}">${escapeHtml(tw)}（${cnt}）</option>`;
-          }).join("");
-          townshipSelect.value = selectedTownship;
+          if (!townOptions.includes(state.township)) state.township = "全部鄉鎮";
+          populateSelect(townshipSelect, townOptions, state.township, val =>
+            cityEvents.filter(ev => val === "全部鄉鎮" || ev.township === val).length
+          );
         } else {
-          selectedTownship = "全部鄉鎮";
-          townshipBox.classList.remove("visible");
+          townshipBox.classList.remove("active");
+          state.township = "全部鄉鎮";
         }
       } else {
-        selectedTownship = "全部鄉鎮";
-        townshipBox.classList.remove("visible");
+        townshipBox.classList.remove("active");
+        state.township = "全部鄉鎮";
       }
 
-      // 3. 活動類型計數（套用：搜尋字 + 場域類型 + 縣市 + 鄉鎮）
-      const baseForTag = filterByCrossConditions(activeEvents, "tag");
-      const tagCountMap = {};
-      baseForTag.forEach(ev => {
-        (ev.tags || []).forEach(t => {
-          tagCountMap[t] = (tagCountMap[t] || 0) + 1;
-        });
-      });
+      const matched = allEvents.filter(ev => matchesFilters(ev));
+      document.getElementById("resultCount").textContent = `顯示 ${matched.length} 筆進行中 / 即將登場活動`;
 
-      if (selectedTag !== "全部類型" && !(tagCountMap[selectedTag] > 0)) {
-        selectedTag = "全部類型";
-      }
-
-      const visibleTags = ALL_TAGS.filter(t => (tagCountMap[t] || 0) > 0);
-      const tagSelect = document.getElementById("tagSelect");
-      const tagOptions = ["全部類型", ...visibleTags];
-      tagSelect.innerHTML = tagOptions.map(tag => {
-        if (tag === "全部類型") {
-          return `<option value="全部類型">全部類型（${baseForTag.length}）</option>`;
-        }
-        const cnt = tagCountMap[tag] || 0;
-        return `<option value="${escapeHtml(tag)}">${escapeHtml(tag)}（${cnt}）</option>`;
-      }).join("");
-      tagSelect.value = selectedTag;
-    }
-
-    function escapeHtml(str) {
-      if (!str) return "";
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function cleanNoisySummary(summary) {
-      if (!summary) return "";
-      return String(summary)
-        .replace(/^(?:跳到主要內容區塊|Skip to content|搜尋|進階搜尋|分享|您的瀏覽器不支援\s*JavaScript功能[，,、]?若?)+/gi, "")
-        .trim();
-    }
-
-    function isRedundantTimeDesc(startDate, endDate, timeDesc) {
-      if (!timeDesc) return true;
-      const norm = s => String(s).replace(/\s+/g, "").replace(/[~～至\-]/g, "-");
-      const nTime = norm(timeDesc);
-      const nRange = norm(`${startDate}-${endDate}`);
-      const nSingle = norm(startDate);
-      return nTime === nRange || nTime === nSingle;
-    }
-
-    function renderCards() {
       const container = document.getElementById("cardsContainer");
-      const filtered = filterByCrossConditions(getActiveEvents(), null);
-
-      document.getElementById("resultCount").textContent = `顯示 ${filtered.length} 筆進行中／即將登場活動`;
-
-      if (filtered.length === 0) {
-        container.innerHTML = `<div class="empty-state">目前沒有符合篩選條件的活動，試著切換其他場域、縣市或清除標籤看看！</div>`;
+      if (matched.length === 0) {
+        container.innerHTML = `<div class="empty-state">目前沒有完全符合條件的活動，試試切換其他縣市或按下「清除全部篩選」吧！</div>`;
         return;
       }
 
-      container.innerHTML = filtered.map(ev => {
-        const tagsHtml = (ev.tags || []).map(t => `<span class="tag-badge">${escapeHtml(t)}</span>`).join("");
-        const adminSub = [ev.township, ev.village].filter(Boolean).join(" · ");
-        const townBadgeHtml = adminSub ? `<span class="town-badge">${escapeHtml(adminSub)}</span>` : "";
-        const catBadgeHtml = ev.venue_category && ev.venue_category !== "縣市官方觀光"
-          ? `<span class="cat-badge">${escapeHtml(ev.venue_category)}</span>`
+      container.innerHTML = matched.map(ev => {
+        const cd = ev._cd;
+        let rawT = ev.title || "";
+        let venueSub = "";
+        const mVenue = rawT.match(/^【([^】]+)】\s*(.*)$/);
+        if (mVenue) {
+          venueSub = mVenue[1].trim();
+          rawT = mVenue[2].trim();
+        }
+        if (!venueSub && ev.location_name) {
+          venueSub = ev.location_name;
+        }
+        const venueSubHtml = venueSub ? `<div class="card-venue-sub">📍 ${escapeHtml(venueSub)}</div>` : "";
+        const titleHtml = escapeHtml(rawT);
+
+        const dateText = ev.start_date === ev.end_date
+          ? ev.start_date
+          : `${ev.start_date} ~ ${ev.end_date}`;
+
+        const tagsHtml = (ev.tags || [])
+          .map(t => `<span class="badge badge-tag">${escapeHtml(t)}</span>`)
+          .join("");
+
+        const townBadge = ev.township
+          ? `<span class="badge badge-town">${escapeHtml(ev.township)}</span>`
           : "";
 
-        const dateLabel = ev.start_date === ev.end_date
-          ? escapeHtml(ev.start_date)
-          : `${escapeHtml(ev.start_date)} ～ ${escapeHtml(ev.end_date)}`;
+        const timeRow = ev.time
+          ? `<div class="meta-row"><span class="meta-label">⏰ 時間：</span><span class="meta-val">${escapeHtml(ev.time)}</span></div>`
+          : "";
 
-        const timeRowHtml = isRedundantTimeDesc(ev.start_date, ev.end_date, ev.time_desc)
-          ? ""
-          : `<li><span class="info-icon">⏰</span><span><strong>時間：</strong>${escapeHtml(ev.time_desc)}</span></li>`;
-
-        let locationHtml = "";
+        let addrHtml = "";
         if (ev.address && ev.map_url) {
-          locationHtml = `
-            <div>
-              <div><strong>${escapeHtml(ev.location_name)}</strong></div>
-              <a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener noreferrer">
-                📍 ${escapeHtml(ev.address)}（開啟地圖）
-              </a>
-            </div>`;
-        } else {
-          locationHtml = `
-            <div>
-              <span>${escapeHtml(ev.location_name)}</span>
-              <span class="no-addr-note">（官方未提供門牌地址）</span>
-            </div>`;
+          addrHtml = `<div style="margin-top:2px;">📍 <a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">${escapeHtml(ev.address)}（開啟地圖）</a></div>`;
+        } else if (ev.map_url) {
+          addrHtml = `<div style="margin-top:2px;">📍 <a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">開啟 Google 地圖搜尋</a></div>`;
         }
 
-        const ageHtml = ev.recommended_age
-          ? `<span class="age-pill">${escapeHtml(ev.recommended_age)}</span>`
-          : `<span class="age-none">官方未特別標註年齡限制</span>`;
+        const ageHtml = ev.age_range
+          ? `<span class="age-pill">${escapeHtml(ev.age_range)}</span>`
+          : `<span style="color:#64748b;">官方未特別標註年齡限制</span>`;
 
-        const sourceHtml = ev.source_url
-          ? `<a class="source-link" href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">官方公告原文 ↗</a>`
-          : `<span>${escapeHtml(ev.source_name || "官方觀光資料")}</span>`;
-
-        const cleanedSummary = cleanNoisySummary(ev.summary);
+        const summaryHtml = ev.summary
+          ? `<p class="card-summary">${escapeHtml(ev.summary)}</p>`
+          : "";
 
         return `
-          <article class="card">
+          <article class="event-card">
             <div>
               <div class="card-top">
                 <div class="badges">
-                  <span class="city-badge">${escapeHtml(ev.city)}</span>
-                  ${townBadgeHtml}
-                  ${catBadgeHtml}
+                  <span class="badge badge-city">${escapeHtml(ev.city || "")}</span>
+                  ${townBadge}
+                  <span class="badge badge-cat">${escapeHtml(ev.category || "")}</span>
                   ${tagsHtml}
                 </div>
-                <span class="countdown ${ev._cd.cls}">${escapeHtml(ev._cd.label)}</span>
+                <span class="cd-pill ${cd.cls}">${escapeHtml(cd.label)}</span>
               </div>
-              <h2 class="card-title">${escapeHtml(ev.title)}</h2>
-              ${cleanedSummary ? `<p class="card-summary">${escapeHtml(cleanedSummary)}</p>` : ""}
+              ${venueSubHtml}
+              <h2 class="card-title">${titleHtml}</h2>
+              ${summaryHtml}
+              <hr class="card-divider" />
+              <div class="meta-list">
+                <div class="meta-row"><span class="meta-label">📅 日期：</span><span class="meta-val">${escapeHtml(dateText)}</span></div>
+                ${timeRow}
+                <div class="meta-row">
+                  <span class="meta-label">📌 地點：</span>
+                  <div class="meta-val">
+                    <strong>${escapeHtml(ev.location_name || venueSub || ev.city || "")}</strong>
+                    ${addrHtml}
+                  </div>
+                </div>
+                <div class="meta-row"><span class="meta-label">👶 推薦歲數：</span><div class="meta-val">${ageHtml}</div></div>
+              </div>
             </div>
-            <div>
-              <ul class="info-list">
-                <li><span class="info-icon">📅</span><span><strong>日期：</strong>${dateLabel}</span></li>
-                ${timeRowHtml}
-                <li><span class="info-icon">📌</span>${locationHtml}</li>
-                <li><span class="info-icon">👶</span><span><strong>推薦歲數：</strong>${ageHtml}</span></li>
-              </ul>
-              <div class="card-footer">
-                <span class="source-name">來源：${escapeHtml(ev.source_name || "縣市觀光網")}</span>
-                ${sourceHtml}
-              </div>
+            <div class="card-footer">
+              <span>來源：${escapeHtml(ev.source_name || "")}</span>
+              ${ev.source_url ? `<a class="ext-link" href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener">官方公告原文 ↗</a>` : ""}
             </div>
           </article>
         `;
@@ -639,62 +561,56 @@
     }
 
     async function init() {
-      renderFilterChips();
-
-      document.getElementById("categorySelect").addEventListener("change", e => {
-        selectedCategory = e.target.value;
-        renderFilterChips();
-        renderCards();
-      });
-
-      document.getElementById("citySelect").addEventListener("change", e => {
-        selectedCity = e.target.value;
-        selectedTownship = "全部鄉鎮";
-        renderFilterChips();
-        renderCards();
-      });
-
-      document.getElementById("townshipSelect").addEventListener("change", e => {
-        selectedTownship = e.target.value;
-        renderFilterChips();
-        renderCards();
-      });
-
-      document.getElementById("tagSelect").addEventListener("change", e => {
-        selectedTag = e.target.value;
-        renderFilterChips();
-        renderCards();
-      });
-
-      document.getElementById("searchInput").addEventListener("input", e => {
-        keyword = e.target.value;
-        renderFilterChips();
-        renderCards();
-      });
-
-      document.getElementById("resetBtn").addEventListener("click", () => {
-        selectedCategory = "全部場域";
-        selectedCity = "全部縣市";
-        selectedTownship = "全部鄉鎮";
-        selectedTag = "全部類型";
-        keyword = "";
-        document.getElementById("searchInput").value = "";
-        renderFilterChips();
-        renderCards();
-      });
-
       try {
-        const resp = await fetch("./activities.json?t=" + Date.now());
-        const data = await resp.json();
-        rawEvents = data.events || [];
-        document.getElementById("updatedAt").textContent = `資料更新：${data.generated_at || data.updated_at || "剛剛"}`;
-        renderFilterChips();
-        renderCards();
+        const res = await fetch(`./activities.json?t=${Date.now()}`);
+        const data = await res.json();
+        const rawList = Array.isArray(data) ? data : (data.events || []);
+
+        if (data.updated_at) {
+          document.getElementById("updatedSubtitle").textContent =
+            `全台 22 縣市親子場館・親子飯店・樂園・特展（資料更新：${data.updated_at.slice(0, 16).replace("T", " ")}）`;
+        }
+
+        allEvents = rawList
+          .map(ev => ({ ...ev, _cd: computeCountdown(ev.start_date, ev.end_date) }))
+          .filter(ev => ev._cd && !ev._cd.expired);
+
+        renderUI();
       } catch (err) {
-        document.getElementById("cardsContainer").innerHTML =
-          `<div class="empty-state">無法讀取 activities.json，請確認是否透過本地伺服器或靜態網站開啟。</div>`;
+        document.getElementById("resultCount").textContent = "資料載入失敗，請稍後重新整理";
       }
     }
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.keyword = e.target.value.trim();
+      renderUI();
+    });
+    document.getElementById("categorySelect").addEventListener("change", e => {
+      state.category = e.target.value;
+      renderUI();
+    });
+    document.getElementById("citySelect").addEventListener("change", e => {
+      state.city = e.target.value;
+      state.township = "全部鄉鎮";
+      renderUI();
+    });
+    document.getElementById("townshipSelect").addEventListener("change", e => {
+      state.township = e.target.value;
+      renderUI();
+    });
+    document.getElementById("tagSelect").addEventListener("change", e => {
+      state.tag = e.target.value;
+      renderUI();
+    });
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      state.keyword = "";
+      state.category = "全部場域";
+      state.city = "全部縣市";
+      state.township = "全部鄉鎮";
+      state.tag = "全部類型";
+      document.getElementById("searchInput").value = "";
+      renderUI();
+    });
 
     init();
   </script>
