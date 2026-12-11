@@ -247,4 +247,7 @@ def fetch_venues_and_parks() -> List[Dict]:
                 "source_url": detail_url,
             })
 
-    return collected-e \nfetch_all_venues_and_parks = fetch_venues_and_parks
+    return collected
+
+
+fetch_all_venues_and_parks = fetch_venues_and_parks
