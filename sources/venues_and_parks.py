@@ -226,10 +226,20 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
         age_range = _extract_age(detail_text)
         summary_clean = re.sub(r"\s+", " ", detail_text).strip()[:160]
         uid = hashlib.md5(f"{venue_name}_{raw_title}_{detail_url}".encode("utf-8")).hexdigest()[:12]
+        full_title = f"【{venue_name}】 {raw_title}"
 
         items.append({
             "id": f"venue_{uid}",
-            "title": f"【{venue_name}】 {raw_title}",
+            "raw_title": full_title,
+            "raw_text": detail_text,
+            "url": detail_url,
+            "source_category": category,
+            "hint_city": city,
+            "hint_township": township,
+            "hint_venue": venue_name,
+            "hint_address": address,
+            "hint_tags": list(tags),
+            "title": full_title,
             "category": category,
             "city": city,
             "township": township,
