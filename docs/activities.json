@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 02:44",
-  "total_count": 81,
+  "updated_at": "2026-12-12 06:02",
+  "total_count": 79,
   "events": [
     {
       "id": "桃園市_52f764e1efb5cfec",
@@ -47,25 +47,25 @@
       "source_url": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店"
     },
     {
-      "id": "台中市_13df25766b6b6862",
-      "city": "台中市",
-      "township": "南屯區",
+      "id": "彰化縣_76e0e7a320979717",
+      "city": "彰化縣",
+      "township": null,
       "village": null,
       "venue_category": "縣市官方觀光",
-      "title": "舞鈴劇場《山海天光_光耀台中》",
+      "title": "☁️ 2027彰化月影燈季｜12/12夢幻點燈，跟著 miffy 一起出發！ 🐰✨",
       "tags": [
-        "快閃"
+        "戶外"
       ],
-      "summary": "::: 首頁 最新消息 活動年曆 定位點 舞鈴劇場《山海天光_光耀台中》 更新日期：202...",
-      "start_date": "2026-12-11",
+      "summary": "彰化旅遊資訊網 伺服器未回應，已通知系統人員處理 造成您的不便敬請見諒，或請點此進入新版 ...",
+      "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "time_desc": "𝟭𝟵:𝟬𝟬",
-      "location_name": "台中市",
-      "address": "臺中市南屯區臺中市南屯區田心里文心路一段289號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E7%94%B0%E5%BF%83%E9%87%8C%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%80%E6%AE%B5289%E8%99%9F",
+      "time_desc": "",
+      "location_name": "彰化縣",
+      "address": null,
+      "map_url": null,
       "recommended_age": null,
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10503"
+      "source_name": "彰化旅遊資訊網",
+      "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5451&chk=d8b1c8a6-3b48-4beb-86c9-ca0d982e4f83&l=TW"
     },
     {
       "id": "新竹縣_af4033cf7a457a10",
@@ -264,7 +264,7 @@
       "source_url": "https://south.npm.gov.tw/Visit/Traffic/FerryBus.htm"
     },
     {
-      "id": "南投縣_cb96a47779b90881",
+      "id": "南投縣_828c87eaa777bb36",
       "city": "南投縣",
       "township": "草屯鎮",
       "village": null,
@@ -332,18 +332,18 @@
       "source_url": "https://www.kmfa.gov.tw/Exhibition.aspx"
     },
     {
-      "id": "花蓮縣_d9a069d15887282c",
+      "id": "花蓮縣_f025f16e0afc1553",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4884",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4900",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4884 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4900 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -355,18 +355,18 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15783"
     },
     {
-      "id": "花蓮縣_b413d70391d9a170",
+      "id": "花蓮縣_d6a5355963c64dfd",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": null,
       "venue_category": "圖書館",
-      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 254",
+      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 292",
       "tags": [
         "親子",
         "展覽",
         "節慶"
       ],
-      "summary": "公告日期：2026-12-11 254 分享到Facebook 分享到X 分享到微博 分享...",
+      "summary": "公告日期：2026-12-11 292 分享到Facebook 分享到X 分享到微博 分享...",
       "start_date": "2026-12-11",
       "end_date": "2026-12-19",
       "time_desc": "02:00",
@@ -531,7 +531,7 @@
       "source_url": "https://www.farm.com.tw/news_detail.php?id=314"
     },
     {
-      "id": "澎湖縣_dd43d881eb075e86",
+      "id": "澎湖縣_8736e7eb5eb48b43",
       "city": "澎湖縣",
       "township": "央內容區",
       "village": null,
@@ -620,29 +620,6 @@
       "source_name": "走馬瀨農場（休閒農場）",
       "source_url": "https://www.farm.com.tw/news_detail.php?id=305",
       "time": "13:30"
-    },
-    {
-      "id": "新北市_64dae3a8f0c3adff",
-      "city": "新北市",
-      "township": "主題燈區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行",
-      "tags": [
-        "親子",
-        "市集",
-        "購物"
-      ],
-      "summary": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行 定位點 分享到Facebook ...",
-      "start_date": "2026-11-13",
-      "end_date": "2026-12-27",
-      "time_desc": "17:30至23:00",
-      "location_name": "新北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "新北市觀光旅遊網",
-      "source_url": "https://newtaipei.travel/zh-tw/column/1107"
     },
     {
       "id": "高雄市_8b9ec7dea6b8360f",
@@ -822,12 +799,12 @@
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30"
     },
     {
-      "id": "花蓮縣_4fae494b96c9c931",
+      "id": "花蓮縣_f4be7336c9dadae0",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12440",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12452",
       "tags": [
         "親子",
         "展覽"
@@ -844,18 +821,39 @@
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15216"
     },
     {
-      "id": "花蓮縣_992e365cef44f21b",
+      "id": "台中市_2834e3fbf30be417",
+      "city": "台中市",
+      "township": "南屯區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "2026 嗨刻臺中",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "::: 首頁 最新消息 活動年曆 定位點 2026 嗨刻臺中 更新日期：2026-09-2...",
+      "start_date": "2026-07-01",
+      "end_date": "2026-12-31",
+      "time_desc": "09:00～12:00",
+      "location_name": "台中市",
+      "address": "臺中市南屯區文心南三路302號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E5%8D%97%E4%B8%89%E8%B7%AF302%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10262"
+    },
+    {
+      "id": "花蓮縣_761660954ca8d819",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 4556",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 4566",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4556 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4566 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -1002,7 +1000,7 @@
       "source_url": "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6294"
     },
     {
-      "id": "嘉義市_087a83b24cdecafd",
+      "id": "嘉義市_2b9244624e88402b",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -1342,7 +1340,7 @@
       "source_url": "https://www.nstm.gov.tw/Reference/BigScreenMovie"
     },
     {
-      "id": "嘉義市_f52a99db669d64fc",
+      "id": "嘉義市_7e1b8e126a722996",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -1363,7 +1361,7 @@
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1"
     },
     {
-      "id": "彰化縣_a7ed25ccb620e57a",
+      "id": "彰化縣_6b477ba85b51861d",
       "city": "彰化縣",
       "township": "要內容區",
       "village": null,
@@ -1382,50 +1380,6 @@
       "recommended_age": null,
       "source_name": "彰化旅遊資訊網",
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5446&chk=e6980673-980f-4c97-a571-8edffd362c15&l=TW"
-    },
-    {
-      "id": "彰化縣_0d5d6c69f0387416",
-      "city": "彰化縣",
-      "township": "要內容區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "☁️ 2027彰化月影燈季｜miffy 快閃店登場！彰化限定玩偶萌翻你的心！ 🐰",
-      "tags": [
-        "快閃",
-        "購物"
-      ],
-      "summary": "跳到主要內容區塊 您的瀏覽器不支援javascript，但不影響網頁內容陳述，如開啟Jav...",
-      "start_date": "2026-12-09",
-      "end_date": "2027-02-28",
-      "time_desc": "17:30",
-      "location_name": "彰化縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "彰化旅遊資訊網",
-      "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5449&chk=35c9ef58-7ed2-451b-af0b-609924ee4cdc&l=TW"
-    },
-    {
-      "id": "彰化縣_24f77c8923e058d6",
-      "city": "彰化縣",
-      "township": "要內容區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "☁️ 2027彰化月影燈季｜12/12夢幻點燈，跟著 miffy 一起出發！ 🐰✨",
-      "tags": [
-        "快閃",
-        "購物"
-      ],
-      "summary": "跳到主要內容區塊 您的瀏覽器不支援javascript，但不影響網頁內容陳述，如開啟Jav...",
-      "start_date": "2026-12-10",
-      "end_date": "2027-02-28",
-      "time_desc": "12 點",
-      "location_name": "彰化縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "彰化旅遊資訊網",
-      "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5451&chk=d8b1c8a6-3b48-4beb-86c9-ca0d982e4f83&l=TW"
     },
     {
       "id": "嘉義市_c1888e58ca17866d",
@@ -1606,7 +1560,7 @@
       "source_url": "https://south.npm.gov.tw/Japanese"
     },
     {
-      "id": "新北市_41bfec416be5f5ec",
+      "id": "新北市_f6d67b865ffd64ce",
       "city": "新北市",
       "township": "中和區",
       "village": "中安里",
@@ -1759,7 +1713,7 @@
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811"
     },
     {
-      "id": "新北市_e199cc130283d739",
+      "id": "新北市_b7351279a0138e02",
       "city": "新北市",
       "township": "八里區",
       "village": null,
