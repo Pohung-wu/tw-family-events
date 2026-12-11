@@ -257,11 +257,10 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
 
     return items
 
-
-def fetch_venues_and_parks() -> Tuple[List[Dict], Dict]:
+def fetch_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
     today = datetime.date.today()
     collected: List[Dict] = []
-    status_map: Dict = {}
+    status_map: Dict[str, str] = {}
 
     with ThreadPoolExecutor(max_workers=16) as executor:
         future_to_venue = {executor.submit(_scrape_single_venue, v, today): v[0] for v in VENUES_CATALOG}
@@ -270,12 +269,10 @@ def fetch_venues_and_parks() -> Tuple[List[Dict], Dict]:
             try:
                 res = fut.result()
                 collected.extend(res)
-                status_map[v_name] = {"status": "OK", "count": len(res)}
+                status_map[v_name] = f"OK ({len(res)} 筆)"
             except Exception as exc:
-                status_map[v_name] = {"status": "ERROR", "count": 0, "error": str(exc)}
+                status_map[v_name] = f"ERROR ({exc})"
 
     print(f"    [1B] 平行採集完成：共 {len(VENUES_CATALOG)} 個場館/飯店入口，取得 {len(collected)} 筆資料")
     return collected, status_map
-
-
 fetch_all_venues_and_parks = fetch_venues_and_parks
