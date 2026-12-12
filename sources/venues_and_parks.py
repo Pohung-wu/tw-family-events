@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-1B 固定場館來源（多執行緒平行採集版：全台遊樂園、動物園、水族館、休閒農場、百貨文創、Outlet、全台親子飯店、如果兒童劇團、Klook 親子體驗）
+1B 固定場館與多元平台來源（多執行緒平行採集版：全台樂園動物園、休閒農場、百貨文創、Outlet、20間親子飯店、如果兒童劇團、Klook、文化部全國藝文活動網）
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime
@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import urllib.parse
+import xml.etree.ElementTree as ET
 from typing import Dict, List, Optional, Tuple
 import requests
 from bs4 import BeautifulSoup
@@ -64,10 +65,8 @@ VENUES_CATALOG = [
     ("Big City 遠東巨城購物中心", "百貨文創", "新竹市", "東區", "新竹市東區中央路229號", ["購物", "快閃", "親子", "節慶"], "https://www.fecityonline.com/BigCity/event", True, "event"),
     ("新竹市文化局藝文活動", "百貨文創", "新竹市", "北區", "新竹市北區東大路二段15巷1號", ["藝文", "親子", "展覽"], "https://culture.hccg.gov.tw/ch/home.jsp?id=285&parentpath=0,3", True, "cont.jsp"),
     ("遠東百貨竹北店", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市莊敬北路18號", ["購物", "親子", "快閃", "節慶"], "https://www.feds.com.tw/tw/72/Event", True, "Event"),
-    ("新竹縣政府文化局（最新公告）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "市集"], "https://www.hchcc.gov.tw/News.aspx?n=45&sms=9042", True, "News_Content"),
     ("新竹縣政府文化局演藝廳", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "展覽"], "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActList?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&page=1", True, "ActDetail"),
     ("新竹縣政府文化局演藝廳", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "展覽"], "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActList?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&page=2", True, "ActDetail"),
-    ("新竹竹北LIFE（週末在地活動）", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市", ["親子", "市集", "藝文", "節慶"], "https://hsinchu-zhubei-life.tw/", False, ""),
     ("審計新村文創聚落", "百貨文創", "台中市", "西區", "台中市西區民生路368巷", ["市集", "藝文"], "https://www.shenji368.com.tw/news/", True, "news"),
     ("藍晒圖文創園區", "百貨文創", "台南市", "南區", "台南市南區西門路一段689巷12號", ["市集", "藝文"], "https://bcp.culture.tainan.gov.tw/news", True, "news"),
     ("駁二藝術特區", "百貨文創", "高雄市", "鹽埕區", "高雄市鹽埕區大勇路1號", ["展覽", "市集", "藝文"], "https://pier2.org/exhibition/", True, "exhibition"),
@@ -84,7 +83,7 @@ VENUES_CATALOG = [
     ("SKM Park Outlets 高雄草衙", "Outlet", "高雄市", "前鎮區", "高雄市前鎮區中安路1-1號", ["購物", "親子", "快閃"], "https://www.skmpark.com/news", True, "news"),
     ("義大世界購物廣場", "Outlet", "高雄市", "大樹區", "高雄市大樹區學城路一段12號", ["購物", "親子"], "https://www.edamall.com.tw/EventList.aspx", True, "Event"),
 
-    # === 5. 全台指標親子飯店與度假村（住宿專案＋最新活動雙入口） ===
+    # === 5. 全台指標親子飯店與度假村（官網直抓） ===
     ("關西六福莊生態度假旅館", "親子飯店", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "住宿", "戶外"], "https://www.leofooresort.com.tw/zh-TW/News", True, "leofooresort.com.tw"),
     ("煙波大飯店新竹湖濱館", "親子飯店", "新竹市", "東區", "新竹市東區明湖路773號", ["親子", "住宿", "室內"], "https://hsinchu.lakeshore.com.tw/latest-news/offer-room/", True, "lakeshore.com.tw"),
     ("桃園名人堂花園大飯店", "親子飯店", "桃園市", "龍潭區", "桃園市龍潭區民生路141巷150號", ["親子", "住宿", "戶外"], "https://hotel.fhgh.com.tw/news", True, "fhgh.com.tw"),
@@ -107,16 +106,16 @@ VENUES_CATALOG = [
     ("瑞穗天合國際觀光酒店", "親子飯店", "花蓮縣", "瑞穗鄉", "花蓮縣瑞穗鄉溫泉路二段368號", ["親子", "住宿", "戶外"], "https://www.grandcosmos.com.tw/offer/", True, "grandcosmos.com.tw"),
 ]
 
-# Klook 台灣熱門親子／樂園／飯店體驗公開探索頁
-KLOOK_EXPLORE_URLS = [
-    ("台北市", "https://www.klook.com/zh-TW/city/19-taipei-things-to-do/"),
-    ("桃園市", "https://www.klook.com/zh-TW/city/168-taoyuan-things-to-do/"),
-    ("新竹縣", "https://www.klook.com/zh-TW/city/169-hsinchu-things-to-do/"),
-    ("台中市", "https://www.klook.com/zh-TW/city/20-taichung-things-to-do/"),
-    ("台南市", "https://www.klook.com/zh-TW/city/165-tainan-things-to-do/"),
-    ("高雄市", "https://www.klook.com/zh-TW/city/21-kaohsiung-things-to-do/"),
-    ("宜蘭縣", "https://www.klook.com/zh-TW/city/166-yilan-things-to-do/"),
-    ("花蓮縣", "https://www.klook.com/zh-TW/city/22-hualien-things-to-do/"),
+# 聚合補給查詢（補足 JS 動態渲染網站：文化部藝文活動網、如果兒童劇團、Klook、全台親子飯店住宿專案）
+RSS_AGGREGATOR_FEEDS = [
+    ("文化部全國藝文活動網", "特展", ["親子", "藝文"], "site:event.culture.tw 親子 OR 兒童 OR 展覽"),
+    ("文化部全國藝文活動網", "特展", ["藝文", "展覽"], "site:event.culture.tw 戲劇 OR 音樂會 OR 市集"),
+    ("如果兒童劇團", "特展", ["親子", "藝文"], "site:ifkids.com.tw 演出 OR 購票 OR 劇場"),
+    ("Klook 台灣親子精選", "樂園動物園", ["親子", "戶外"], "site:klook.com/zh-TW/activity 台灣 親子 OR 樂園 OR 農場"),
+    ("Klook 親子飯店專案", "親子飯店", ["親子", "住宿"], "site:klook.com/zh-TW 親子飯店 OR 住宿專案 台灣"),
+    ("全台親子飯店住宿專案", "親子飯店", ["親子", "住宿"], "親子飯店 住宿專案 一泊二食 2026 OR 2027 台灣"),
+    ("煙波・晶英・福容親子專案", "親子飯店", ["親子", "住宿"], "(煙波大飯店 OR 蘭城晶英 OR 福容大飯店 OR 雲品溫泉酒店) 親子 住房專案"),
+    ("和逸・凱撒・悅來親子專案", "親子飯店", ["親子", "住宿"], "(和逸飯店 OR 墾丁凱撒 OR 遠雄悅來 OR 瑞穗天合 OR 名人堂花園大飯店) 親子 專案"),
 ]
 
 _DATE_PAIR_RE = re.compile(
@@ -143,6 +142,16 @@ def _detect_city(text: str, default_city: str = "台北市") -> str:
     for c in CITY_NAMES:
         if c in norm or c[:2] in norm:
             return c
+    if "墾丁" in norm or "恆春" in norm or "車城" in norm:
+        return "屏東縣"
+    if "日月潭" in norm or "清境" in norm or "溪頭" in norm:
+        return "南投縣"
+    if "礁溪" in norm or "羅東" in norm:
+        return "宜蘭縣"
+    if "瑞穗" in norm or "太魯閣" in norm or "壽豐" in norm:
+        return "花蓮縣"
+    if "關西" in norm or "竹北" in norm:
+        return "新竹縣"
     return default_city
 
 
@@ -275,7 +284,6 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
         if link_filter and link_filter not in full_url:
             continue
 
-        # 排除純分類首頁連結（如 /offer/ 或 /news/ 結尾且無後綴路徑或參數）
         parsed = urllib.parse.urlparse(full_url)
         if parsed.path.rstrip("/").endswith(("/news", "/offer", "/events", "/event", "/programs", "/exhibition")):
             if not parsed.query:
@@ -328,9 +336,9 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
     return items
 
 
-def _scrape_ifkids(today: datetime.date) -> List[Dict]:
-    """抓取如果兒童劇團演出行事曆（https://www.ifkids.com.tw/calendar）"""
-    url = "https://www.ifkids.com.tw/calendar"
+def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
+    """直連文化部全國藝文活動資訊網（event.culture.tw）親子／展覽活動查詢"""
+    url = "https://event.culture.tw/mocweb/reg/XCT/Query.init.ctr"
     html = _fetch_html(url, timeout=8)
     if not html:
         return []
@@ -341,143 +349,93 @@ def _scrape_ifkids(today: datetime.date) -> List[Dict]:
 
     for a in soup.find_all("a", href=True):
         href = a["href"].strip()
-        if not href or href.startswith(("javascript:", "#")):
+        if "Detail" not in href and "Act" not in href:
             continue
         full_url = urllib.parse.urljoin(url, href)
-        if full_url == url or full_url in seen:
+        if full_url in seen:
             continue
-
-        block_text = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True) if a.parent else a.get_text(" ", strip=True))
         title_text = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
-        if len(title_text) < 4 or len(title_text) > 100:
+        if len(title_text) < 5 or len(title_text) > 100:
             continue
         if _PAGINATION_TEXT_RE.match(title_text):
             continue
-        if not any(k in full_url or k in block_text for k in ("calendar", "show", "play", "event", "劇", "演", "場次", "202")):
-            continue
-
         seen.add(full_url)
-        city = _detect_city(f"{title_text} {block_text}", default_city="台北市")
-        s_date, e_date = _extract_dates(f"{title_text} {block_text}", today)
-
+        parent_txt = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True) if a.parent else title_text)
+        city = _detect_city(f"{title_text} {parent_txt}", default_city="台北市")
+        s_date, e_date = _extract_dates(f"{title_text} {parent_txt}", today)
         items.append(
             _build_item(
-                uid_prefix="ifkids",
-                venue_name="如果兒童劇團",
+                uid_prefix="moc",
+                venue_name="文化部藝文活動網",
                 raw_title=title_text,
-                detail_text=block_text,
+                detail_text=parent_txt,
                 detail_url=full_url,
                 category="特展",
                 city=city,
                 township=None,
                 address=None,
-                tags=["親子", "藝文"],
+                tags=["藝文", "展覽", "親子"],
                 s_date=s_date,
                 e_date=e_date,
-                age_range="3歲以上",
-                source_name="如果兒童劇團演出行事曆",
+                age_range=None,
+                source_name="文化部全國藝文活動資訊網",
             )
         )
-        if len(items) >= 12:
+        if len(items) >= 15:
             break
-
     return items
 
 
-def _scrape_klook_city(city: str, url: str, today: datetime.date) -> List[Dict]:
-    """抓取 Klook 各縣市親子體驗、樂園門票與飯店住宿專案"""
-    html = _fetch_html(url, timeout=8)
-    if not html:
+def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
+    """透過聚合新聞與搜尋 RSS 補給 JS 動態網站（文化部、如果兒童劇團、Klook、親子飯店）"""
+    source_label, default_cat, default_tags, query = feed_tuple
+    rss_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    xml_txt = _fetch_html(rss_url, timeout=8)
+    if not xml_txt:
         return []
 
-    soup = BeautifulSoup(html, "html.parser")
     items: List[Dict] = []
-    seen = set()
+    try:
+        root = ET.fromstring(xml_txt)
+    except Exception:
+        return []
 
-    # 1. 優先解析 Klook 頁面內嵌的 JSON-LD 結構化商品/活動清單
-    for script in soup.find_all("script", type="application/ld+json"):
-        try:
-            payload = json.loads(script.string or "")
-        except Exception:
+    for item_el in root.findall(".//item")[:8]:
+        raw_t = (item_el.findtext("title") or "").strip()
+        link = (item_el.findtext("link") or "").strip()
+        desc = re.sub(r"<[^>]+>", " ", item_el.findtext("description") or "")
+        desc = re.sub(r"\s+", " ", desc).strip()
+        if not raw_t or not link:
             continue
-        nodes = payload if isinstance(payload, list) else [payload]
-        for node in nodes:
-            if node.get("@type") == "ItemList":
-                for elem in node.get("itemListElement", []):
-                    item_obj = elem.get("item") if isinstance(elem, dict) else None
-                    if not isinstance(item_obj, dict):
-                        continue
-                    name = (item_obj.get("name") or "").strip()
-                    act_url = (item_obj.get("url") or "").strip()
-                    if not name or not act_url or act_url in seen:
-                        continue
-                    seen.add(act_url)
-                    is_hotel = bool(HOTEL_KEYWORD_REGEX.search(name))
-                    cat = "親子飯店" if is_hotel else "樂園動物園"
-                    tags = ["親子", "住宿"] if is_hotel else ["親子", "戶外"]
-                    items.append(
-                        _build_item(
-                            uid_prefix="klook",
-                            venue_name="Klook 精選體驗",
-                            raw_title=name,
-                            detail_text=f"Klook 線上預訂：{name}（{city}熱門親子推薦）",
-                            detail_url=act_url,
-                            category=cat,
-                            city=city,
-                            township=None,
-                            address=None,
-                            tags=tags,
-                            s_date=today.isoformat(),
-                            e_date=(today + datetime.timedelta(days=45)).isoformat(),
-                            age_range="全齡",
-                            source_name="Klook 台灣親子精選",
-                        )
-                    )
-                    if len(items) >= 6:
-                        return items
 
-    # 2. 若無 JSON-LD，退回解析 /activity/ 連結卡片
-    for a in soup.find_all("a", href=True):
-        href = a["href"].strip()
-        if "/activity/" not in href:
+        # 去掉新聞標題尾端的「 - 媒體名稱」
+        clean_t = re.sub(r"\s+[-–—|｜]\s+[^-–—|｜]{2,20}$", "", raw_t).strip()
+        if len(clean_t) < 6:
             continue
-        full_url = urllib.parse.urljoin(url, href.split("?")[0])
-        if full_url in seen:
-            continue
-        title_text = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
-        if len(title_text) < 6 or len(title_text) > 100:
-            continue
-        seen.add(full_url)
-        is_hotel = bool(HOTEL_KEYWORD_REGEX.search(title_text))
-        cat = "親子飯店" if is_hotel else "樂園動物園"
-        tags = ["親子", "住宿"] if is_hotel else ["親子", "戶外"]
+
+        combined = f"{clean_t} {desc}"
+        city = _detect_city(combined, default_city="台北市")
+        s_date, e_date = _extract_dates(combined, today)
+
         items.append(
             _build_item(
-                uid_prefix="klook",
-                venue_name="Klook 精選體驗",
-                raw_title=title_text,
-                detail_text=f"Klook 線上預訂：{title_text}（{city}熱門親子推薦）",
-                detail_url=full_url,
-                category=cat,
+                uid_prefix="agg",
+                venue_name=source_label,
+                raw_title=clean_t,
+                detail_text=desc or clean_t,
+                detail_url=link,
+                category=default_cat,
                 city=city,
                 township=None,
                 address=None,
-                tags=tags,
-                s_date=today.isoformat(),
-                e_date=(today + datetime.timedelta(days=45)).isoformat(),
-                age_range="全齡",
-                source_name="Klook 台灣親子精選",
+                tags=list(default_tags),
+                s_date=s_date,
+                e_date=e_date,
+                age_range=_extract_age(combined),
+                source_name=source_label,
             )
         )
-        if len(items) >= 6:
-            break
-
     return items
-
-
-HOTEL_KEYWORD_REGEX = re.compile(
-    r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊|住宿|一泊二食)"
-)
 
 
 def fetch_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
@@ -489,9 +447,9 @@ def fetch_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
         future_map = {}
         for v in VENUES_CATALOG:
             future_map[executor.submit(_scrape_single_venue, v, today)] = v[0]
-        future_map[executor.submit(_scrape_ifkids, today)] = "如果兒童劇團行事曆"
-        for city, k_url in KLOOK_EXPLORE_URLS:
-            future_map[executor.submit(_scrape_klook_city, city, k_url, today)] = f"Klook_{city}"
+        future_map[executor.submit(_scrape_moc_culture, today)] = "文化部全國藝文活動網"
+        for feed in RSS_AGGREGATOR_FEEDS:
+            future_map[executor.submit(_scrape_rss_feed, feed, today)] = f"{feed[0]}_{feed[3][:10]}"
 
         for fut in as_completed(future_map):
             name = future_map[fut]
@@ -502,7 +460,7 @@ def fetch_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
             except Exception as exc:
                 status_map[name] = f"ERROR ({exc})"
 
-    print(f"    [1B] 平行採集完成：共 {len(future_map)} 個場館/飯店/劇團/Klook 入口，取得 {len(collected)} 筆資料")
+    print(f"    [1B] 平行採集完成：共 {len(future_map)} 個場館/飯店/劇團/Klook/文化部入口，取得 {len(collected)} 筆資料")
     return collected, status_map
 
 

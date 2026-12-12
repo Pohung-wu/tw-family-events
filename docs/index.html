@@ -71,7 +71,6 @@
       background: #fff;
       box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
     }
-    /* 左・中・右三欄等寬並排 */
     .select-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -108,7 +107,6 @@
     .filter-select:focus {
       border-color: var(--accent);
     }
-    /* 時間範圍篩選列 */
     .date-filter-box {
       margin-top: 10px;
       padding-top: 10px;
@@ -275,7 +273,7 @@
     .meta-list {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 6px;
       font-size: 13.5px;
     }
     .meta-row {
@@ -292,10 +290,17 @@
       color: #1e293b;
       word-break: break-word;
     }
+    .map-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 5px;
+      padding-left: 0;
+    }
     .map-link {
       color: var(--accent);
       text-decoration: underline;
       font-weight: 600;
+      word-break: break-word;
     }
     .age-pill {
       display: inline-block;
@@ -314,6 +319,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       font-size: 12px;
       color: var(--muted);
     }
@@ -321,6 +327,7 @@
       color: var(--accent);
       font-weight: 700;
       text-decoration: none;
+      white-space: nowrap;
     }
     .ext-link:hover {
       text-decoration: underline;
@@ -340,14 +347,14 @@
   <header>
     <div class="header-inner">
       <h1>台灣親子與週末活動雷達</h1>
-      <p id="updatedSubtitle">全台 22 縣市親子場館・親子飯店・劇團・Klook・每日自動更新</p>
+      <p id="updatedSubtitle">全台 22 縣市親子場館・親子飯店・劇團・Klook・文化部藝文・每日自動更新</p>
     </div>
   </header>
 
   <main class="container">
     <section class="filter-panel">
       <div class="search-row">
-        <input type="text" id="searchInput" class="search-input" placeholder="搜尋樂園、親子飯店、如果兒童劇團、Klook、農場、鄉鎮..." />
+        <input type="text" id="searchInput" class="search-input" placeholder="搜尋樂園、親子飯店、如果兒童劇團、Klook、文化部、鄉鎮..." />
       </div>
 
       <div class="select-grid">
@@ -482,19 +489,25 @@
       return true;
     }
 
+    function getEventCategory(ev) {
+      return (ev.category || ev.venue_type || "").trim();
+    }
+
     function matchesFilters(ev, ignoreDim = null) {
       if (ignoreDim !== "date" && !matchesDateRange(ev)) return false;
+
+      const evCat = getEventCategory(ev);
 
       if (ignoreDim !== "keyword" && state.keyword) {
         const kw = state.keyword.toLowerCase();
         const hay = [
-          ev.title, ev.city, ev.township, ev.category,
+          ev.title, ev.city, ev.township, evCat,
           ev.location_name, ev.address, ev.summary, ...(ev.tags || [])
         ].join(" ").toLowerCase();
         if (!hay.includes(kw)) return false;
       }
       if (ignoreDim !== "category" && state.category !== "全部場域") {
-        if (ev.category !== state.category) return false;
+        if (evCat !== state.category) return false;
       }
       if (ignoreDim !== "city" && state.city !== "全部縣市") {
         if (ev.city !== state.city) return false;
@@ -530,7 +543,7 @@
       const townshipSelect = document.getElementById("townshipSelect");
 
       populateSelect(catSelect, ALL_CATEGORIES, state.category, val =>
-        allEvents.filter(ev => matchesFilters(ev, "category") && (val === "全部場域" || ev.category === val)).length
+        allEvents.filter(ev => matchesFilters(ev, "category") && (val === "全部場域" || getEventCategory(ev) === val)).length
       );
 
       populateSelect(citySelect, ALL_CITIES, state.city, val =>
@@ -588,7 +601,13 @@
           ? ev.start_date
           : `${ev.start_date} ~ ${ev.end_date}`;
 
+        const evCat = getEventCategory(ev);
+        const catBadge = evCat
+          ? `<span class="badge badge-cat">${escapeHtml(evCat)}</span>`
+          : "";
+
         const tagsHtml = (ev.tags || [])
+          .filter(Boolean)
           .map(t => `<span class="badge badge-tag">${escapeHtml(t)}</span>`)
           .join("");
 
@@ -600,11 +619,12 @@
           ? `<div class="meta-row"><span class="meta-label">⏰ 時間：</span><span class="meta-val">${escapeHtml(ev.time)}</span></div>`
           : "";
 
-        let addrHtml = "";
+        // 地址連結獨立成靠左的整列，不再向內縮排
+        let addrRow = "";
         if (ev.address && ev.map_url) {
-          addrHtml = `<div style="margin-top:2px;">📍 <a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">${escapeHtml(ev.address)}（開啟地圖）</a></div>`;
+          addrRow = `<div class="map-row"><span>📍</span><a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">${escapeHtml(ev.address)}（開啟地圖）</a></div>`;
         } else if (ev.map_url) {
-          addrHtml = `<div style="margin-top:2px;">📍 <a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">開啟 Google 地圖搜尋</a></div>`;
+          addrRow = `<div class="map-row"><span>📍</span><a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">開啟 Google 地圖搜尋</a></div>`;
         }
 
         const ageHtml = ev.age_range
@@ -622,7 +642,7 @@
                 <div class="badges">
                   <span class="badge badge-city">${escapeHtml(ev.city || "")}</span>
                   ${townBadge}
-                  <span class="badge badge-cat">${escapeHtml(ev.category || "")}</span>
+                  ${catBadge}
                   ${tagsHtml}
                 </div>
                 <span class="cd-pill ${cd.cls}">${escapeHtml(cd.label)}</span>
@@ -636,11 +656,9 @@
                 ${timeRow}
                 <div class="meta-row">
                   <span class="meta-label">📌 地點：</span>
-                  <div class="meta-val">
-                    <strong>${escapeHtml(ev.location_name || venueSub || ev.city || "")}</strong>
-                    ${addrHtml}
-                  </div>
+                  <div class="meta-val"><strong>${escapeHtml(ev.location_name || venueSub || ev.city || "")}</strong></div>
                 </div>
+                ${addrRow}
                 <div class="meta-row"><span class="meta-label">👶 推薦歲數：</span><div class="meta-val">${ageHtml}</div></div>
               </div>
             </div>
@@ -655,7 +673,7 @@
 
     function applyQuickDateRange(rangeKey) {
       const today = getTodayMidnight();
-      const dayOfWeek = today.getDay(); // 0=Sun, 6=Sat
+      const dayOfWeek = today.getDay();
       state.quickRange = rangeKey;
 
       if (rangeKey === "all") {
@@ -698,7 +716,7 @@
 
         if (data.updated_at) {
           document.getElementById("updatedSubtitle").textContent =
-            `全台 22 縣市親子場館・親子飯店・劇團・Klook（更新：${data.updated_at.slice(0, 16).replace("T", " ")}）`;
+            `全台 22 縣市親子場館・親子飯店・劇團・Klook・文化部藝文（更新：${data.updated_at.slice(0, 16).replace("T", " ")}）`;
         }
 
         allEvents = rawList
