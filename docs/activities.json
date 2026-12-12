@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:27",
+  "updated_at": "2026-12-12 17:36",
   "total_count": 64,
   "events": [
     {
@@ -229,18 +229,18 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_bcb3e25ffa0a6269",
+      "id": "花蓮縣_a44ce3ed8f9ed90b",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4982",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4986",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4982 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4986 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -253,18 +253,18 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_328bf3f1ae58622a",
+      "id": "花蓮縣_17037ddf111af178",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": null,
       "venue_category": "圖書館",
-      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 462",
+      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 464",
       "tags": [
         "親子",
         "展覽",
         "節慶"
       ],
-      "summary": "公告日期：2026-12-11 462 分享到Facebook 分享到X 分享到微博 分享...",
+      "summary": "公告日期：2026-12-11 464 分享到Facebook 分享到X 分享到微博 分享...",
       "start_date": "2026-12-11",
       "end_date": "2026-12-19",
       "time_desc": "02:00",
@@ -502,7 +502,7 @@
       "category": "特展"
     },
     {
-      "id": "新北市_fe677fe171916a79",
+      "id": "新北市_28a1f510743eda06",
       "city": "新北市",
       "township": "主題燈區",
       "village": null,
@@ -731,12 +731,12 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_54e081075aea0160",
+      "id": "花蓮縣_fe103df65de16977",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12486",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12488",
       "tags": [
         "親子",
         "展覽"
@@ -776,18 +776,18 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_a299d9c0180fe6c8",
+      "id": "花蓮縣_d55ac9bbc9816641",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 4592",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 4594",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4592 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4594 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -870,7 +870,7 @@
       "category": "親子飯店"
     },
     {
-      "id": "嘉義市_fa53a2f67dea0e0d",
+      "id": "嘉義市_8aae38e4dad7c14d",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -1217,7 +1217,7 @@
       "category": "特展"
     },
     {
-      "id": "嘉義市_ce008a47c810121b",
+      "id": "嘉義市_e913b332e02df770",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -1239,7 +1239,7 @@
       "category": "特展"
     },
     {
-      "id": "彰化縣_7588a49f89591976",
+      "id": "彰化縣_8d4cd3af7abd1a08",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1261,7 +1261,7 @@
       "category": "特展"
     },
     {
-      "id": "彰化縣_dcc981d935d3db12",
+      "id": "彰化縣_2a86ee61b2d4ebe8",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1284,7 +1284,7 @@
       "category": "特展"
     },
     {
-      "id": "彰化縣_43117af5bc0fe303",
+      "id": "彰化縣_32e3c44465fc194c",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1443,7 +1443,7 @@
       "category": "特展"
     },
     {
-      "id": "新北市_c23f3996fa90bc9b",
+      "id": "新北市_99073b1f2926e019",
       "city": "新北市",
       "township": "八里區",
       "village": null,
