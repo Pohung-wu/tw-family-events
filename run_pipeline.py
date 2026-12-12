@@ -5,7 +5,7 @@
 1B. 全台遊樂園、動物園、農場、百貨文創、Outlet、特展、親子飯店採集
 1C. 全台公共圖書館（總館、國立館 ＋ 鄉鎮市區分館與村里圖書室）採集
 1F. Playwright 無頭瀏覽器動態網頁採集（年代售票親子專區、如果兒童劇團、Klook、動態飯店專案）
-2. 結構化清洗（含縣市、鄉鎮市區、村里與精確門牌）
+2. 結構化清洗（保留各來源原始場域、縣市、地址與日期）
 3. 自我驗證閘門 -> 輸出正式 JSON 與稽核報告
 """
 import datetime
@@ -22,14 +22,24 @@ from pipeline.validate import validate_and_merge
 from pipeline.build_report import generate_audit_html
 
 
+def _tag_raw_defaults(items, default_cat: str, default_tags=None):
+    for it in items:
+        if not it.get("source_category") and not it.get("category"):
+            it["source_category"] = default_cat
+        if default_tags and not it.get("hint_tags") and not it.get("tags"):
+            it["hint_tags"] = list(default_tags)
+    return items
+
+
 def main():
     raw_events = []
     portal_status = {}
 
     print("=== 1A. 開始平行採集全台灣 22 縣市官方觀光網 ===")
-    raw_events.extend(fetch_opendata_events())
+    od_events = _tag_raw_defaults(fetch_opendata_events(), "縣市官方觀光", ["親子", "戶外"])
+    raw_events.extend(od_events)
     local_events, local_status = fetch_all_local_portals()
-    raw_events.extend(local_events)
+    raw_events.extend(_tag_raw_defaults(local_events, "縣市官方觀光", ["親子", "節慶"]))
     portal_status.update(local_status)
 
     print("=== 1B. 開始平行採集全台遊樂園、動物園、農場、百貨文創、Outlet、特展、親子飯店 ===")
@@ -39,7 +49,7 @@ def main():
 
     print("=== 1C. 開始平行採集全台公共圖書館（總館 ＋ 鄉鎮市村分館） ===")
     lib_events, lib_status = fetch_all_libraries()
-    raw_events.extend(lib_events)
+    raw_events.extend(_tag_raw_defaults(lib_events, "圖書館", ["親子", "藝文"]))
     portal_status.update(lib_status)
 
     print("=== 1F. 開始採集動態網頁（年代售票親子專區、如果兒童劇團、Klook、親子飯店） ===")
@@ -51,8 +61,37 @@ def main():
         print(f"    [1F] 動態採集發生異常，已自動略過以確保主流程不中斷：{exc}")
         portal_status["Playwright動態層"] = f"ERROR ({str(exc)[:60]})"
 
+    # 建立原始爬蟲欄位對照表，避免 LLM 規則保底將場域全部洗成「特展」或蓋掉已解析的日期與門牌
+    raw_lookup = {}
+    for r in raw_events:
+        rid = r.get("id")
+        if rid:
+            raw_lookup[rid] = r
+
     print("=== 2. 進行結構化欄位萃取（含縣市、鄉鎮市區、村里與門牌地址） ===")
     structured = extract_structured_events(raw_events)
+
+    for ev in structured:
+        orig = raw_lookup.get(ev.get("id"))
+        if not orig:
+            continue
+        orig_cat = (orig.get("source_category") or orig.get("category") or "").strip()
+        if orig_cat and (not ev.get("category") or ev.get("category") == "特展"):
+            ev["category"] = orig_cat
+        if not ev.get("city") and orig.get("hint_city"):
+            ev["city"] = orig["hint_city"]
+        if not ev.get("township") and orig.get("hint_township"):
+            ev["township"] = orig["hint_township"]
+        if not ev.get("location_name") and orig.get("hint_venue"):
+            ev["location_name"] = orig["hint_venue"]
+        if not ev.get("address") and orig.get("hint_address"):
+            ev["address"] = orig["hint_address"]
+        if not ev.get("start_date") and orig.get("start_date"):
+            ev["start_date"] = orig["start_date"]
+        if not ev.get("end_date") and orig.get("end_date"):
+            ev["end_date"] = orig["end_date"]
+        if not ev.get("tags") and (orig.get("hint_tags") or orig.get("tags")):
+            ev["tags"] = list(orig.get("hint_tags") or orig.get("tags"))
 
     print("=== 3. 執行自我驗證閘門 ===")
     valid_events, metrics = validate_and_merge(structured)
