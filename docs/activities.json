@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 17:44",
-  "total_count": 64,
+  "updated_at": "2026-12-12 17:51",
+  "total_count": 223,
   "events": [
     {
       "id": "桃園市_52f764e1efb5cfec",
@@ -24,7 +24,7 @@
       "recommended_age": null,
       "source_name": "桃園市立圖書館（總館及13區分館）",
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/9725",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "台北市_77402b2fc7913f8b",
@@ -46,12 +46,12 @@
       "recommended_age": null,
       "source_name": "華山1914文化創意產業園區（百貨文創）",
       "source_url": "https://www.huashan1914.com/exhibition/Hello Kitty台灣感性 快閃店",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "新竹縣_af4033cf7a457a10",
       "city": "新竹縣",
-      "township": null,
+      "township": "竹北市",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【新竹縣政府文化局演藝廳】 ◷ 如果兒童劇團-小豬探3「小露營大驚奇」",
@@ -68,8 +68,8 @@
       "recommended_age": null,
       "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=5ee59a90-3261-4c2d-a0c4-694d562fa2a7",
-      "time": "10:30 / 19:30",
-      "category": "特展"
+      "category": "百貨文創",
+      "time": "10:30 / 19:30"
     },
     {
       "id": "高雄市_3391b8507b2bf853",
@@ -91,7 +91,7 @@
       "recommended_age": null,
       "source_name": "衛武營國家藝術文化中心（百貨文創）",
       "source_url": "https://www.npac-weiwuying.org/programs/6b1a3b187f758b916c33c0ed?lang=zh",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "台北市_250d44e215e7d197",
@@ -113,7 +113,29 @@
       "recommended_age": null,
       "source_name": "華山1914文化創意產業園區（百貨文創）",
       "source_url": "https://www.huashan1914.com/exhibition/2026 GAMFORCE",
-      "category": "特展"
+      "category": "百貨文創"
+    },
+    {
+      "id": "高雄市_ca18a7a4b176aa7c",
+      "city": "高雄市",
+      "township": "節目專區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【衛武營國家藝術文化中心】 文化禮金節目專區",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【衛武營國家藝術文化中心】 文化禮金節目專區",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鳳山區三多一路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "衛武營國家藝術文化中心（百貨文創）",
+      "source_url": "https://www.npac-weiwuying.org/programs?catalog=64812f1feb9a240007c8c8c7&lang=zh",
+      "category": "百貨文創"
     },
     {
       "id": "台北市_9aab76a996e1b43e",
@@ -135,7 +157,7 @@
       "recommended_age": null,
       "source_name": "華山1914文化創意產業園區（百貨文創）",
       "source_url": "https://www.huashan1914.com/exhibition/Uber East 十週年",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "台北市_d6599fd675a7e802",
@@ -157,7 +179,7 @@
       "recommended_age": null,
       "source_name": "華山1914文化創意產業園區（百貨文創）",
       "source_url": "https://www.huashan1914.com/exhibition/人生一定要做的一件好事   青年公益實踐計畫 × 國際青年永續年會",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "台北市_e3bedece794b0688",
@@ -179,12 +201,12 @@
       "recommended_age": null,
       "source_name": "華山1914文化創意產業園區（百貨文創）",
       "source_url": "https://www.huashan1914.com/exhibition/Garmin Playground",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "新竹縣_fdd412ba3a1bbed1",
       "city": "新竹縣",
-      "township": null,
+      "township": "竹北市",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【新竹縣政府文化局演藝廳】 ◷ 維也納銅管樂團《LIVE》2026臺灣巡演-新竹站",
@@ -201,8 +223,8 @@
       "recommended_age": null,
       "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=00a1e3ae-ddca-48bf-b8f6-d732f8878560",
-      "time": "14:30",
-      "category": "特展"
+      "category": "百貨文創",
+      "time": "14:30"
     },
     {
       "id": "南投縣_16dea8283e31fd1b",
@@ -226,21 +248,65 @@
       "recommended_age": null,
       "source_name": "南投旅遊網",
       "source_url": "https://travel.nantou.gov.tw/attractions/%e4%b9%9d%e4%b9%9d%e5%b3%b0%e6%b0%a6%e6%b0%a3%e7%90%83%e6%a8%82%e5%9c%92/",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
-      "id": "花蓮縣_991f469ce37a56aa",
+      "id": "南投縣_996050aceeb59f56",
+      "city": "南投縣",
+      "township": "魚池鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【九族文化村】 遊樂設施保養日",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【九族文化村】 遊樂設施保養日",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-17",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣魚池鄉金天巷45號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E9%87%91%E5%A4%A9%E5%B7%B745%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "九族文化村（樂園動物園）",
+      "source_url": "https://www.nine.com.tw/page/news/show.aspx?num=2711&kind=15&lang=TW",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "南投縣_4d20e48fb93d2caf",
+      "city": "南投縣",
+      "township": "埔里鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台一生態休閒農場】 冬日限定,森活快閃",
+      "tags": [
+        "快閃"
+      ],
+      "summary": "【台一生態休閒農場】 冬日限定,森活快閃",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-18",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣埔里鎮中山路一段176號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台一生態休閒農場（休閒農場）",
+      "source_url": "https://www.taiifarm.com/news-detail/209/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "花蓮縣_daa5acbc39e78970",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4988",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4990",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4988 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4990 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -250,21 +316,21 @@
       "recommended_age": null,
       "source_name": "花蓮縣文化局圖書館（及13鄉鎮市圖書館）",
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15783",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
-      "id": "花蓮縣_5dec7cf77f2710cb",
+      "id": "花蓮縣_6894437dd7c2202a",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": null,
       "venue_category": "圖書館",
-      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 468",
+      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 472",
       "tags": [
         "親子",
         "展覽",
         "節慶"
       ],
-      "summary": "公告日期：2026-12-11 468 分享到Facebook 分享到X 分享到微博 分享...",
+      "summary": "公告日期：2026-12-11 472 分享到Facebook 分享到X 分享到微博 分享...",
       "start_date": "2026-12-11",
       "end_date": "2026-12-19",
       "time_desc": "02:00",
@@ -274,12 +340,12 @@
       "recommended_age": null,
       "source_name": "花蓮縣文化局圖書館（及13鄉鎮市圖書館）",
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15838",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "新竹縣_2d4ca4844024caee",
       "city": "新竹縣",
-      "township": null,
+      "township": "竹北市",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【新竹縣政府文化局演藝廳】 ◷ 面白大丈夫劇團-職男人生3-達成激笑",
@@ -296,8 +362,52 @@
       "recommended_age": null,
       "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=6d8af5b0-f86f-4a05-8423-3e6e4214c298",
-      "time": "19:30 / 15:00",
-      "category": "特展"
+      "category": "百貨文創",
+      "time": "19:30 / 15:00"
+    },
+    {
+      "id": "新竹縣_a65f6c07792c407c",
+      "city": "新竹縣",
+      "township": "新豐鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小叮噹科學主題樂園】 中文（簡體）",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【小叮噹科學主題樂園】 中文（簡體）",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-20",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣新豐鄉康和路199號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小叮噹科學主題樂園（樂園動物園）",
+      "source_url": "https://www.ding-dong.com.tw/news?lang=cn",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_e2c97b3fbb80e5e6",
+      "city": "新竹縣",
+      "township": "新豐鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小叮噹科學主題樂園】 English",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【小叮噹科學主題樂園】 English",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-20",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣新豐鄉康和路199號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小叮噹科學主題樂園（樂園動物園）",
+      "source_url": "https://www.ding-dong.com.tw/news?lang=en",
+      "category": "樂園動物園"
     },
     {
       "id": "台北市_1cd9776779aed97d",
@@ -320,7 +430,29 @@
       "recommended_age": null,
       "source_name": "松山文創園區（百貨文創）",
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1",
-      "category": "特展"
+      "category": "百貨文創"
+    },
+    {
+      "id": "高雄市_fcfe343dd7c733e8",
+      "city": "高雄市",
+      "township": "鳳山區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【衛武營國家藝術文化中心】 衛武營主合辦節目",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【衛武營國家藝術文化中心】 衛武營主合辦節目",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鳳山區三多一路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "衛武營國家藝術文化中心（百貨文創）",
+      "source_url": "https://www.npac-weiwuying.org/programs?catalog=5fe2bffdde1961000737545c&lang=zh",
+      "category": "百貨文創"
     },
     {
       "id": "台北市_64c2156847c237a5",
@@ -347,7 +479,7 @@
     {
       "id": "新竹縣_3d31b7e811d4a24e",
       "city": "新竹縣",
-      "township": null,
+      "township": "竹北市",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【新竹縣政府文化局演藝廳】 演 2026新竹縣新響藝術季",
@@ -364,7 +496,7 @@
       "recommended_age": null,
       "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=0e935906-d6a4-4667-85e1-e26083c51642",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "台北市_1ced06a6d2c71062",
@@ -408,12 +540,12 @@
       "recommended_age": null,
       "source_name": "苗栗文化觀光旅遊網",
       "source_url": "https://miaolitravel.net/Article.aspx?sNo=03004343",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
       "id": "台南市_b43a2c49faca2bc8",
       "city": "台南市",
-      "township": null,
+      "township": "大內區",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【走馬瀨農場】 [聖誕玩很大] 12/25與26 聖誕玩很大",
@@ -430,7 +562,7 @@
       "recommended_age": null,
       "source_name": "走馬瀨農場（休閒農場）",
       "source_url": "https://www.farm.com.tw/news_detail.php?id=314",
-      "category": "特展"
+      "category": "休閒農場"
     },
     {
       "id": "彰化縣_237c77258d65b62d",
@@ -454,12 +586,36 @@
       "recommended_age": null,
       "source_name": "彰化縣公共圖書館（文化局及26鄉鎮市圖書館）",
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=47961",
-      "category": "特展"
+      "category": "圖書館"
+    },
+    {
+      "id": "台中市_01a4fd1048720070",
+      "city": "台中市",
+      "township": "中區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台中鳳凰酒店】 【星際聖誕派對】樂園闖關活動",
+      "tags": [
+        "親子",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【台中鳳凰酒店】 【星際聖誕派對】樂園闖關活動",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-26",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市中區民權路162號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF162%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台中鳳凰酒店（親子飯店）",
+      "source_url": "https://www.hotelphoenix.com.tw/news-detail/christmas-kids-party-2026/",
+      "category": "親子飯店"
     },
     {
       "id": "台南市_eff2fea6a10c4f87",
       "city": "台南市",
-      "township": null,
+      "township": "大內區",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【走馬瀨農場】 [因辦理聖誕玩很大活動] 12/25與12/26 鄉村劇場-烏克蘭特技秀 暫停演",
@@ -476,8 +632,8 @@
       "recommended_age": null,
       "source_name": "走馬瀨農場（休閒農場）",
       "source_url": "https://www.farm.com.tw/news_detail.php?id=305",
-      "time": "13:30",
-      "category": "特展"
+      "category": "休閒農場",
+      "time": "13:30"
     },
     {
       "id": "台北市_6ee944473b3b0c93",
@@ -523,7 +679,7 @@
       "recommended_age": null,
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/column/1107",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
       "id": "台北市_c5e7f45e9b09fe87",
@@ -614,52 +770,7 @@
       "recommended_age": "嬰幼兒",
       "source_name": "金門縣文化局圖書館（及鄉鎮分館）",
       "source_url": "https://cabkc.kinmen.gov.tw/information?uid=88&pid=7794",
-      "category": "特展"
-    },
-    {
-      "id": "新竹市_1e3ad5adb1103d0e",
-      "city": "新竹市",
-      "township": "東區",
-      "village": null,
-      "venue_category": "百貨文創",
-      "title": "新竹公會堂記憶紋理互動體驗館/國立新竹生活美學館",
-      "tags": [
-        "親子"
-      ],
-      "summary": "國立新竹生活美學館主題建築「新竹公會堂」建成至今已100年，擁有豐富建築元素與人文背景，結...",
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "time_desc": "09:00",
-      "location_name": "國立新竹生活美學館",
-      "address": "新竹市東區武昌街110號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97110%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "國立新竹生活美學館（全國藝文）",
-      "source_url": "https://event.culture.tw/mocweb/reg/NHCLAC/Index.init.ctr?openExternalBrowser=1",
-      "category": "特展"
-    },
-    {
-      "id": "宜蘭縣_7b13ad568c378123",
-      "city": "宜蘭縣",
-      "township": "五結鄉",
-      "village": null,
-      "venue_category": "特展",
-      "title": "舉人之力：蘭陽首舉百宅第常設展",
-      "tags": [
-        "親子",
-        "展覽"
-      ],
-      "summary": "黃纘緒——宜蘭歷史上第一位舉人，他用一生寫下「成就他人」的故事。 走進黃舉人宅，不只是踏入...",
-      "start_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "time_desc": "09:00",
-      "location_name": "國立傳統藝術中心宜蘭園區",
-      "address": "宜蘭縣五結鄉24鄰五濱路二段201號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%8924%E9%84%B0%E4%BA%94%E6%BF%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5201%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "財團法人全聯善美的文化藝術基金會（全國藝文）",
-      "source_url": "",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "雲林縣_ab3bf8040848aabc",
@@ -728,15 +839,15 @@
       "recommended_age": null,
       "source_name": "松山文創園區（百貨文創）",
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
-      "id": "花蓮縣_dc75dceb66e253da",
+      "id": "花蓮縣_ee6c7ea30544f303",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12490",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12492",
       "tags": [
         "親子",
         "展覽"
@@ -751,43 +862,21 @@
       "recommended_age": null,
       "source_name": "花蓮縣文化局圖書館（及13鄉鎮市圖書館）",
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15216",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
-      "id": "台中市_2834e3fbf30be417",
-      "city": "台中市",
-      "township": "南屯區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "2026 嗨刻臺中",
-      "tags": [
-        "節慶"
-      ],
-      "summary": "首頁 最新消息 活動年曆 定位點 2026 嗨刻臺中 更新日期：2026-09-2...",
-      "start_date": "2026-07-01",
-      "end_date": "2026-12-31",
-      "time_desc": "09:00～12:00",
-      "location_name": "台中市",
-      "address": "臺中市南屯區文心南三路302號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E5%8D%97%E4%B8%89%E8%B7%AF302%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10262",
-      "category": "特展"
-    },
-    {
-      "id": "花蓮縣_5e32a7fee586b3c6",
+      "id": "花蓮縣_fd4990dedc92d16e",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 4596",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 4598",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4596 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4598 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -797,7 +886,78 @@
       "recommended_age": null,
       "source_name": "花蓮縣文化局圖書館（及13鄉鎮市圖書館）",
       "source_url": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15662",
-      "category": "特展"
+      "category": "圖書館"
+    },
+    {
+      "id": "南投縣_f8a39dd602d0b97a",
+      "city": "南投縣",
+      "township": "埔里鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台一生態休閒農場】 2026國旅補助(電話/官網訂房)12月加碼",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【台一生態休閒農場】 2026國旅補助(電話/官網訂房)12月加碼",
+      "start_date": "2026-11-01",
+      "end_date": "2026-12-31",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣埔里鎮中山路一段176號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台一生態休閒農場（休閒農場）",
+      "source_url": "https://www.taiifarm.com/news-detail/204/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "新竹縣_674f9feda0a7372b",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【關西六福莊生態度假旅館】 English",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【關西六福莊生態度假旅館】 English",
+      "start_date": "2026-11-22",
+      "end_date": "2026-12-31",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "關西六福莊生態度假旅館（親子飯店）",
+      "source_url": "https://www.leofooresort.com.tw/en",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台中市_f803095e530b0107",
+      "city": "台中市",
+      "township": "中區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台中鳳凰酒店】 12月限定【星動耶誕】住房專案",
+      "tags": [
+        "親子",
+        "快閃",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【台中鳳凰酒店】 12月限定【星動耶誕】住房專案",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-31",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市中區民權路162號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF162%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台中鳳凰酒店（親子飯店）",
+      "source_url": "https://www.hotelphoenix.com.tw/news-detail/christmas-stay/",
+      "category": "親子飯店"
     },
     {
       "id": "台北市_a6534651c6caab51",
@@ -819,7 +979,29 @@
       "recommended_age": null,
       "source_name": "松山文創園區（百貨文創）",
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/757e4366-eb9c-4bf5-b199-c41487afb885",
-      "category": "特展"
+      "category": "百貨文創"
+    },
+    {
+      "id": "南投縣_c8300925d577fee8",
+      "city": "南投縣",
+      "township": "埔里鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台一生態休閒農場】 2026森林聖誕派對",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【台一生態休閒農場】 2026森林聖誕派對",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣埔里鎮中山路一段176號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台一生態休閒農場（休閒農場）",
+      "source_url": "https://www.taiifarm.com/news-detail/Christmas2026/",
+      "category": "休閒農場"
     },
     {
       "id": "南投縣_6ce59c2f809dfff3",
@@ -843,7 +1025,7 @@
       "recommended_age": "3歲以下",
       "source_name": "南投旅遊網",
       "source_url": "https://travel.nantou.gov.tw/nantouhotspringfestival/",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
       "id": "嘉義縣_ae65196dcd15bdce",
@@ -870,7 +1052,7 @@
       "category": "親子飯店"
     },
     {
-      "id": "嘉義市_e18424e6ad60d82c",
+      "id": "嘉義市_95bcb89ac7787798",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -889,7 +1071,29 @@
       "recommended_age": null,
       "source_name": "嘉義市觀光旅遊網",
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=1460f34e-af3f-4b47-8c08-21c59f54332b&PageIndex=1&PageType=1",
-      "category": "特展"
+      "category": "縣市官方觀光"
+    },
+    {
+      "id": "新竹縣_0677500d023c99d7",
+      "city": "新竹縣",
+      "township": "新豐鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小叮噹科學主題樂園】 竹遊券特約店家",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【小叮噹科學主題樂園】 竹遊券特約店家",
+      "start_date": "2026-12-20",
+      "end_date": "2027-01-03",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣新豐鄉康和路199號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小叮噹科學主題樂園（樂園動物園）",
+      "source_url": "https://www.ding-dong.com.tw/news/2623",
+      "category": "樂園動物園"
     },
     {
       "id": "台北市_cb8421c2054998c1",
@@ -935,7 +1139,2883 @@
       "recommended_age": null,
       "source_name": "屏東縣立圖書館總館（及33鄉鎮市圖書館）",
       "source_url": "https://www.cultural.pthg.gov.tw/News_Content.aspx?n=E47F62D496CD077C&sms=F1D1B7B7227C18DE&s=06601D969DCF35B4",
+      "category": "圖書館"
+    },
+    {
+      "id": "新竹縣_9d27d78a3084443d",
+      "city": "新竹縣",
+      "township": "北埔鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【綠世界生態農場】 10/22 2026 【薔琵颱風20261023(五）休園公告typhoon】: 【薔琵颱風20261023(五）休園公告typhoon】:因應新竹縣停班公告，20261023(五）綠世界休園。期待與您再相見！...",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【綠世界生態農場】 10/22 2026 【薔琵颱風20261023(五）休園公告typhoon】: 【薔琵颱風20261023(五）休園公告typhoon】:因應新竹縣停班公告，20261023(五）綠世界休園。期待與您再相見！...",
+      "start_date": "2026-10-22",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣北埔鄉大湖村7鄰20號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%8C%97%E5%9F%94%E9%84%89%E5%A4%A7%E6%B9%96%E6%9D%917%E9%84%B020%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "綠世界生態農場（休閒農場）",
+      "source_url": "https://www.green-world.com.tw/news_main.php?sn=2130",
+      "category": "休閒農場"
+    },
+    {
+      "id": "新竹縣_d7758976c48d9b7e",
+      "city": "新竹縣",
+      "township": "北埔鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【綠世界生態農場】 10/23 2026 【薔琵颱風20261024(六）休園公告typhoon】: 【薔琵颱風20261024(六）休園公告typhoon】:因應新竹縣停班公告，20261024(六）綠世界休園。期待與您再相見！...",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【綠世界生態農場】 10/23 2026 【薔琵颱風20261024(六）休園公告typhoon】: 【薔琵颱風20261024(六）休園公告typhoon】:因應新竹縣停班公告，20261024(六）綠世界休園。期待與您再相見！...",
+      "start_date": "2026-10-23",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣北埔鄉大湖村7鄰20號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%8C%97%E5%9F%94%E9%84%89%E5%A4%A7%E6%B9%96%E6%9D%917%E9%84%B020%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "綠世界生態農場（休閒農場）",
+      "source_url": "https://www.green-world.com.tw/news_main.php?sn=2131",
+      "category": "休閒農場"
+    },
+    {
+      "id": "高雄市_460d7d0647941996",
+      "city": "高雄市",
+      "township": "大樹區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【義大遊樂世界】 more >",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "（全檔期共 6 場次） 【義大遊樂世界】 more",
+      "start_date": "2026-11-16",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市大樹區學城路一段10號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A7%E6%A8%B9%E5%8D%80%E5%AD%B8%E5%9F%8E%E8%B7%AF%E4%B8%80%E6%AE%B510%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "義大遊樂世界（樂園動物園）",
+      "source_url": "https://www.edathemepark.com.tw/News/1536",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_5e5f7510118a22a3",
+      "city": "台北市",
+      "township": "信仰與鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 【新開班】臺灣史的眾神視角：民間信仰與鄉野傳奇【11/26上午9點開放報名】",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【文化部全國藝文活動網】 【新開班】臺灣史的眾神視角：民間信仰與鄉野傳奇【11/26上午9點開放報名】",
+      "start_date": "2026-11-26",
+      "end_date": "2027-01-11",
+      "time_desc": "上午9點",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTloSXJPZGlxR25TWGpQazBnRmtuNzRpNy1tN0V5MUtBUzBSQUdnUGFENi1FVTU0TWVnVUFZNjZPeUpKUHE2ZXRDWDNqejNidTBoN19CZXZzMVBNQ2xzeVo0RlhKR1FtcmFYbjZhQURkSmtsbEFRNldjS2JTWUxNdDBn?oc=5",
       "category": "特展"
+    },
+    {
+      "id": "桃園市_3f8868f65468b81f",
+      "city": "桃園市",
+      "township": "楊梅區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "埔心牧場營運異動通知",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "埔心牧場營運異動通知",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市楊梅區幼獅路一段439號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%B9%BC%E7%8D%85%E8%B7%AF%E4%B8%80%E6%AE%B5439%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "埔心牧場（休閒農場）",
+      "source_url": "https://www.pushin-ranch.com/news-detail/170/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "桃園市_2d4e5b94fdc1e175",
+      "city": "桃園市",
+      "township": "楊梅區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【埔心牧場】 2026年春節活動🌸龍馬精神牧新春🌸",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【埔心牧場】 2026年春節活動🌸龍馬精神牧新春🌸",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市楊梅區幼獅路一段439號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%B9%BC%E7%8D%85%E8%B7%AF%E4%B8%80%E6%AE%B5439%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "埔心牧場（休閒農場）",
+      "source_url": "https://www.pushin-ranch.com/news-detail/168/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "桃園市_c534fbab43fdf183",
+      "city": "桃園市",
+      "township": "楊梅區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【埔心牧場】 [體驗異動公告]榨乳解說活動內容調整公告⭐",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【埔心牧場】 [體驗異動公告]榨乳解說活動內容調整公告⭐",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市楊梅區幼獅路一段439號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%B9%BC%E7%8D%85%E8%B7%AF%E4%B8%80%E6%AE%B5439%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "埔心牧場（休閒農場）",
+      "source_url": "https://www.pushin-ranch.com/news-detail/166/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "桃園市_63e4434e5fae6c38",
+      "city": "桃園市",
+      "township": "楊梅區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【埔心牧場】 <青春動滋券合作店家>使用指南報你知!",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【埔心牧場】 <青春動滋券合作店家>使用指南報你知!",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市楊梅區幼獅路一段439號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%B9%BC%E7%8D%85%E8%B7%AF%E4%B8%80%E6%AE%B5439%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "埔心牧場（休閒農場）",
+      "source_url": "https://www.pushin-ranch.com/news-detail/156/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "桃園市_ebcded059d049e72",
+      "city": "桃園市",
+      "township": "楊梅區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【埔心牧場】 2025年營業異動公告",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【埔心牧場】 2025年營業異動公告",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市楊梅區幼獅路一段439號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%B9%BC%E7%8D%85%E8%B7%AF%E4%B8%80%E6%AE%B5439%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "埔心牧場（休閒農場）",
+      "source_url": "https://www.pushin-ranch.com/news-detail/152__1/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "新竹縣_2a15bba20b8fadba",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【六福村主題遊樂園】 哈比哈妮拍照趣",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【六福村主題遊樂園】 哈比哈妮拍照趣",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "六福村主題遊樂園（樂園動物園）",
+      "source_url": "https://www.leofoovillage.com.tw/Events/photoshooting",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_2113e5f97dbe674b",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【六福村主題遊樂園】 探索秘境叢林",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【六福村主題遊樂園】 探索秘境叢林",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "六福村主題遊樂園（樂園動物園）",
+      "source_url": "https://www.leofoovillage.com.tw/Events/mysteryofforest",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_abf16ebcb777563b",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【六福村主題遊樂園】 皇家魔幻奇緣",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【六福村主題遊樂園】 皇家魔幻奇緣",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "六福村主題遊樂園（樂園動物園）",
+      "source_url": "https://www.leofoovillage.com.tw/Events/898ac2d2-d0a6-4658-80bd-8e61e8e0704a",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_f0955f0786cf9e0d",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【六福村主題遊樂園】 動物見面會",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【六福村主題遊樂園】 動物見面會",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "六福村主題遊樂園（樂園動物園）",
+      "source_url": "https://www.leofoovillage.com.tw/Events/09a7f632-f8c0-482f-a72e-cfb1a526e987",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_770fa4ff2886b220",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【六福村主題遊樂園】 從夢幻到璀璨",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【六福村主題遊樂園】 從夢幻到璀璨",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "六福村主題遊樂園（樂園動物園）",
+      "source_url": "https://www.leofoovillage.com.tw/Events/8903c742-6746-47dc-894b-8be4a8d0513d",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_c541365c3f96ce6e",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【六福村主題遊樂園】 魔法星光饗宴",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【六福村主題遊樂園】 魔法星光饗宴",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "六福村主題遊樂園（樂園動物園）",
+      "source_url": "https://www.leofoovillage.com.tw/Events/3923c25c-67c6-4618-82c1-57c8c02a8ceb",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "高雄市_4049a193e0866c0c",
+      "city": "高雄市",
+      "township": "藝術特區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【駁二藝術特區】 駁二當代館",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【駁二藝術特區】 駁二當代館",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鹽埕區大勇路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "駁二藝術特區（百貨文創）",
+      "source_url": "https://pier2.org/exhibition/list/contemp/",
+      "category": "百貨文創"
+    },
+    {
+      "id": "高雄市_88eac74a1f3dad9e",
+      "city": "高雄市",
+      "township": "藝術特區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【駁二藝術特區】 正港小劇場",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【駁二藝術特區】 正港小劇場",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鹽埕區大勇路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E5%8B%87%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "駁二藝術特區（百貨文創）",
+      "source_url": "https://pier2.org/exhibition/list/ket/",
+      "category": "百貨文創"
+    },
+    {
+      "id": "苗栗縣_0bb82af9b88d06a9",
+      "city": "苗栗縣",
+      "township": "通霄鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【飛牛牧場】 飛牛小檔案",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【飛牛牧場】 飛牛小檔案",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "飛牛牧場（休閒農場）",
+      "source_url": "https://www.flyingcow.com.tw/about/index.php?index_id=3",
+      "category": "休閒農場"
+    },
+    {
+      "id": "苗栗縣_505bc3047f4282fa",
+      "city": "苗栗縣",
+      "township": "通霄鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【飛牛牧場】 飛牛小故事",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【飛牛牧場】 飛牛小故事",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "飛牛牧場（休閒農場）",
+      "source_url": "https://www.flyingcow.com.tw/about/index.php?index_id=2",
+      "category": "休閒農場"
+    },
+    {
+      "id": "苗栗縣_45be6119764b7fd8",
+      "city": "苗栗縣",
+      "township": "通霄鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【飛牛牧場】 代辦生日蛋糕",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【飛牛牧場】 代辦生日蛋糕",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "飛牛牧場（休閒農場）",
+      "source_url": "https://www.flyingcow.com.tw/fac/index.php?index_m_id=4",
+      "category": "休閒農場"
+    },
+    {
+      "id": "苗栗縣_041cad628cac638f",
+      "city": "苗栗縣",
+      "township": "通霄鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【飛牛牧場】 DIY活動",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【飛牛牧場】 DIY活動",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "飛牛牧場（休閒農場）",
+      "source_url": "https://www.flyingcow.com.tw/diy/index.php?index_m_id=1",
+      "category": "休閒農場"
+    },
+    {
+      "id": "苗栗縣_85a63e5e67a87a3c",
+      "city": "苗栗縣",
+      "township": "通霄鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【飛牛牧場】 家庭日場地及營火晚會場地租借",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【飛牛牧場】 家庭日場地及營火晚會場地租借",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "飛牛牧場（休閒農場）",
+      "source_url": "https://www.flyingcow.com.tw/diy/index.php?index_m_id=4",
+      "category": "休閒農場"
+    },
+    {
+      "id": "苗栗縣_5676b7e61f7763c8",
+      "city": "苗栗縣",
+      "township": "通霄鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【飛牛牧場】 飛牛公告 (47)",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【飛牛牧場】 飛牛公告 (47)",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "飛牛牧場（休閒農場）",
+      "source_url": "https://www.flyingcow.com.tw/index.php?index_m_id=1",
+      "category": "休閒農場"
+    },
+    {
+      "id": "新竹縣_6e08c7d35ac77d58",
+      "city": "新竹縣",
+      "township": "新豐鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小叮噹科學主題樂園】 高鐵國旅聯票平日限定",
+      "tags": [
+        "快閃"
+      ],
+      "summary": "【小叮噹科學主題樂園】 高鐵國旅聯票平日限定",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣新豐鄉康和路199號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小叮噹科學主題樂園（樂園動物園）",
+      "source_url": "https://www.ding-dong.com.tw/news/2627",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_2d9919c303e69f9d",
+      "city": "新竹縣",
+      "township": "新豐鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小叮噹科學主題樂園】 116年【春節住宿】優惠方案",
+      "tags": [
+        "購物",
+        "節慶"
+      ],
+      "summary": "【小叮噹科學主題樂園】 116年【春節住宿】優惠方案",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣新豐鄉康和路199號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小叮噹科學主題樂園（樂園動物園）",
+      "source_url": "https://www.ding-dong.com.tw/news/1459",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "新竹縣_82ec7e79f7f544be",
+      "city": "新竹縣",
+      "township": "新豐鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小叮噹科學主題樂園】 116年春節營地車住宿~優惠方案",
+      "tags": [
+        "購物",
+        "節慶"
+      ],
+      "summary": "【小叮噹科學主題樂園】 116年春節營地車住宿~優惠方案",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣新豐鄉康和路199號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%96%B0%E8%B1%90%E9%84%89%E5%BA%B7%E5%92%8C%E8%B7%AF199%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小叮噹科學主題樂園（樂園動物園）",
+      "source_url": "https://www.ding-dong.com.tw/news/2509",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "南投縣_9e688c99d86b507c",
+      "city": "南投縣",
+      "township": "魚池鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【九族文化村】 日月潭纜車保養日",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【九族文化村】 日月潭纜車保養日",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣魚池鄉金天巷45號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E9%87%91%E5%A4%A9%E5%B7%B745%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "九族文化村（樂園動物園）",
+      "source_url": "https://www.nine.com.tw/page/news/show.aspx?num=623&kind=15&lang=TW",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "高雄市_73b9e625f07fa087",
+      "city": "高雄市",
+      "township": "鳳山區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【衛武營國家藝術文化中心】 會員登入 / 註冊",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【衛武營國家藝術文化中心】 會員登入 / 註冊",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鳳山區三多一路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "衛武營國家藝術文化中心（百貨文創）",
+      "source_url": "https://www.npac-weiwuying.org/login?redirect=%2Fprograms",
+      "category": "百貨文創"
+    },
+    {
+      "id": "高雄市_9584a53083299d20",
+      "city": "高雄市",
+      "township": "鳳山區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【衛武營國家藝術文化中心】 移動式劇場",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【衛武營國家藝術文化中心】 移動式劇場",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鳳山區三多一路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "衛武營國家藝術文化中心（百貨文創）",
+      "source_url": "https://www.npac-weiwuying.org/programs?lang=zh&site=5b134753c065d80005adcec9",
+      "category": "百貨文創"
+    },
+    {
+      "id": "台中市_ef893b14cc70373c",
+      "city": "台中市",
+      "township": "后里區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【麗寶 OUTLET MALL】 友善寵物 商場須知",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【麗寶 OUTLET MALL】 友善寵物 商場須知",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市后里區福容路201號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF201%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "麗寶 OUTLET MALL（Outlet）",
+      "source_url": "https://www.lihpaooutlet.com.tw/News/Detail/4347",
+      "category": "Outlet"
+    },
+    {
+      "id": "台中市_898c8496bd62e1a3",
+      "city": "台中市",
+      "township": "后里區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【麗寶 OUTLET MALL】 科莫湖水舞秀時間",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【麗寶 OUTLET MALL】 科莫湖水舞秀時間",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市后里區福容路201號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF201%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "麗寶 OUTLET MALL（Outlet）",
+      "source_url": "https://www.lihpaooutlet.com.tw/News/Detail/4348",
+      "category": "Outlet"
+    },
+    {
+      "id": "台中市_d41f8e6e29905066",
+      "city": "台中市",
+      "township": "后里區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【麗寶 OUTLET MALL】 國民旅遊卡-全館適用",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【麗寶 OUTLET MALL】 國民旅遊卡-全館適用",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市后里區福容路201號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF201%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "麗寶 OUTLET MALL（Outlet）",
+      "source_url": "https://www.lihpaooutlet.com.tw/News/Detail/289",
+      "category": "Outlet"
+    },
+    {
+      "id": "台中市_d1c5490f0f40e498",
+      "city": "台中市",
+      "township": "中區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "台中鳳凰酒店",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "台中鳳凰酒店",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市中區民權路162號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF162%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台中鳳凰酒店（親子飯店）",
+      "source_url": "https://www.hotelphoenix.com.tw/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_7ec11f29dc61ab3d",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【桃園名人堂花園大飯店】 棒球經典客房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【桃園名人堂花園大飯店】 棒球經典客房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區民生路141巷150號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF141%E5%B7%B7150%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "桃園名人堂花園大飯店（親子飯店）",
+      "source_url": "https://hotel.fhgh.com.tw/room/5/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_2ed6ac099ef736d1",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【桃園名人堂花園大飯店】 老兄弟懷舊客房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【桃園名人堂花園大飯店】 老兄弟懷舊客房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區民生路141巷150號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF141%E5%B7%B7150%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "桃園名人堂花園大飯店（親子飯店）",
+      "source_url": "https://hotel.fhgh.com.tw/room/4/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_4d7f864de06f5fa6",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【桃園名人堂花園大飯店】 史努比主題客房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【桃園名人堂花園大飯店】 史努比主題客房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區民生路141巷150號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF141%E5%B7%B7150%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "桃園名人堂花園大飯店（親子飯店）",
+      "source_url": "https://hotel.fhgh.com.tw/room/3/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_1f2f6035695a05c1",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【桃園名人堂花園大飯店】 名人大套房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【桃園名人堂花園大飯店】 名人大套房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區民生路141巷150號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF141%E5%B7%B7150%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "桃園名人堂花園大飯店（親子飯店）",
+      "source_url": "https://hotel.fhgh.com.tw/room/2/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_d43b461c31a20af2",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【桃園名人堂花園大飯店】 露天SPA池房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【桃園名人堂花園大飯店】 露天SPA池房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區民生路141巷150號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF141%E5%B7%B7150%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "桃園名人堂花園大飯店（親子飯店）",
+      "source_url": "https://hotel.fhgh.com.tw/room/1/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "嘉義市_7dfe609045f7d326",
+      "city": "嘉義市",
+      "township": "東區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【嘉義新悦花園酒店】 【官網】新悦花園酒店 Hsin Hotel | 嘉義親子住宿 | 享加購高鐵車票優惠",
+      "tags": [
+        "親子",
+        "購物",
+        "住宿"
+      ],
+      "summary": "【嘉義新悦花園酒店】 【官網】新悦花園酒店 Hsin Hotel | 嘉義親子住宿 | 享加購高鐵車票優惠",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "嘉義市",
+      "address": "嘉義市東區保順路69號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%9D%E9%A0%86%E8%B7%AF69%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "嘉義新悦花園酒店（親子飯店）",
+      "source_url": "https://www.hsinhotel.com.tw/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "嘉義市_32e69465fa6b6d92",
+      "city": "嘉義市",
+      "township": "東區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【嘉義新悦花園酒店】 新悦伴手禮",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【嘉義新悦花園酒店】 新悦伴手禮",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "嘉義市",
+      "address": "嘉義市東區保順路69號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%9D%E9%A0%86%E8%B7%AF69%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "嘉義新悦花園酒店（親子飯店）",
+      "source_url": "https://www.hsinhotel.com.tw/news/15/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "嘉義市_8479e07c1b571e88",
+      "city": "嘉義市",
+      "township": "東區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【嘉義新悦花園酒店】 2026冬季推薦菜【用一碗湯品．暖一整個冬季】",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【嘉義新悦花園酒店】 2026冬季推薦菜【用一碗湯品．暖一整個冬季】",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "嘉義市",
+      "address": "嘉義市東區保順路69號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%9D%E9%A0%86%E8%B7%AF69%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "嘉義新悦花園酒店（親子飯店）",
+      "source_url": "https://www.hsinhotel.com.tw/news-detail/515/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "嘉義市_25a2fdc38ae64559",
+      "city": "嘉義市",
+      "township": "東區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【嘉義新悦花園酒店】 【2027新悦好年味-年菜外帶】歲末相聚，有新悦與您共度團圓時光",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【嘉義新悦花園酒店】 【2027新悦好年味-年菜外帶】歲末相聚，有新悦與您共度團圓時光",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "嘉義市",
+      "address": "嘉義市東區保順路69號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%9D%E9%A0%86%E8%B7%AF69%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "嘉義新悦花園酒店（親子飯店）",
+      "source_url": "https://www.hsinhotel.com.tw/news-detail/513/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_a637ceb36a03e944",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 古儒吉大師課程 – 萬變中，喚醒不變的力量",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 古儒吉大師課程 – 萬變中，喚醒不變的力量",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xemh5U0ZkeWpMTUdXb1NHejVMbTQ5aXVqQkJ6VENjY2lsSEhCZmU4Y1lDNTRjRV8wOGFPa1Bicmo2RmhSZ0ZJXzREMU92WklnU1U5cHNib3BIVlJJUlFTTHlOOGtmUWtLekRDazR0elI0bC1McFJsb05BOTBYUQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_52df76e51f548d93",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 VR體感劇院｜單元C《戀戀畫時光》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 VR體感劇院｜單元C《戀戀畫時光》",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzend1bmpEOHdVOG4ySjVIWTRvRENzSjF6NXkwc0lPRk1IeUdZUnJRS1hDS3B1TVhUTFJGeS1DOUc1VTZfM0FLRWpURXFMbTAzVVNxOWdRTTNkcVNsNVRaY2hucWhRSTFGV2ZYbTBnSGZQc1JwLWVNWUZwbVFodw?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_38207cdb60cb0756",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 《舞‧國界》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 《舞‧國界》",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GTlc2dWtOSWtTazE0dlpoQWtNZlhpazFRQ3J3dExVS0R6WDdhNzkwZU5nd1A1MzJZZ1dVV213cWNFZjJidFBZWkFhVDlZa1d2TnROR04yUmJBYXk2ckVkb19nd195TnRzd2pnNHpLLTRzT0RCMXRVQ2xaSmpQUQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_897fcf396aee2650",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5ZjB1M1lqNnpYcEp5NW5wQUhMREsyT3phamloSlhnckJndl90OXpPbVRTMnlhWm1XN2NGR1g2Z3A4U0JzOThsVzlHY1dib21rMjBtOU1sdFVMTXV3c3pOd1liNnpCWFdHTU1nMi1yMVJJcEtkRmp0R2dFX2E5UQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_fc630bca72485559",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 VR體感劇院｜單元A《看見幻貓又何妨》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 VR體感劇院｜單元A《看見幻貓又何妨》",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50WVh0MG01R1VjcGxpV2tjSnRVNkNPRnNmSFVnaGt6LU5hWUpVRUtBbTBRZEJIcjRoWEhRX285UGdCSkRzbWdRcU1aWlhBTC1hcUVfY1JSaG1kMmFvZGwwbXRzeHktUXhCYVd5S2pwR2ZhMENBX0VweHR3TW91Zw?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_db366a7a93a975e2",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 親子節目總表",
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "summary": "【年代售票 ERA Ticket】 親子節目總表",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHA1ckxnYXIyVFpXNFNyTUUzSDhiWW10cEkwTVFOZjBXdE4zMEtFMThBTGRlYVlQU2xSaWFFRGF5OUE4Y3FvX0YwSDl1ZXhfYS1MaUhVUFFYTlUxei1tLU1EY0p4bC1YX09oUE1FemZmcERxZzVCTHpzYTBid3ZTVg?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_3c139c1a8c938767",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 年代售票ERA Ticket",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 年代售票ERA Ticket",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3UU1heVBFLVB1bGcxUkdodWxtZ0kweFRvbkZoQ3MtODRqNTZCd1VWQlItbERkRFNVdm4xal84Uk5Lb2l1R0h4MFo0SG9HUHlOV1UtYVNmWGdWS25mQU1McVdoTGU4eDdzV1BRN3ZaZw?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_7520487fe9ea32e5",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 戲劇節目總表",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【年代售票 ERA Ticket】 戲劇節目總表",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUdWeUF4VHo3U3ZKeEIzakIzeXlKM2hsQWtYd2hqdnpRUXkxc1ZvVXFBel9XRm11LWczaXlLT2xXZEw0LVF4ZjI3aE5yQUh6cGZqRzhOQ2V5Q2t2MVNhWWJyNmJPRFpKVUl1bWtMeGg0RVNlVXZENzNYS2gzN29JTg?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_95b83b44317017d7",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 OPENTIX兩廳院文化生活",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 OPENTIX兩廳院文化生活",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE4tOHNTOFBla3VfeDFudnZLSTlrVlNJd3RrblB5X2RseW8tRGxnd2NSRDZ3eGxJMzBia0NEY1N3?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_b5039e6ef5ddee38",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82T3pVbXRLX2xya0sxU0RJTlRzLUpyR043aGNFeTZYOHhZa0ZkN3BVS3VFSlZVZ2lQNjVteXMtT19VT2l5RG5wNHQySUhSODA3aGhDRnFkNFdJdnhDYmZn?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_c263a3f6200f7b7f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpVEY0azdHbFFVSGVnMmFlOG5oa0hiN0lqWk55bTdXZWdpWGFoQWs5M2tpVGxCdFJMckJsNHEtdkc4VDBlS05XTUJjQVM1U2ktRkN1MmZXTG15RjFQYk9J?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_1104fd453e4b6ead",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 坂本龍一｜觀音・聽時",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 坂本龍一｜觀音・聽時",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OUHZGcXNMZDZqMFVtRkJ3b1lqZlpTb1Y4c1hkMFpnTUh2bkwzaFJhQzNsajhMc05CcUtXa19lNlRaajNIWUdBdGdIX1RBbnVpMldsa3hzSEI5SlM3TUM4?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_712f5011d18bd4cc",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpdEN0dUo1Wi1iNGxSd1FSNV9fc25FcGpuMThtLXZHb18wSEVYTmRqUFN4S1VwM3NsOHBYTjBHcHJPMkRoQjR1NkNqZjlnaFQxc2NNek9CaGNfQVk4Mjhr?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_0a983678d4418dbf",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzNUZZVEw2MXBqcE9XekhtNVJvNHRXaFYxMk9yOWJvcFc2R3hHZ2JJdmlfOURmTzI2NDdlYTd1ZDRoS1FxLXUzdExjNkJyQl9jaDJXNzExUy0tczE5bElz?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_519c156f755466ed",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 韶光八秩──臺師大音樂系創系80週年音樂會",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【OPENTIX 兩廳院文化生活】 韶光八秩──臺師大音樂系創系80週年音樂會",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lblI5SE13WGwyRlJqQnBKME9acHFIX2hEekZmWVBMZHJRcFZybzdybnA5cEE5Z2Q5c3lhYUlCeFZ2c3FmUnM3bGE1YXhzN0lyc3hjcHZTMExBaG5pck1Z?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_7b27f916816de640",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【寬宏售票 KHAM】 寬宏售票系統",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "（全檔期共 6 場次） 【寬宏售票 KHAM】 寬宏售票系統",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "寬宏售票 KHAM",
+      "source_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE52X0hMR0lBeHU1TVFqdXdPSERKdXAzNW5YeEs2RFVaSy1ITmQ5MHFNempvMjl1eFZKd0kwbQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_d52cb5345bc7d0da",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【寬宏售票 KHAM】 每位寬宏售票會員每場次限購４張。",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【寬宏售票 KHAM】 每位寬宏售票會員每場次限購４張。",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "寬宏售票 KHAM",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Md0xsX1o4cVNFbUVNYmlRRmlNd0llZUVLLUp2QnFsZF9WWkRidkV3QmJkSGpDLVhyWGVjVXFFZXlqbjJlRkFZZzk3UXBqWTRpblNpNHVXNk51RkYwYi1VYXV3OGhQM2k3NWJfNHB1T2lkY2U3aGJmdWhiVQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_6a00b122eafa17d8",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【寬宏售票 KHAM】 歡迎您使用寬宏售票系統:",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【寬宏售票 KHAM】 歡迎您使用寬宏售票系統",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "寬宏售票 KHAM",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIUjgyUTJYLTNnQkVsUVZXTHdWeGgxN29Tb1hXY0VOZUR5RG1mMHZQbzVVam85bUtTaVVzRDE4MjRGRWNjVExJdFdNU1BOMHY1a0RYME5pcXkyTjhuN1VvaXdaQQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_5273c5c62bf0c56f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 2027跨年/春節過年【飯店住房專案】盤點：煙火派對、溫泉圍爐、戶外露營一次收藏，享受極致度假時光！",
+      "tags": [
+        "親子",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 2027跨年/春節過年【飯店住房專案】盤點：煙火派對、溫泉圍爐、戶外露營一次收藏，享受極致度假時光！",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMXlXOWNsQ0dDU0djMl92UmZCUnI1VTgyT0h3YXVhNzVsS3dWN054cE1ieG91MHpLRHhEbmpnUkstQ1kwblI0bnU3bm15REI1LWhKXzVFcnlrNjVLcnlhckMzaXJnUzVrQTVKeTg2eHQtM2hIeUtFY0M4OUxHV0FldS1zazF1bnBlM3VROG40WkRRNzBWNmQ3ZGV1U0FLa2p6aUVfaHBWLVdQdl9MZHhZZXZMWVdGdXp4R0xHelFsUTBDY2xIYUZPZEZ3?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_323020182c133f2c",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 2026年壽星生日住宿優惠！各家飯店住宿一次看，壽星們準備出門玩",
+      "tags": [
+        "親子",
+        "購物",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 2026年壽星生日住宿優惠！各家飯店住宿一次看，壽星們準備出門玩",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbmJCMllzUzd0OEFQUXd2MnlSblpUeFdUSWFyaWFJMk5ndDBfVVN1bkhSOTdqX2JZN1dkSjBZYjNnN05rcUpfZDg4aHRqZw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台南市_c704698e3d40e9e9",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 台南大員皇冠假日酒店9週年慶 推「一泊二食・無憂住」",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 台南大員皇冠假日酒店9週年慶 推「一泊二食・無憂住」",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNNDgzcnFOdXJzci1QSExrSU5obUJTaUVXdDRJZGJTX25GM2ZpWU5ObnhQX1RYNGtvX3NaWklNSUlHSGVqOGM2T05RYmI3Q3JIWWhHR1V3S0JVTEdpNVVFT1ZTSDRKSm5iV2d4bEpma1ZWVExpaHp5S01CVEJhVHkxVlROMGNKb2Znb3J6N2JnRXdxQVlqWGV3N2NTeG9lOUtGaWVsVjdPSFBoc1gxV2Nrd0dZRU83cGNMU04tejZ2YkJ0UnRYQUVaWVlDTkJjQzVfanBIczBfam5fSzVXWDM5cnRObzZYb0gwTF9uU2tqeHZyZTFKU3hmQTRKVnlHb19zaHB5bzBwaC1zNENmb3ZHaENna09ZYlhwQ0VOVXN2LWxUMm5zRUpta1g3NVA1OUxrN2Q5Rl9FT0ZBNHNOLThnTTR1RlBLZjhmczE1LWdnb3EtQ3B0QU1tdXk2Y0Jkd0tmc0pMMHZlTVh0c2tYQWFOYkEwWQ?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_f54844a4a17d294c",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 最高省5,000元！國旅補助２家「偽出國度假」飯店優惠：日式庭園、歐風城堡",
+      "tags": [
+        "親子",
+        "購物",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 最高省5,000元！國旅補助２家「偽出國度假」飯店優惠：日式庭園、歐風城堡",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00U2tkQm1SRHBieVNsa2tNOWFyTXhXSlM2a3k4bUROUU1iNkhDRWx3b2JERVVJQmVoSjFaMXUzWEpPa1FIbE1oX3ljZ0hTWHY3MVFOeWpwbw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_7e7c605c1a0772a4",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 旅宿精選｜2026夏季全台【飯店住房專案】盤點：親山近海重啟身心，親子毛孩消磨暑假，用一場夏日微旅充電續航下半年的精彩",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 旅宿精選｜2026夏季全台【飯店住房專案】盤點：親山近海重啟身心，親子毛孩消磨暑假，用一場夏日微旅充電續航下半年的精彩",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRm5zRUprWTVBcHdHaFpuX3AyYWtGYlhoUHdTYnYwYmZLZjBuSlgwY3NoSEZieTFmMm4takYxcXY3NUx6Y2tPOHY3akVZdTBYVC1kdjEycWhqZF94QU4xa2FWbUhnYkM2Z05pWWx6d1c3R25VRjZ3a2o0Y3d0TEVIaG5WcHQzX2RkTmRIYy1CQk43R1ZydGxYeTJjNEpMMVBvZm9HUWVfT0ZJYlR6WkplS1Rfc1Fpdw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "南投縣_c9fdb9e9b2414f82",
+      "city": "南投縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 日月潭雲品暑假住房抽羅馬雙人遊 55歲專案9999元起享一泊二食",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 日月潭雲品暑假住房抽羅馬雙人遊 55歲專案9999元起享一泊二食",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOeDI5a19SYmhkdkJ1OTF6MTllRk5hajFHN0RzX0Q1R2lZdkc1T0F4bEFmSkdzX1lEV2lyYl9JaXI1TDZNT2MxTF9ZMmp1VnhiNVN2ZWlGLTlBRnFNdnp5T3JoZ21KQ1A1SjR4dDNGTS02dTA0aXItMWhsQ0hHRUR6U3o3UkxHZW9nZ0dUdFJjMHRQa0JlUzhTS01NcmdMdzRCOW1GaTU0VUdieTZxU210RDVoNmJHal9NWmRrcnlfZVlNLUR5WTNXNmdSY2dGOGpwRHhYR2FIOGhrVUhsbDZ2d2FEc043WDhwRFB1R3FrbEtIQzdKeVNRazM5aXhoaGNOWVExa3czSUVYU3pyakM4cjRvZk9ObExDYXltZ3dnd2VlYWkxanAtREl5UGJuRWY5RVhabnJLRWdoeFZhc1RleTBXQ0FURThOVUhuRnJpQVNVNjhtS1NBSUpfMDBYT3REbGd3R0dOVFNuVVQ3NjZMYjFLS1AzWWNfR1NYZWVn?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台中市_490a824d2e2fd8ad",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 深耕海線14年！台中港酒店睽違10年重返ITF　2,999元住海線、1元公益傳暖 | 生活 | CTWANT",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 深耕海線14年！台中港酒店睽違10年重返ITF　2,999元住海線、1元公益傳暖 | 生活 | CTWANT",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45MmRuTm5yLXN1R1F2bzVna1FmWl9nd0Q3bzkyNFM3cHVOZnhlbG5TVms4YURoVk44Tm0wbG0xaEl5eENHTEFSbVlJaFJEY1XSAVRBVV95cUxNaFdzVjZJeEFEMEZndW5XQWlkLU05ZTF1emZaQmhoOU1jZi1fUmlDdGdjbjBuVzNBT1ByVHhjSkdKYUJsd09HXzd1S1EzdjdzMFVWZmE?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_12b1d158b3a40adc",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【全台親子飯店住宿專案】 【2026 春節飯店住房優惠】一泊二食3,600 元起！生態樂園、溫泉渡假等全台12 間飯店春節住房專案推薦",
+      "tags": [
+        "親子",
+        "購物",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【全台親子飯店住宿專案】 【2026 春節飯店住房優惠】一泊二食3,600 元起！生態樂園、溫泉渡假等全台12 間飯店春節住房專案推薦",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "全台親子飯店住宿專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDc3pxem8wUnF1UGQzZEp0dVZJbWhWZ0VkcDgyejAtM3dmNVBwaGx0V29mRG4zUkUzdkZYbW9nTGgtYWZ4U2NWTGVCckNhMDlmRDFKRm1HUldPNWRHQ1E?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_ae19356b11804659",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 文藝活動平台",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【文化部全國藝文活動網】 文藝活動平台",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVFwNWFsQkVuVXJLcjZuOERST0ZUUFFGZk9QUFp4VnVLRlZFWUdxdHFiSDhFZU1yb3BwTkFERG9wSHhQY0Y5dVVMYlNHZHcyNUJGWklNbGs2OWx3RlJMVU5PZGV1dnBNRE5OTlc2V2FOc25taVVEUnRYeEpmNHBqOGUyYllPaDRCems5UUx3S04?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_a09f4d202ec63aa8",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "如果兒童劇團 | 首頁 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "如果兒童劇團 | 首頁 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5FbjVxUlBUMVgzVlpLRVExOHRJZ1lmTzhzYS1ZeDFrZnBVenljLS1FLVZwaDQ2YXlCVFpkSG1Ubw?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_3bd6ae57926b3572",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 《灰姑娘：魔法變奏曲》改編自百老匯經典音樂劇 - 演出資訊 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 《灰姑娘：魔法變奏曲》改編自百老匯經典音樂劇 - 演出資訊 - 最新消息 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zanhobWFHU19ubDY0M29wRzRfUkNjY1ViTWQxZGVaSDN4VlFSMU94Y3dLMXQ1M3dJMmNkVmI1eXpxMm95V1VCNg?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_3404d44012fe354e",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 小豬探系列全新製作 小豬探4《旅館嚇一跳》 - 演出資訊 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 小豬探系列全新製作 小豬探4《旅館嚇一跳》 - 演出資訊 - 最新消息 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VV3ctWVpLajJfNE5nTEMzWHE2eTliWHg0MlRhUzVtcHdXM01TZGw0RzhGNk5BNm45cF9JRlpsMlNmWTRRSWVrdA?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_3f68403219b1d80a",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 豬探長小劇場《消失的黃金海貝》 - 演出資訊 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 豬探長小劇場《消失的黃金海貝》 - 演出資訊 - 最新消息 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96VmZVdHpZb0VoZW1PTmZCRF9RQU82VVRtUnNXai1XSG14UXpUZU5Fc0xJX2ZIQ1RLUy02Mm5SZWI4RFZJSk82eQ?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_80605f1a6c01be20",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 2027年度套票 相挺會員資格確認 - 如果公告 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 2027年度套票 相挺會員資格確認 - 如果公告 - 最新消息 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YT040TVpRNWVqRWV1R3cxY1lvWnZRLUNrUmx6Zy1iTVV3U29sVHBPZ1lqS0NqQ0FYSXVkVGcwQnZQcjFIVUJKZw?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_fd7f6125eb428f4c",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 【2027如果戲劇套票】專屬網頁 - 如果公告 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 【2027如果戲劇套票】專屬網頁 - 如果公告 - 最新消息 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfQzhoMzJwSUp4aUFLYThybmhNam9aWDcyN0h2a3NkTUhyQndHSG1jN3ZWYUlxcE93bkVENEJ3WnR0cWFLeVpIRg?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_ba8b32120b500b06",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 波力劇場《玩具王國大冒險》",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 波力劇場《玩具王國大冒險》",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMmN4RzRpR3NzOTFzUW9JSU1JcC1GcGhjLUJHZlZtWi1UYVhpdTNHcEp3b0o4TVRDd2s5QmNTR0Z0aUNXZDNYZFpUZ0E?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_f5933240c871599f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 2027 隆重推出｜豬探長秘密檔案IX《AI 警探的挑戰》 - 演出資訊 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 2027 隆重推出｜豬探長秘密檔案IX《AI 警探的挑戰》 - 演出資訊 - 最新消息 - 如果劇團",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04d2ZPS1NwNElIb2hjbFZkQ256ZElqSTMyTHIzZXVtRWtSN2VTaTFiNjhPck1pd0FtRjViMlRNVWsyd0huc3ZJbA?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_1c89cec60b7cb209",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 國旅補助9月正式上路 福容大飯店響應政策最高加碼1萬元",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 國旅補助9月正式上路 福容大飯店響應政策最高加碼1萬元",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XLUtvTTk0c0xkT21XTmtOd19Yc3FmSHo3c043QmIxc3F6d0UzMTR1VjU5dzNqVmtteE9oR2QxRW5sQ3hLaG03akt6d3EyN3dRNGFOSWpvQlU4NEFvYklMWtIBZkFVX3lxTE1hS3Ayc2MzQVZJQld6TEVIQVNMcXdEWTB3akdXRnNfNl9JdG5xZTluMURrUzlkb3lPMk9jYjBHUDVmSjFhaTloNmo4Y3FFQTgtRDFWUEFhOEIxWUZUT1F3cjRNS3ZJQQ?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_82affb79537b3aa7",
+      "city": "桃園市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 暑假玩桃園　旅宿業者推出豐富多元暑期住房+餐飲專案",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 暑假玩桃園　旅宿業者推出豐富多元暑期住房+餐飲專案",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLT0RKaUdMNFVMTkstUWxUUnlubndQeWJyNk9JTlFKYktjcV9VOGxFZGV0alk0bHk3cGozUWp6THpXRl9hd24wc3VtOTJPbnp5TmI0UF93ZFNsZ9IBT0FVX3lxTFBaUElqVFhhLVpXTzhGejRhaWFQSGNyNTZzUjRlTWZhSjY5VUZVbmZDWDE2a21OTElEV044bDVLN0NJWlZ1RG9zRXB1cHM3RkE?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_e44277b7717c46f8",
+      "city": "桃園市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 暑假一次玩遍桃園！住一晚送一晚親子、樂園專案任你選- 瘋台灣",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 暑假一次玩遍桃園！住一晚送一晚親子、樂園專案任你選- 瘋台灣",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nZmVGYWliMmIwNUNsNWRka3B5bmVEX1YyT0RwQ0RhcmdoZ3FkSFZucHB6aGFheU9iTGxjaEI1OTVsb0dndkhtLTFiWTVDWHQ1aE8waFZyak43VWRUYjZhTzRKVUlHdWEtV0xBTA?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_8b2c3e04b8f66aa2",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 暑假倒數！全台飯店15家「超殺優惠、親子遊」整理　住一晚1472元",
+      "tags": [
+        "親子",
+        "購物",
+        "住宿"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 暑假倒數！全台飯店15家「超殺優惠、親子遊」整理　住一晚1472元",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTUUN6TVBjM0RiNk92X3hhRUN4R3ZJWFlIUWFqNXNtRVZWaTBvS1FxWWp3a2dVbHprVzlxeXRaSEtiOWU2WFZZZzVxQ2PSAVJBVV95cUxQMWZpYWhaVlp1emRfalpKWC1jSENnNXcwdU1yanVTbTZjNGg2Qml6dDJ3VVRlc091VUVXSXJRbi1xbXVGOW1DYmJjMzRHUWgwZWtB?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_530ecf8f3e68ead0",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 全台最強親子星級飯店TOP 10出爐！爸媽狂推「放電系住宿」是哪間？｜每日調查",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 全台最強親子星級飯店TOP 10出爐！爸媽狂推「放電系住宿」是哪間？｜每日調查",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBENWtEeV9wTl9ocjYtc2pKdVRlTDR0Qkd4RDFSZVlLSHN1QTg5dkRHdWJpSWxUZmZycXJWYVF3RWoyU2ZQMUE?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_ffc4181a480fdd8b",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 煙波飯店雙館打造親子假期 FOCASA馬戲團入夢、小黑熊特務營解謎",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 煙波飯店雙館打造親子假期 FOCASA馬戲團入夢、小黑熊特務營解謎",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVbnVJRzEtbkdabHM5ZHE0bThadFVTcHBqeDYwVjFwQ3RNR09yTVgxTGhsSU9SZFk2cmlwdUcwSFdzeFliR3NvcHpLSGphTWFxdkU2MlU3LVBjQXYyMjhGd1B1V1llQQ?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "新竹市_06d1373abcfe6c4c",
+      "city": "新竹市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 煙波大飯店暑假親子假期開跑！花蓮山海體驗、新竹小黑熊夏令營一次看",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 煙波大飯店暑假親子假期開跑！花蓮山海體驗、新竹小黑熊夏令營一次看",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zaUhxXzYwWnJhUFBmeW8zQmRjTkg5d1VNanFIbG1zQTc2ejlVQjQ5N0F6UXdWTkkyb1hvUFdJXzh6OXd2UWhYX3lwWVVYZw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_e27a6a285db9e1ec",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【煙波・晶英・福容親子專案】 國旅補助 住福容最超值 最高加碼一萬元 每人每晚最低1125元起",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【煙波・晶英・福容親子專案】 國旅補助 住福容最超值 最高加碼一萬元 每人每晚最低1125元起",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "煙波・晶英・福容親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0dEFMZV8yNUY3QTc3em9MYWtTaE12eFdTcUN1b2hBLUo4UDdqZ2NVcnR3ZHFBQ1RZNGFsR2hOdXo1RG1NX3FEbzZFMnp5UQ?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_c825e33865cec150",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LakY3Zjl6b0dNLXM5QTk0VUFGcDBucjE0MzUzMW5qNDJPY0sySzVzSVo2VlZCOGx4enNpdWtGZVFYR0VKOUNGTGZNM0w3dGxXN0hCanctOU92Z2tNUWVIYzJFZjJVSURZaVFCd2Y2aWk3MVczTGc?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台南市_737e1a0ca300ee1e",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 台南湯姆貝貝親子樂園門票（台南三井店）",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 台南湯姆貝貝親子樂園門票（台南三井店）",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40b1oybTJJbFRTVzktS3FxeFJkVmhzbElkUFZadlhkWThycnpRY1dHaUNVdGttZE8wRDN5bGZIZzlPLURpU2doQjYzbS1KdE5HTnN3TkxzQk90N014Z0J0WjZ1ZmdoUjh6RS01Z2JRcUlhZ25KVlBncDJB?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_47f759119299a47f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 咩咩上樹萌寵樂園門票",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 咩咩上樹萌寵樂園門票",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SVXV5YVViNllyM0wyNmpXWUQ1eVR5S0Z2aXUyR2pUTEVSV3E3a1BkcUV0QjFhZWcxb0dUMm4tRmZMQWpVSzNsZXdPRVF4LWwyMGJfVVBxd0JmbzJFRUotc29USDA1MHNneUE3cVR1d1AtWFFCaGZBMUxB?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_968a1a2539cdfbd3",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 PaPark爬爬客親子樂園 土城日月光店門票",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 PaPark爬爬客親子樂園 土城日月光店門票",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVRaeFFrNTE2RzFiWlNnajh4NWxmekFacHl1Rl9hNm5lcXBGNzg5U09LN05VR0NkeE10VmxNZElMbHZYaXlnY2Z3RGI4S2xsLXJxb0toaGF5S3Y2RS1RbHl1eHh4b3FVOV9EbjltbTJfM2JiUHMwWnJFdmJId3djQ0ZfdEV6dmJuWG53?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台中市_4c9835bedbe77754",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 台中遊戲愛樂園 Yukids Island 門票",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 台中遊戲愛樂園 Yukids Island 門票",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fSUZPdkJxOEMtQUt2SGtMamZNeURCTnBEelpxbVNxVkFsWXJIRTZ1bmNlMlN1Y29paFlZdDJrOUVUdW05UkhjLXdZQ0VMZEozRUVHeDUyeXY4UG91MUtVTE9YYTZTT1J4RHRNUDk4RTZlSWRKa2tNZnFmU0lodw?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "宜蘭縣_d736f8de463660a4",
+      "city": "宜蘭縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 宜蘭勝洋水草休閒農場：門票・DIY套票",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 宜蘭勝洋水草休閒農場：門票・DIY套票",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "宜蘭縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tdEdWdDU2UGcxQlN2R3VvTERuNTFhdGNuNTVaXzlTU1NfcnVma0hTMno5dWstdDNRUkFrYU1EWUJVdXlBeG84UHhFTVNTOXFyUWl5UnpJaml1dW8wRmJ2QzhldXB5anhZMkZZZ21BNA?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_52d3460a3e3866fe",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 麗寶樂園門票：探索世界・馬拉灣・天空之夢摩天輪",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 麗寶樂園門票：探索世界・馬拉灣・天空之夢摩天輪",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": "台中市后里區福容路8號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF8%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjMtRDZDN0tOckpkWVdTdmVpaFAxbUFQcnNDdGZWNjNnYmNaUjJIVy1hOWRxWjBvTUxLbFNOMHNqTUlmeDV5VldUSE9GeWpsMEY2enQwaXdRSXlQZ0F0VnB2VmRUUXhFX193ZjUyaWlRdzd0SjhkMm9fRUhkdnRNUVROSE93YlhDRkRqR3M5c2ZUUQ?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_6aeaf1ed1f210c3a",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣親子精選】 牛頭司親子農場門票",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【Klook 台灣親子精選】 牛頭司親子農場門票",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣親子精選",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5alFhaGpndlJ4UEZ6SVpacDhDMnB2cXNPeW9WakFZSzZMRlRUN3lZUDNlOWdZWHliTGpMSjltQ0M5NVpMUEpwVDBhWERfS2xKS2RkRGxkamFVUlRRa0xmd3UxVXdpMEZBcGFXbnU0RWxMOWl5OFdRYg?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台南市_c89444cd2f5f19f0",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 和逸飯店台南西門館推尾牙春酒及跨年住房專案 親子同樂迎接2027",
+      "tags": [
+        "親子",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 和逸飯店台南西門館推尾牙春酒及跨年住房專案 親子同樂迎接2027",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": "台南市中西區西門路一段658之2號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5658%E4%B9%8B2%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjbVMwWXc2MGN2VnpHQzh2UkFtcV9zOTV5VzI2eGM5S2t2WjRYbjVubGFzTno2cVA2SEF6MEQzZkZMZ2tWOUprRXZWUHk4RVNZa1FSMkszaGcyTlZYODN4Q01FbzRSbGpUd2tyd2ZBOA?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "高雄市_d337781de8cb1bb1",
+      "city": "高雄市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 和逸飯店高雄中山館推歲末雙亮點 爐烤火雞盛宴、親子展住房專案登場",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 和逸飯店高雄中山館推歲末雙亮點 爐烤火雞盛宴、親子展住房專案登場",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOZ2MxMnV0eDBIVGMzYnRTTWktNE5GSkxmYi1RYURRR0dBa29WR2FkdlA0bEU4UVZrNTd1QjFxOHJaMjVkYm9wOGJldDd4cXBhcVdmWk14NGZzbTZzQ0ZvREdUYTdraE14UHRLNXdpejQ0eVpNVElGMldRZzU2dERqVmxsT0pIN3FZUnJWa3lOSC1LNHY3NDE5d0w2UHRFZEM4Uk4yT1V3M1lzYktEZFRldzVsTW9EUm5KVW4xSzNmcURySkJxYkFPQURtYXFydENLckU4bmx1c0Q5SlpvWEVfZWI4TWwwMk0xdV9FN0dpWU1WbzduNVJZd2p4R25TbHNBNDVfeXBfdVpxUWw5M3dYbTJRZ3ZZcHZwOFF6azNwYTd1NlpFYkIwSkEtTnlBM3F5d0p4V0lINXpWTGF6ckNHRFVzWEZxbDRBVmUwMnhqNjl3Nkt0cW95LXRfSWtfY3FzcmdwU0ZmTXNhSVJJMEVQaV9aZTdwYnp5X2UzajIzRHNmOGM1UHVHWDdXZmxPQ1A1WGtBcG1QSUJBelN5UkpPdkMyeWNROGlZekVPMXNVdWhCcDVGdWtHQ0liTC1HQQ?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台南市_1276c85945d6d65f",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 和逸飯店·台南西門館「逸起倒數，童樂跨年」住房專案 打造歲末聚餐與親子假期",
+      "tags": [
+        "親子",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 和逸飯店·台南西門館「逸起倒數，童樂跨年」住房專案 打造歲末聚餐與親子假期",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxONW5QdkNOem53WldDQnNPWnBnU2o3ZjE4TnN1clViQUh5MkZhaEFjQWNuMzFyRUMyNmRLQUVtSkxaM28xa21QejN6aGRnMjQzWGFBb1NsZ1d2MUlTVjRLUUxvT0pvLXRpQWp0bFhETTd5R2Q5N2UyUmZjV1pxb296cE1ONjVGdVhEVkNPNVhWNTJWQjlNMHY3Y0gzcDdPUVJjTnhMVGRZSUpyZEdOcjdkMnF2RXM4SXdhUkVRZFA3Y1Y2U3NfVmtYZlRLblFjN1JvYjZpVFBndExwUmEyMW5jczdWTnhyYm1iUVJVQWdrenNMMFlHZVdyQ1RfSkZpOFp2NmN6Y01Helg5Q1lDS0pLdXU3SGdQQnZXNkRzeENXZTM3QzFVQllMeU5qVmtBbkI2b2JWcmJLZ0JPTHFLSnB0dWd1YnZlRGEtRDNqWWQybE1hemRXZk02cGFpUXZZdzZlT3dJeHhXTmY0akVYS2ZCcGo4WUkzR0hOWDNrUnNRN3Eyd25aQzE4UUpkT2o4MVZXS0FwU1Jwci10cFFrWXBZemJPMnRJLUpiVjdqM0lPTHgyLTkxakZucWI3aXhpZV9TRFc5dWs2ZlBQd19UOWt5NlY4cDR0X1NYYzNXLUtSVFlud0RtMGJBdTJsdzBrOUpERm9SaXdDSF9yV2VxQXc?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "嘉義市_d8c90cd06639d3b4",
+      "city": "嘉義市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 8公斤嘉義火雞上桌！和逸飯店推感恩節分享餐5,499元享節慶大餐、虎姑婆親子住房3,308元起| 徐炳文 | 地方新聞",
+      "tags": [
+        "親子",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 8公斤嘉義火雞上桌！和逸飯店推感恩節分享餐5,499元享節慶大餐、虎姑婆親子住房3,308元起| 徐炳文 | 地方新聞",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "嘉義市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LckxtVmxHcEdJbXpYZ2tDNElKUDRXQVZqbkw4Wlp0MUJfNS1JV3AwUlhSTFBpc3ZaZlFsYmZVcFpjdVJoS3lzV2xWVnItdw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_dbf5d1e42aed1377",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 搶攻歲末聚餐與親子旅遊 和逸飯店推火雞盛宴、聯名住房專案",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 搶攻歲末聚餐與親子旅遊 和逸飯店推火雞盛宴、聯名住房專案",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DVGtwRjBOdGszbndEWWNod1EycTcya2ZjVk4wN09PRDljZmlUVGVkNGpqUVNZdzctWldBQmM2ZGl2cDlNa1VwVlRxYXVjLThHSzVZTkpaM3pJUUxsVHc?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "高雄市_3adad36596df4fa0",
+      "city": "高雄市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 展覽、住宿、餐飲一次滿足，和逸飯店‧高雄中山館歡度繽紛暑假",
+      "tags": [
+        "親子",
+        "展覽",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 展覽、住宿、餐飲一次滿足，和逸飯店‧高雄中山館歡度繽紛暑假",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kaU81Mnk3a3V1VFpDYjFDUmdfNG9qZDFyb0J1cmp6MXpvR24yUnl6OVhoazR1eC0wdjFPRm1faGRiR2NXcWRxMGM1YjdNbTVpQXc?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台南市_41a214ba5d533223",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 台南親子旅遊祭優惠！和逸飯店9月住房送499元「放電餐」平日最低3150元起- 社會新聞",
+      "tags": [
+        "親子",
+        "購物",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 台南親子旅遊祭優惠！和逸飯店9月住房送499元「放電餐」平日最低3150元起- 社會新聞",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWZHREhPQ2xHM241MUdNcFlFQURYUXVWRGVaT0RUZXRrbnN1U0dyNjlxenNrZkcza3pERkVLNDVWU2RJWV9fcnZVcEVkazZXQmMxX1J4YS1razBGNFZkZmVnU1l5M3dxMmJDam8xUjZ4dTc5bXYtUjlfS1dKaFpxMkR3eXNxNGthLVM2QQ?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台南市_c88644b803410eb5",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸・凱撒・悅來親子專案】 和逸飯店·台南西門館 兒童月親子出遊新玩法 戶外草地活動一次體驗",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【和逸・凱撒・悅來親子專案】 和逸飯店·台南西門館 兒童月親子出遊新玩法 戶外草地活動一次體驗",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "和逸・凱撒・悅來親子專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RVUtBbkVSUFA4WmZtd3lEb1ljc2JiVHVQbTg4V1lINTNnRS1MU1ZXajI3ZlVLaHlFTWNVNTVRMFRNRGprOTVXLTkxNHMxNVJQaHFWNDJXdGZwWTN0QVpxb3luQklPY2s?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_e1611c9560fe6a85",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 雀客童媽吉親子旅館",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 雀客童媽吉親子旅館",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmk0UWM1aC1jYlU5cF9xQTdva2I3WjN2ME9oSS1fS2Q2RzZRQnU1UDJJME1hMEhfcEVyTS1iZFBHaVNyZGpjdWVRT2dkOE5LZ0pBUjFkMml6M0UwbDhvWU1zOWNmTnZfblF1Vmt1YnhReVZqMTY0Yk5nZ1QyWVdEdw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_a92aba0ab87b2aa0",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 【2026全台親子飯店】35間北中南東親子住宿，小孩放電媽媽放鬆",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 【2026全台親子飯店】35間北中南東親子住宿，小孩放電媽媽放鬆",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SOHIwOHp5ZzhuMzRBQWZWMS0yVFpfbnh1Yk5xQzgyci0xY1ZBM1h0Z3FVWjZUb1B4Q2QwZ1ZicERxczRJNjNPUmNPNVNsZ2tLRVlRUnE4THBwZw?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "苗栗縣_fc09c7723b5b113b",
+      "city": "苗栗縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 2026苗栗住宿推薦》12間高人氣親子飯店、包棟民宿介紹",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 2026苗栗住宿推薦》12間高人氣親子飯店、包棟民宿介紹",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "苗栗縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9abUhfLTNPd1IzUlRabVI0Vm1XYUxBMzJKVEFTVFoxVG1vUE1qWEo5Nlp1RXJkNTZDQTh2YzdoamFUbUNRbVBCLXNQYVpYd0ZDYlh2TldtWXhsbXA2b2hrX1ZMYUM?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_a5bdad35ec3c28e7",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 北京頂秀精靈堡童話親子飯店",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 北京頂秀精靈堡童話親子飯店",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFFyQlgzQWlvby1IUVR6QUFQSjlJaW1fTXBoUXNKZWFwN3M1OC12d3dlS1c3QXFvaGJKRVZOVFdKNGlyVk5LME5oSmpsdlNzSUhVSkdFM0VVZ1hoa0NCMWtvOUtZY1dUbzNsTWRpY2xoUTk5WVNGWnpKMUtVUHZJZUVVeTVpNDdCcDZ1TmJ3NHU?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_489543ef4b922d64",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 2026 全台親子飯店推薦｜孩童免費入住、房型升等",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 2026 全台親子飯店推薦｜孩童免費入住、房型升等",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fXzlPYndjNzZ1cjc3eUxrdGIyWnpvWGhCaVBzUTBSWnhtZXRUYmQ0bVNGckd3YWhNSGp4clZDRFBMVkpkbmw3N3pqbXRYbFg5YkJRQzZQSkVSV0QzRkRfOFNUbDludlBp?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_8616f75573ec2266",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 【東京近郊一日遊】千葉母親牧場、鴨川海洋世界親子遊| 新宿出發",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 【東京近郊一日遊】千葉母親牧場、鴨川海洋世界親子遊| 新宿出發",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzlFM0JUN2tZcF9CazIyNWFPcFpRNWJyWkpGRDNTZkpGUWplR1RFdmZpYy00VkM0R25EbWVBRDhGQVEyVGttSmhfbkVVOEtUcno2bm91T0xQSktqd3lVRzBScU5sVk9IVkloYkdPLTVSd0tabDlrRHNBSWh5U2VvVWEyZXVlNnA4TExrTVMtR3BzNW9HcUFsX2V3?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_5e931a361ebf3134",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 【2026東京親子住宿】12間東京親子飯店，輕鬆帶孩子東京旅遊",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 【2026東京親子住宿】12間東京親子飯店，輕鬆帶孩子東京旅遊",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82eU41YW8tTGNaWkZCQW1od013YlR6elNja0dGdnN4S0ZraVBfZmotLWo1TnpFUEo5cDhPMjhVZWxZNVJ4cTdNLVBPSkcyRExVcVFBaXB6NHpCOFRRdHUzN1Bn?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_4d24f6d5f0587d39",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 親子飯店專案】 香港九龍親子遊 | 九龍酒店自助早餐+麵塑工作坊",
+      "tags": [
+        "親子",
+        "住宿"
+      ],
+      "summary": "【Klook 親子飯店專案】 香港九龍親子遊 | 九龍酒店自助早餐+麵塑工作坊",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 親子飯店專案",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNk4wNC1WUUUyYlBJUUxLN0lFM1RXMmxNZzVuWkh1cmNQTjd2eG9YdlRMaFdESXBGcHJqQVNKLTVIbW0xVUZDVk5yMG1sdGRXeFBTZDFIVldFT293SGJKeWtSY0FtNDBiLXY5MmZ1a2lrOUNrR09hWmhBZFVrVEZET1lfUnlMUmxx?oc=5",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台北市_5c667fd97c750613",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 紙上征途：吉訶德大人的文學冒險特展【學習推廣活動】",
+      "tags": [
+        "展覽"
+      ],
+      "summary": "【文化部全國藝文活動網】 紙上征途：吉訶德大人的文學冒險特展【學習推廣活動】",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3U3U1BPOWlFNWlLYWVRU05oa2dhTjd2S01McnIzQlZzTWtWN0pjQWJNcWFmeGluVG5VTlY0OGwzWmhNV25oRTFYc3NVRlRCOFAxZ2cxYWhpQkJhYXhQUmpIN2p4UVZnUk5VQi05dnpoQkhPYl9HdEVSai11SFV6VFFDRUdCbGJqRjVTUV9Db3g5SHl6bjE4MmJnd2tpcW03SXZObDNQWWdkakc0Qzc0U1ZkSktORVdtdS1N?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_a328fd287e61ef76",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 2026駐館研究員專題活動【12月場次】封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【文化部全國藝文活動網】 2026駐館研究員專題活動【12月場次】封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XU1lwa3NGN25CWUszOWZIcnVWTnlBR3hJdHlmcUxqWnlfYXdpLUIyY3YwOExLZmt1YVEwMGFTelJwVWhKSDhtWUdrVG52a3A1aFlOczhtMHZoUk5sVVJTTVVlOTRyaWNuQ2RkRElIYWhibjZsWFdN?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_670ae5c9a42559b0",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 國立歷史博物館",
+      "tags": [
+        "展覽"
+      ],
+      "summary": "【文化部全國藝文活動網】 國立歷史博物館",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0RHcxT05uWnJYaFpmdjhyM3p3eHVRQW56RlNWMnBhMXBDVmFMYWpFVkQxZkdnZ196c2Nhc3NFZEY2TE9BUDNZa1ZQVDBSZl8yZndIeWlvMDdIVnRpdU5TU0VKUGNMRmV1bjVlWnhnNFkzQUFFR1E?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_a34d0a82f5c9d472",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 臺史博轉圈圈─2026兒童節系列活動",
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "summary": "【文化部全國藝文活動網】 臺史博轉圈圈─2026兒童節系列活動",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVUDh2NVZ4Y1pPNjlwa21Odm04Rm9jbUZyaTJYaDR4MWVJaWMzak05V2tSZFRmWk5UbHE2ZnA1ZjIzM29JcDlMQjkzaVNHcDhBUmtIcHo5VVd4SzlHTkNkam9PYzBmN3I0N0ZyUVdkM3AwZ0dlVXhV?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_f72d7cf678e4ef75",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【文化部全國藝文活動網】 2025卦山天空音樂會系列活動",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【文化部全國藝文活動網】 2025卦山天空音樂會系列活動",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZYTFvaHZVVG0xckhjV0dCN2pOS04xbUt5bEx6RHlOckxhbVMtR3hGYWtOWnFsTXlSX2cyVnpNcFhPNWV6ODVMNG9MWC1ndlM3MTR4QWpXSFkyWXNmR3VtOXpLby1BUms1U2RyLWhhYW43Sm1maENjd0tR?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "花蓮縣_60100023321b5270",
+      "city": "花蓮縣",
+      "township": "瑞穗鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "Grand Cosmos Resort Ruisui, Hualien 瑞穗天合國際觀光酒店",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "Grand Cosmos Resort Ruisui, Hualien 瑞穗天合國際觀光酒店",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "花蓮縣",
+      "address": "花蓮縣瑞穗鄉溫泉路二段368號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%91%9E%E7%A9%97%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF%E4%BA%8C%E6%AE%B5368%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "瑞穗天合國際觀光酒店（親子飯店）",
+      "source_url": "https://www.grandcosmos.com.tw",
+      "category": "親子飯店"
+    },
+    {
+      "id": "花蓮縣_3c55be35b7c29c15",
+      "city": "花蓮縣",
+      "township": "瑞穗鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【瑞穗天合國際觀光酒店】 客製化活動規劃",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【瑞穗天合國際觀光酒店】 客製化活動規劃",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "花蓮縣",
+      "address": "花蓮縣瑞穗鄉溫泉路二段368號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%91%9E%E7%A9%97%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF%E4%BA%8C%E6%AE%B5368%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "瑞穗天合國際觀光酒店（親子飯店）",
+      "source_url": "https://www.grandcosmos.com.tw/customized-event-planning/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "花蓮縣_572e9d433ad6b3be",
+      "city": "花蓮縣",
+      "township": "瑞穗鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【瑞穗天合國際觀光酒店】 城堡–舒適客房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【瑞穗天合國際觀光酒店】 城堡–舒適客房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "花蓮縣",
+      "address": "花蓮縣瑞穗鄉溫泉路二段368號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%91%9E%E7%A9%97%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF%E4%BA%8C%E6%AE%B5368%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "瑞穗天合國際觀光酒店（親子飯店）",
+      "source_url": "https://www.grandcosmos.com.tw/rooms-castle/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "花蓮縣_5e6cf55791c60831",
+      "city": "花蓮縣",
+      "township": "瑞穗鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【瑞穗天合國際觀光酒店】 城堡精緻客房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【瑞穗天合國際觀光酒店】 城堡精緻客房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "花蓮縣",
+      "address": "花蓮縣瑞穗鄉溫泉路二段368號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%91%9E%E7%A9%97%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF%E4%BA%8C%E6%AE%B5368%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "瑞穗天合國際觀光酒店（親子飯店）",
+      "source_url": "https://www.grandcosmos.com.tw/rooms-castle/superior-room/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "花蓮縣_e09e4f51a01ad015",
+      "city": "花蓮縣",
+      "township": "瑞穗鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【瑞穗天合國際觀光酒店】 城堡溫馨家庭房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【瑞穗天合國際觀光酒店】 城堡溫馨家庭房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "花蓮縣",
+      "address": "花蓮縣瑞穗鄉溫泉路二段368號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%91%9E%E7%A9%97%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF%E4%BA%8C%E6%AE%B5368%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "瑞穗天合國際觀光酒店（親子飯店）",
+      "source_url": "https://www.grandcosmos.com.tw/rooms-castle/family-quad-room/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "花蓮縣_8661d0bd498122ca",
+      "city": "花蓮縣",
+      "township": "瑞穗鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【瑞穗天合國際觀光酒店】 城堡豪華家庭房",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【瑞穗天合國際觀光酒店】 城堡豪華家庭房",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "花蓮縣",
+      "address": "花蓮縣瑞穗鄉溫泉路二段368號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%91%9E%E7%A9%97%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF%E4%BA%8C%E6%AE%B5368%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "瑞穗天合國際觀光酒店（親子飯店）",
+      "source_url": "https://www.grandcosmos.com.tw/rooms-castle/grand-deluxe-quad/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "新竹縣_36abf119a3d808c5",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【關西六福莊生態度假旅館】 認識關西六福莊",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【關西六福莊生態度假旅館】 認識關西六福莊",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "關西六福莊生態度假旅館（親子飯店）",
+      "source_url": "https://www.leofooresort.com.tw/zh-TW/about/introduction",
+      "category": "親子飯店"
+    },
+    {
+      "id": "新竹縣_85053797cd5d1752",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【關西六福莊生態度假旅館】 婚宴/會議",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【關西六福莊生態度假旅館】 婚宴/會議",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "關西六福莊生態度假旅館（親子飯店）",
+      "source_url": "https://www.leofooresort.com.tw/zh-TW/wedding-meeting",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_6d5aa042e4574053",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小人國主題樂園】 身高滿90公分 可以暢玩的設施",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【小人國主題樂園】 身高滿90公分 可以暢玩的設施",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區高原路891號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E9%AB%98%E5%8E%9F%E8%B7%AF891%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小人國主題樂園（樂園動物園）",
+      "source_url": "https://wow.com.tw/tw/news/show.aspx?num=2230&kind=12",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "桃園市_cf1b45d6a69bf686",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小人國主題樂園】 聖誕閃閃閃 ｜ 愛心傳暖意",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【小人國主題樂園】 聖誕閃閃閃 ｜ 愛心傳暖意",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區高原路891號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E9%AB%98%E5%8E%9F%E8%B7%AF891%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小人國主題樂園（樂園動物園）",
+      "source_url": "https://wow.com.tw/tw/news/show.aspx?num=3516&kind=11",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "桃園市_e4d172e41fa5b5bd",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小人國主題樂園】 帶孩子來小人國尋找聖誕老公公！親子聖誕一日遊，從童話世界玩到不想回家",
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "summary": "【小人國主題樂園】 帶孩子來小人國尋找聖誕老公公！親子聖誕一日遊，從童話世界玩到不想回家",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區高原路891號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E9%AB%98%E5%8E%9F%E8%B7%AF891%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小人國主題樂園（樂園動物園）",
+      "source_url": "https://www.wow.com.tw/tw/news/show.aspx?num=3519&kind=12",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "桃園市_412d114661ae58b0",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小人國主題樂園】 兩歲就能玩！小小探險家的第一本樂園護照",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【小人國主題樂園】 兩歲就能玩！小小探險家的第一本樂園護照",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區高原路891號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E9%AB%98%E5%8E%9F%E8%B7%AF891%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小人國主題樂園（樂園動物園）",
+      "source_url": "https://www.wow.com.tw/tw/news/show.aspx?num=3518&kind=12",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "桃園市_55447dfcb56f6792",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【小人國主題樂園】 好久沒來小人國，竟然變這麼好玩！ 幼童也能一路玩到不想回家",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【小人國主題樂園】 好久沒來小人國，竟然變這麼好玩！ 幼童也能一路玩到不想回家",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區高原路891號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E9%AB%98%E5%8E%9F%E8%B7%AF891%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "小人國主題樂園（樂園動物園）",
+      "source_url": "https://www.wow.com.tw/tw/news/show.aspx?num=3510&kind=12",
+      "category": "樂園動物園"
     },
     {
       "id": "台北市_07d2ac2ac6c618e0",
@@ -958,7 +4038,273 @@
       "recommended_age": null,
       "source_name": "臺北市立圖書館（總館及各區分館）",
       "source_url": "https://tpml.gov.taipei/News_Content.aspx?n=4F66F55F388033A7&sms=CFFFC938B352678A&s=1D0F8044724B639D",
+      "category": "圖書館"
+    },
+    {
+      "id": "台北市_f96f29c4425494da",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 2026年國際沈文程日-小琉球情歌演唱會",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 2026年國際沈文程日-小琉球情歌演唱會",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket（動態採集）",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "category": "特展"
+    },
+    {
+      "id": "台北市_955f39278f4c1ae7",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 更多詳情 »",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 更多詳情 »",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket（動態採集）",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_5fd6acb92474215d",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 最新消息 關於如果 如果的戲",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 最新消息 關於如果 如果的戲",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/news",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_fb600cf16a814f4e",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 線上訂票 行事曆 登入",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 線上訂票 行事曆 登入",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/tickets",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_efeed0a2dcd12cb6",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 帳號管理 登出",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 帳號管理 登出",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/member/center",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_10d39b3e0b87cd1f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 最新消息 線上訂票 如果的戲",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 最新消息 線上訂票 如果的戲",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/news",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_5a381a2aafedfd1b",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 關於如果 行事曆",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 關於如果 行事曆",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/about",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_308d764c598f8b02",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 會員權益政策",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 會員權益政策",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/legal/membership-policy",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_462cac62812522b4",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 首頁 > 行事曆",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 首頁 > 行事曆",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_5880c9c6df47d3d3",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 孩童資料管理",
+      "tags": [
+        "親子"
+      ],
+      "summary": "【如果兒童劇團】 孩童資料管理",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團（動態採集）",
+      "source_url": "https://www.ifkids.com.tw/member/children",
+      "category": "特展"
+    },
+    {
+      "id": "台南市_41d902d5d6d36c7f",
+      "city": "台南市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【和逸飯店台南西門館】 404 ERROR 很抱歉 ! 您所造訪的頁面不存在! 您要查看的網址可能已被刪除、名稱已更改或者暫時不可使用，您可以試著重新整理或聯繫我們。 聯繫我們。 回首頁",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【和逸飯店台南西門館】 404 ERROR 很抱歉 ! 您所造訪的頁面不存在! 您要查看的網址可能已被刪除、名稱已更改或者暫時不可使用，您可以試著重新整理或聯繫我們。 聯繫我們。 回首頁",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-26",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": "台南市中西區西門路一段658之2號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5658%E4%B9%8B2%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "和逸飯店台南西門館（動態採集）",
+      "source_url": "https://hotelcozzi.com/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "南投縣_a74686009e8357ba",
+      "city": "南投縣",
+      "township": "埔里鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台一生態休閒農場】 2027森林農場冬令營",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【台一生態休閒農場】 2027森林農場冬令營",
+      "start_date": "2026-11-18",
+      "end_date": "2027-01-29",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣埔里鎮中山路一段176號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台一生態休閒農場（休閒農場）",
+      "source_url": "https://www.taiifarm.com/news-detail/2027winter_camp/",
+      "category": "休閒農場"
     },
     {
       "id": "桃園市_6d52a865fd4f6fbd",
@@ -981,7 +4327,7 @@
       "recommended_age": null,
       "source_name": "桃園市立圖書館（總館及13區分館）",
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10202",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "桃園市_93b7bcd2d74a8151",
@@ -1004,7 +4350,7 @@
       "recommended_age": "嬰幼兒",
       "source_name": "桃園市立圖書館（總館及13區分館）",
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10324",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "桃園市_650deb8df0dd30d1",
@@ -1027,7 +4373,31 @@
       "recommended_age": null,
       "source_name": "桃園市立圖書館（總館及13區分館）",
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10303",
-      "category": "特展"
+      "category": "圖書館"
+    },
+    {
+      "id": "新竹縣_16b0058d0763c306",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【關西六福莊生態度假旅館】 休閒活動體驗",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【關西六福莊生態度假旅館】 休閒活動體驗",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-30",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "關西六福莊生態度假旅館（親子飯店）",
+      "source_url": "https://www.leofooresort.com.tw/zh-TW/activities/animal-experiences",
+      "category": "親子飯店"
     },
     {
       "id": "桃園市_334692ad550c1c41",
@@ -1050,7 +4420,79 @@
       "recommended_age": null,
       "source_name": "桃園市立圖書館（總館及13區分館）",
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10410",
-      "category": "特展"
+      "category": "圖書館"
+    },
+    {
+      "id": "台中市_5522f47d488d7e83",
+      "city": "台中市",
+      "township": "中區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台中鳳凰酒店】 【雙鐵假期】住房專案",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【台中鳳凰酒店】 【雙鐵假期】住房專案",
+      "start_date": "2026-11-10",
+      "end_date": "2027-01-31",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市中區民權路162號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF162%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台中鳳凰酒店（親子飯店）",
+      "source_url": "https://www.hotelphoenix.com.tw/news-detail/rail-travel-stay/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台中市_dd3189b67c53ca73",
+      "city": "台中市",
+      "township": "中區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台中鳳凰酒店】 【福氣羊溢】2027春節住房專案開賣！",
+      "tags": [
+        "親子",
+        "節慶",
+        "住宿"
+      ],
+      "summary": "【台中鳳凰酒店】 【福氣羊溢】2027春節住房專案開賣！",
+      "start_date": "2026-10-28",
+      "end_date": "2027-02-09",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市中區民權路162號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF162%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台中鳳凰酒店（親子飯店）",
+      "source_url": "https://www.hotelphoenix.com.tw/news-detail/2027Spring-Festival/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "桃園市_a9b9b3de1c9399b6",
+      "city": "桃園市",
+      "township": "龍潭區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【桃園名人堂花園大飯店】 名人堂花園大飯店",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【桃園名人堂花園大飯店】 名人堂花園大飯店",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-10",
+      "time_desc": "",
+      "location_name": "桃園市",
+      "address": "桃園市龍潭區民生路141巷150號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF141%E5%B7%B7150%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "桃園名人堂花園大飯店（親子飯店）",
+      "source_url": "https://hotel.fhgh.com.tw/",
+      "category": "親子飯店"
     },
     {
       "id": "基隆市_201d2d5edfa5e64b",
@@ -1074,7 +4516,7 @@
       "recommended_age": null,
       "source_name": "基隆市公共圖書館（總館及各區分館）",
       "source_url": "https://kllib.klccab.gov.tw/News_Content.aspx?n=7789&sms=12521&s=19229",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "基隆市_3dc6eceaf0bb3e48",
@@ -1098,7 +4540,7 @@
       "recommended_age": null,
       "source_name": "基隆市公共圖書館（總館及各區分館）",
       "source_url": "https://kllib.klccab.gov.tw/News_Content.aspx?n=7791&sms=12903&s=19265",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "基隆市_f897e9033b7136ae",
@@ -1122,7 +4564,7 @@
       "recommended_age": null,
       "source_name": "基隆市公共圖書館（總館及各區分館）",
       "source_url": "https://kllib.klccab.gov.tw/News_Content.aspx?n=7790&sms=12901&s=19268",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
       "id": "基隆市_263da50bd4efe6cf",
@@ -1146,13 +4588,13 @@
       "recommended_age": null,
       "source_name": "基隆市公共圖書館（總館及各區分館）",
       "source_url": "https://kllib.klccab.gov.tw/News_Content.aspx?n=7790&sms=12901&s=19139",
-      "time": "14:00",
-      "category": "特展"
+      "category": "圖書館",
+      "time": "14:00"
     },
     {
       "id": "高雄市_46813cfadcc5db4a",
       "city": "高雄市",
-      "township": null,
+      "township": "鳳山區",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【衛武營國家藝術文化中心】 2026 賦格【小小音樂大師課】高雄場",
@@ -1169,7 +4611,7 @@
       "recommended_age": null,
       "source_name": "衛武營國家藝術文化中心（百貨文創）",
       "source_url": "https://www.npac-weiwuying.org/programs/6b19050a5280d1944e5ecd92?lang=zh",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "台北市_6604774596b633e5",
@@ -1191,7 +4633,7 @@
       "recommended_age": null,
       "source_name": "松山文創園區（百貨文創）",
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be",
-      "category": "特展"
+      "category": "百貨文創"
     },
     {
       "id": "彰化縣_2cf0f8333fc6a7f3",
@@ -1214,10 +4656,10 @@
       "recommended_age": null,
       "source_name": "彰化縣公共圖書館（文化局及26鄉鎮市圖書館）",
       "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&s=55316",
-      "category": "特展"
+      "category": "圖書館"
     },
     {
-      "id": "嘉義市_0f1765c3ac88b4a8",
+      "id": "嘉義市_48e15eb4994898e6",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -1236,10 +4678,58 @@
       "recommended_age": null,
       "source_name": "嘉義市觀光旅遊網",
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
-      "id": "彰化縣_5e9da2268eee0ce8",
+      "id": "嘉義市_8655bae4507414c8",
+      "city": "嘉義市",
+      "township": "東區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【嘉義新悦花園酒店】 2026-2027悦見莓好輕旅行住房專案",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【嘉義新悦花園酒店】 2026-2027悦見莓好輕旅行住房專案",
+      "start_date": "2026-12-01",
+      "end_date": "2027-02-28",
+      "time_desc": "",
+      "location_name": "嘉義市",
+      "address": "嘉義市東區保順路69號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%9D%E9%A0%86%E8%B7%AF69%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "嘉義新悦花園酒店（親子飯店）",
+      "source_url": "https://www.hsinhotel.com.tw/news-detail/514/",
+      "category": "親子飯店"
+    },
+    {
+      "id": "台南市_83cdd2b4455d6a41",
+      "city": "台南市",
+      "township": "大內區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "[喜迎新春住宿專案] 【走馬瀨農場・喜迎新春住宿專案】 ※優",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "[喜迎新春住宿專案] 【走馬瀨農場・喜迎新春住宿專案】 ※優",
+      "start_date": "2026-12-02",
+      "end_date": "2027-02-28",
+      "time_desc": "",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "走馬瀨農場（休閒農場）",
+      "source_url": "https://www.farm.com.tw/news_detail.php?id=317",
+      "category": "親子飯店"
+    },
+    {
+      "id": "彰化縣_542831fdf6a438bc",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1258,10 +4748,10 @@
       "recommended_age": null,
       "source_name": "彰化旅遊資訊網",
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5446&chk=e6980673-980f-4c97-a571-8edffd362c15&l=TW",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
-      "id": "彰化縣_1a895167688ed4fa",
+      "id": "彰化縣_5ba551bf6151683f",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1281,10 +4771,10 @@
       "recommended_age": null,
       "source_name": "彰化旅遊資訊網",
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5449&chk=35c9ef58-7ed2-451b-af0b-609924ee4cdc&l=TW",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
-      "id": "彰化縣_189ed89b4635aebd",
+      "id": "彰化縣_e836db79cd2203d5",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1304,12 +4794,36 @@
       "recommended_age": null,
       "source_name": "彰化旅遊資訊網",
       "source_url": "https://tourism.chcg.gov.tw/NewsContent.aspx?id=5451&chk=d8b1c8a6-3b48-4beb-86c9-ca0d982e4f83&l=TW",
-      "category": "特展"
+      "category": "縣市官方觀光"
+    },
+    {
+      "id": "新竹縣_319291a64cab749d",
+      "city": "新竹縣",
+      "township": "關西鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "關西六福莊生態度假旅館",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "關西六福莊生態度假旅館",
+      "start_date": "2026-12-28",
+      "end_date": "2027-02-28",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣關西鎮仁安里拱子溝60號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C%E6%8B%B1%E5%AD%90%E6%BA%9D60%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "關西六福莊生態度假旅館（親子飯店）",
+      "source_url": "https://www.leofooresort.com.tw/zh-TW",
+      "category": "親子飯店"
     },
     {
       "id": "新竹縣_f437fad833a2027b",
       "city": "新竹縣",
-      "township": null,
+      "township": "關西鎮",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "【關西六福莊生態度假旅館】 即日起 ~ 《回家，順便去旅行》桃竹苗限定 加贈第3、4人免費入住",
@@ -1351,7 +4865,7 @@
       "recommended_age": null,
       "source_name": "嘉義市觀光旅遊網",
       "source_url": "https://travel.chiayi.gov.tw/StaticPage/ChiayiCalendar",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
       "id": "嘉義縣_11ab4546b8c5f245",
@@ -1396,7 +4910,73 @@
       "recommended_age": null,
       "source_name": "松山文創園區（百貨文創）",
       "source_url": "https://www.songshanculturalpark.org/exhibition/activity/91589122-0101-4317-aa46-83fd9766ee1c",
-      "category": "特展"
+      "category": "百貨文創"
+    },
+    {
+      "id": "南投縣_e128741afa186b2e",
+      "city": "南投縣",
+      "township": "埔里鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台一生態休閒農場】 2027莓好時光草莓宴",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【台一生態休閒農場】 2027莓好時光草莓宴",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-31",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣埔里鎮中山路一段176號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台一生態休閒農場（休閒農場）",
+      "source_url": "https://www.taiifarm.com/news-detail/Strawberry_feast_2027__1/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "南投縣_84e2be9dcb9afe29",
+      "city": "南投縣",
+      "township": "埔里鎮",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台一生態休閒農場】 2027森林花語.百花宴",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【台一生態休閒農場】 2027森林花語.百花宴",
+      "start_date": "2027-02-01",
+      "end_date": "2027-03-31",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣埔里鎮中山路一段176號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台一生態休閒農場（休閒農場）",
+      "source_url": "https://www.taiifarm.com/news-detail/2027_flowerfood__1/",
+      "category": "休閒農場"
+    },
+    {
+      "id": "南投縣_e23440ecad677e59",
+      "city": "南投縣",
+      "township": "魚池鄉",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【九族文化村】 🌸2027九族櫻花祭🌸早鳥票販售中!",
+      "tags": [
+        "節慶"
+      ],
+      "summary": "【九族文化村】 2026/12/07 🌸2027九族櫻花祭🌸早鳥票販售中!",
+      "start_date": "2026-12-07",
+      "end_date": "2027-04-06",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": "南投縣魚池鄉金天巷45號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E9%87%91%E5%A4%A9%E5%B7%B745%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "九族文化村（樂園動物園）",
+      "source_url": "https://www.nine.com.tw/page/news/show.aspx?num=2712&page=1",
+      "category": "樂園動物園"
     },
     {
       "id": "新北市_097557620be3a3a9",
@@ -1418,7 +4998,7 @@
       "recommended_age": null,
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3760",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
       "id": "新北市_1c3828109abf2001",
@@ -1440,10 +5020,10 @@
       "recommended_age": null,
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3811",
-      "category": "特展"
+      "category": "縣市官方觀光"
     },
     {
-      "id": "新北市_fedf2bc6e46ab724",
+      "id": "新北市_67cb38bc77d4fd25",
       "city": "新北市",
       "township": "八里區",
       "village": null,
@@ -1462,7 +5042,31 @@
       "recommended_age": null,
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3993",
-      "category": "特展"
+      "category": "縣市官方觀光"
+    },
+    {
+      "id": "台中市_a585e6c6daf03237",
+      "city": "台中市",
+      "township": "中區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【台中鳳凰酒店】 【票券使用注意事項/退券辦理說明】",
+      "tags": [
+        "親子",
+        "戶外",
+        "住宿"
+      ],
+      "summary": "【台中鳳凰酒店】 【票券使用注意事項/退券辦理說明】",
+      "start_date": "2026-11-16",
+      "end_date": "2027-05-31",
+      "time_desc": "",
+      "location_name": "台中市",
+      "address": "台中市中區民權路162號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF162%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "台中鳳凰酒店（親子飯店）",
+      "source_url": "https://www.hotelphoenix.com.tw/news-detail/171/",
+      "category": "親子飯店"
     }
   ]
 }
