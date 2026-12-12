@@ -25,7 +25,7 @@
     header {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
       color: #fff;
-      padding: 20px 16px;
+      padding: 18px 16px;
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15);
     }
     .header-inner {
@@ -44,7 +44,7 @@
     }
     .container {
       max-width: 1120px;
-      margin: 16px auto 0;
+      margin: 14px auto 0;
       padding: 0 12px;
     }
     .filter-panel {
@@ -55,16 +55,15 @@
       border: 1px solid var(--border);
     }
     .search-row {
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
     .search-input {
       width: 100%;
-      padding: 11px 14px;
+      padding: 10px 14px;
       font-size: 14px;
       border: 1.5px solid #cbd5e1;
       border-radius: 10px;
       outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s;
       background: #f8fafc;
     }
     .search-input:focus {
@@ -72,7 +71,7 @@
       background: #fff;
       box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
     }
-    /* 強制手機版與桌面版皆為左・中・右三欄等寬並排 */
+    /* 左・中・右三欄等寬並排 */
     .select-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -93,7 +92,7 @@
     }
     .filter-select {
       width: 100%;
-      padding: 8px 20px 8px 8px;
+      padding: 8px 18px 8px 8px;
       font-size: 13px;
       font-weight: 600;
       color: var(--text);
@@ -109,6 +108,59 @@
     .filter-select:focus {
       border-color: var(--accent);
     }
+    /* 時間範圍篩選列 */
+    .date-filter-box {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+    .date-quick-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .quick-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #334155;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .quick-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .date-inputs-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 6px;
+    }
+    .date-input {
+      width: 100%;
+      padding: 7px 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      background: #fff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      outline: none;
+    }
+    .date-input:focus {
+      border-color: var(--accent);
+    }
+    .date-sep {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
     .township-wrap {
       display: none;
       margin-top: 10px;
@@ -122,7 +174,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin: 14px 2px;
+      margin: 12px 2px;
       font-size: 13px;
       color: var(--muted);
       font-weight: 600;
@@ -288,14 +340,14 @@
   <header>
     <div class="header-inner">
       <h1>台灣親子與週末活動雷達</h1>
-      <p id="updatedSubtitle">全台 22 縣市親子場館・親子飯店・樂園・特展・每日自動更新</p>
+      <p id="updatedSubtitle">全台 22 縣市親子場館・親子飯店・劇團・Klook・每日自動更新</p>
     </div>
   </header>
 
   <main class="container">
     <section class="filter-panel">
       <div class="search-row">
-        <input type="text" id="searchInput" class="search-input" placeholder="搜尋樂園、親子飯店、農場、Outlet、特展、鄉鎮..." />
+        <input type="text" id="searchInput" class="search-input" placeholder="搜尋樂園、親子飯店、如果兒童劇團、Klook、農場、鄉鎮..." />
       </div>
 
       <div class="select-grid">
@@ -312,6 +364,21 @@
         <div class="select-field">
           <label for="tagSelect" class="filter-label">3. 類型</label>
           <select id="tagSelect" class="filter-select"></select>
+        </div>
+      </div>
+
+      <div class="date-filter-box">
+        <div class="date-quick-row">
+          <span class="filter-label" style="margin:0;">4. 出遊日期：</span>
+          <button type="button" class="quick-btn active" data-range="all">不限日期</button>
+          <button type="button" class="quick-btn" data-range="this_weekend">本週末</button>
+          <button type="button" class="quick-btn" data-range="next_weekend">下週末</button>
+          <button type="button" class="quick-btn" data-range="next_30d">未來 30 天</button>
+        </div>
+        <div class="date-inputs-row">
+          <input type="date" id="dateFrom" class="date-input" aria-label="開始日期" />
+          <span class="date-sep">至</span>
+          <input type="date" id="dateTo" class="date-input" aria-label="結束日期" />
         </div>
       </div>
 
@@ -347,7 +414,9 @@
       category: "全部場域",
       city: "全部縣市",
       township: "全部鄉鎮",
-      tag: "全部類型"
+      tag: "全部類型",
+      dateFrom: "",
+      dateTo: ""
     };
 
     function escapeHtml(str) {
@@ -357,6 +426,13 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
+    }
+
+    function formatIsoLocal(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
     }
 
     function getTodayMidnight() {
@@ -397,7 +473,18 @@
       return { expired: false, label: `剩餘 ${diffEnd} 天`, cls: "cd-normal" };
     }
 
+    function matchesDateRange(ev) {
+      if (!state.dateFrom && !state.dateTo) return true;
+      const evStart = ev.start_date || "";
+      const evEnd = ev.end_date || evStart;
+      if (state.dateFrom && evEnd < state.dateFrom) return false;
+      if (state.dateTo && evStart > state.dateTo) return false;
+      return true;
+    }
+
     function matchesFilters(ev, ignoreDim = null) {
+      if (ignoreDim !== "date" && !matchesDateRange(ev)) return false;
+
       if (ignoreDim !== "keyword" && state.keyword) {
         const kw = state.keyword.toLowerCase();
         const hay = [
@@ -427,6 +514,12 @@
         const selected = val === currentVal ? "selected" : "";
         return `<option value="${escapeHtml(val)}" ${selected}>${escapeHtml(val)} (${cnt})</option>`;
       }).join("");
+    }
+
+    function syncQuickButtons() {
+      document.querySelectorAll(".quick-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.range === (state.quickRange || "all"));
+      });
     }
 
     function renderUI() {
@@ -468,11 +561,11 @@
       }
 
       const matched = allEvents.filter(ev => matchesFilters(ev));
-      document.getElementById("resultCount").textContent = `顯示 ${matched.length} 筆進行中 / 即將登場活動`;
+      document.getElementById("resultCount").textContent = `顯示 ${matched.length} 筆符合條件活動`;
 
       const container = document.getElementById("cardsContainer");
       if (matched.length === 0) {
-        container.innerHTML = `<div class="empty-state">目前沒有完全符合條件的活動，試試切換其他縣市或按下「清除全部篩選」吧！</div>`;
+        container.innerHTML = `<div class="empty-state">目前沒有完全符合條件的活動，試試放寬日期區間或按下「清除全部篩選」吧！</div>`;
         return;
       }
 
@@ -560,6 +653,43 @@
       }).join("");
     }
 
+    function applyQuickDateRange(rangeKey) {
+      const today = getTodayMidnight();
+      const dayOfWeek = today.getDay(); // 0=Sun, 6=Sat
+      state.quickRange = rangeKey;
+
+      if (rangeKey === "all") {
+        state.dateFrom = "";
+        state.dateTo = "";
+      } else if (rangeKey === "this_weekend") {
+        const satOffset = dayOfWeek === 0 ? -1 : (6 - dayOfWeek);
+        const sat = new Date(today);
+        sat.setDate(today.getDate() + satOffset);
+        const sun = new Date(sat);
+        sun.setDate(sat.getDate() + 1);
+        state.dateFrom = formatIsoLocal(sat < today ? today : sat);
+        state.dateTo = formatIsoLocal(sun);
+      } else if (rangeKey === "next_weekend") {
+        const satOffset = (dayOfWeek === 0 ? -1 : (6 - dayOfWeek)) + 7;
+        const sat = new Date(today);
+        sat.setDate(today.getDate() + satOffset);
+        const sun = new Date(sat);
+        sun.setDate(sat.getDate() + 1);
+        state.dateFrom = formatIsoLocal(sat);
+        state.dateTo = formatIsoLocal(sun);
+      } else if (rangeKey === "next_30d") {
+        const end = new Date(today);
+        end.setDate(today.getDate() + 30);
+        state.dateFrom = formatIsoLocal(today);
+        state.dateTo = formatIsoLocal(end);
+      }
+
+      document.getElementById("dateFrom").value = state.dateFrom;
+      document.getElementById("dateTo").value = state.dateTo;
+      syncQuickButtons();
+      renderUI();
+    }
+
     async function init() {
       try {
         const res = await fetch(`./activities.json?t=${Date.now()}`);
@@ -568,13 +698,14 @@
 
         if (data.updated_at) {
           document.getElementById("updatedSubtitle").textContent =
-            `全台 22 縣市親子場館・親子飯店・樂園・特展（資料更新：${data.updated_at.slice(0, 16).replace("T", " ")}）`;
+            `全台 22 縣市親子場館・親子飯店・劇團・Klook（更新：${data.updated_at.slice(0, 16).replace("T", " ")}）`;
         }
 
         allEvents = rawList
           .map(ev => ({ ...ev, _cd: computeCountdown(ev.start_date, ev.end_date) }))
           .filter(ev => ev._cd && !ev._cd.expired);
 
+        state.quickRange = "all";
         renderUI();
       } catch (err) {
         document.getElementById("resultCount").textContent = "資料載入失敗，請稍後重新整理";
@@ -602,13 +733,34 @@
       state.tag = e.target.value;
       renderUI();
     });
+    document.getElementById("dateFrom").addEventListener("change", e => {
+      state.dateFrom = e.target.value;
+      state.quickRange = "custom";
+      syncQuickButtons();
+      renderUI();
+    });
+    document.getElementById("dateTo").addEventListener("change", e => {
+      state.dateTo = e.target.value;
+      state.quickRange = "custom";
+      syncQuickButtons();
+      renderUI();
+    });
+    document.querySelectorAll(".quick-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyQuickDateRange(btn.dataset.range));
+    });
     document.getElementById("resetBtn").addEventListener("click", () => {
       state.keyword = "";
       state.category = "全部場域";
       state.city = "全部縣市";
       state.township = "全部鄉鎮";
       state.tag = "全部類型";
+      state.dateFrom = "";
+      state.dateTo = "";
+      state.quickRange = "all";
       document.getElementById("searchInput").value = "";
+      document.getElementById("dateFrom").value = "";
+      document.getElementById("dateTo").value = "";
+      syncQuickButtons();
       renderUI();
     });
 

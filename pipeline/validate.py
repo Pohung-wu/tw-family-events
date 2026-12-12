@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 全台 22 縣市＋知名場館與親子飯店地址補全＋雜訊攔截＋標題瘦身＋同檔期多場次合併版）
+自我驗證閘門（Validation Gate - 導覽列與無障礙殘骸徹底過濾＋假鄉鎮清理＋已知場館門牌補全＋多場次合併版）
 """
 import datetime
 import json
@@ -14,22 +14,37 @@ STRICT_ADDRESS_REGEX = re.compile(
     r"(?:路|街|大道|段|巷|弄).*?\d+.*?(?:號|樓)"
 )
 
-# 攔截行政標案、常態票價/營運須知、無主題單日講座與網頁分頁導覽列殘骸
+# 徹底攔截網站選單按鈕、簡介頁、接駁/交通指南、常態購票優惠與行政公告
 ADMIN_NOISE_REGEX = re.compile(
     r"(?:"
     r"BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書"
     r"|現場購票|購票優惠總整理|最新專屬優惠|票價表|營業時間|交通指引|入園須知|休園公告|年度行事曆|會員招募"
+    r"|鄉親作伙玩|鄉親帶你玩|居民優惠|市民優惠|壽星優惠|刷卡優惠|國旅卡"
+    r"|園區內接駁|接駁服務|接駁車時刻|無障礙服務|常見問題|FAQ|聯絡我們|關於我們|網站導覽|隱私權|版權宣告"
     r"|華山文旅學|下一頁\s*>|<\s*上一頁|消息列表|News\s*List"
     r")",
     re.IGNORECASE,
 )
 
-# 判斷是否為旅宿／親子飯店相關活動
-HOTEL_KEYWORD_REGEX = re.compile(
-    r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊)"
+# 精準比對整段標題是否為網站選單按鈕或「XXX簡介 / 回XXX首頁」
+MENU_TITLE_EXACT_REGEX = re.compile(
+    r"^(?:"
+    r"公告及活動|活動內容|活動訊息(?:\(報名\))?|活動[、,／/]研習報名|最新消息|最新公告|活動資訊|藝文活動|活動總覽|活動行事曆"
+    r"|回[^\s]{1,12}首頁|回首頁|返回列表|回上頁|更多活動|了解更多|詳細介紹"
+    r"|[^\s]{2,15}(?:簡介|沿革|組織架構|交通資訊|參觀資訊|開放時間|票價資訊)"
+    r")$"
 )
 
-# 標題清洗規則
+# 攔截無障礙按鈕殘骸形成的假鄉鎮（例如「要內容區」、「央內容區」、「跳到主要」）
+FAKE_TOWNSHIP_REGEX = re.compile(
+    r"(?:內容區|跳到|導覽|選單|首頁|網站|無障礙|主要|中央)"
+)
+
+# 判斷是否為旅宿／親子飯店相關活動
+HOTEL_KEYWORD_REGEX = re.compile(
+    r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊|住宿專案|一泊二食)"
+)
+
 _DATE_RANGE_IN_TITLE = re.compile(
     r"(?:20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*[~～\-–—]\s*(?:20\d{2}[./-])?\d{1,2}[./-]\d{1,2}|20\d{2}[./-]\d{1,2}[./-]\d{1,2})"
 )
@@ -38,7 +53,16 @@ _TAIL_NOISE_IN_TITLE = re.compile(
     r"(?:\s*[|｜]\s*發布日期[:：].*$|\s+(?:表演藝術科|視覺藝術科|展覽演出科|推廣教育科)\b.*$|\s+《[^》]{1,12}\.\.\.\s*活動$|\s+活動$)"
 )
 
-# 全台常見親子場館／百貨／公園／親子飯店地標門牌補全表
+# 清理摘要開頭的「::: 目前位置：首頁 > ...」、「手機版選單 search...」、「跳到主要內容」
+_SUMMARY_BOILERPLATE_REGEX = re.compile(
+    r"(?:"
+    r":::\s*(?:目前位置[:：]?\s*)?(?:首頁\s*[>＞/]\s*)?(?:[^\s>＞]{1,12}\s*[>＞/]\s*){1,4}"
+    r"|跳到主要內容區?|略過字型大小切換|手機版選單\s*search\s*搜尋\s*進階搜尋|分享\s*(?:Facebook|Line|Plurk|Twitter)"
+    r"|Language\s*EN\s*TW|警示訊息\s*網站導覽\s*回首頁\s*Menu"
+    r")",
+    re.IGNORECASE,
+)
+
 KNOWN_VENUE_ADDRESSES = {
     "六福村": "新竹縣關西鎮仁安里拱子溝60號",
     "六福莊": "新竹縣關西鎮仁安里拱子溝60號",
@@ -110,7 +134,6 @@ def is_valid_strict_address(addr: str) -> bool:
 
 
 def _enrich_known_address(ev: Dict) -> None:
-    """若缺門牌地址，嘗試從知名場館字典自動補齊；無門牌時仍保留場館地圖搜尋連結"""
     raw_addr = ev.get("address")
     if raw_addr and is_valid_strict_address(raw_addr):
         if not ev.get("map_url"):
@@ -135,10 +158,8 @@ def _enrich_known_address(ev: Dict) -> None:
 
 
 def _clean_event_fields(ev: Dict) -> None:
-    """清洗冗長標題（剝除日期、場次時間、科室、發布日），並修正年齡誤判與飯店自動歸類"""
     raw_title = (ev.get("title") or "").strip()
 
-    # 若標題內嵌場次時間且時間欄為空，先抽出填入 time
     time_m = _TIME_IN_TITLE.search(raw_title)
     if time_m:
         extracted_time = re.sub(r"[🕒⏰演\s]", "", time_m.group(0)).replace("/", " / ")
@@ -151,13 +172,23 @@ def _clean_event_fields(ev: Dict) -> None:
     raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜")
     ev["title"] = raw_title
 
-    # 修正推薦歲數誤判（排除週年慶如「40歲以上」等非兒童適齡數字）
+    # 清除無障礙按鈕切出來的假鄉鎮（例如「要內容區」、「央內容區」）
+    town = (ev.get("township") or "").strip()
+    if town and (FAKE_TOWNSHIP_REGEX.search(town) or not town.endswith(("區", "鄉", "鎮", "市"))):
+        ev["township"] = None
+
+    # 清理摘要裡的網站選單與麵包屑雜訊
+    raw_sum = (ev.get("summary") or "").strip()
+    if raw_sum:
+        raw_sum = _SUMMARY_BOILERPLATE_REGEX.sub(" ", raw_sum)
+        raw_sum = re.sub(r"\s{2,}", " ", raw_sum).strip(" >＞|:：-")
+        ev["summary"] = raw_sum
+
     age_str = str(ev.get("age_range") or "")
     age_num_m = re.search(r"(\d+)\s*歲", age_str)
     if age_num_m and int(age_num_m.group(1)) > 18:
         ev["age_range"] = None
 
-    # 若屬於親子飯店／度假村，自動歸類為「親子飯店」並加上「住宿」標籤
     combined_text = f"{ev.get('location_name', '')} {ev.get('title', '')}"
     if HOTEL_KEYWORD_REGEX.search(combined_text):
         ev["category"] = "親子飯店"
@@ -170,11 +201,12 @@ def _clean_event_fields(ev: Dict) -> None:
 
 
 def _is_garbage_title(title: str) -> bool:
-    """檢查清洗後的標題是否仍為無意義的分頁導覽或空標題"""
     core = re.sub(r"^【[^】]+】\s*", "", title).strip()
     if len(core) < 3:
         return True
     if re.fullmatch(r"[\d\s<>＞＜\-–—./]+", core):
+        return True
+    if MENU_TITLE_EXACT_REGEX.match(core):
         return True
     return False
 
@@ -189,7 +221,6 @@ def _parse_date(date_str: str):
 
 
 def _merge_event_list(events_pool: List[Dict]) -> List[Dict]:
-    """將同縣市＋同標題的多日多場次活動合併為單一區間卡片"""
     merged: Dict[str, Dict] = {}
     for ev in events_pool:
         item = dict(ev)
