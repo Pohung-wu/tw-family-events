@@ -1,11 +1,10 @@
 # -*- coding: utf-8 -*-
 """
-1B 固定場館與多元平台來源（多執行緒平行採集版：全台樂園動物園、休閒農場、百貨文創、Outlet、20間親子飯店、如果兒童劇團、Klook、文化部全國藝文活動網）
+1B 固定場館與多元平台來源（多執行緒平行採集版：樂園動物園、休閒農場、百貨文創、Outlet、20間親子飯店、售票平台親子節目、如果兒童劇團、Klook、文化部藝文網）
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime
 import hashlib
-import json
 import re
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -106,8 +105,11 @@ VENUES_CATALOG = [
     ("瑞穗天合國際觀光酒店", "親子飯店", "花蓮縣", "瑞穗鄉", "花蓮縣瑞穗鄉溫泉路二段368號", ["親子", "住宿", "戶外"], "https://www.grandcosmos.com.tw/offer/", True, "grandcosmos.com.tw"),
 ]
 
-# 聚合補給查詢（補足 JS 動態渲染網站：文化部藝文活動網、如果兒童劇團、Klook、全台親子飯店住宿專案）
+# 聚合補給查詢（補足 JS 動態渲染網站：年代售票親子節目、OPENTIX、寬宏售票、文化部藝文網、如果兒童劇團、Klook、全台親子飯店專案）
 RSS_AGGREGATOR_FEEDS = [
+    ("年代售票 ERA Ticket", "特展", ["親子", "藝文"], "site:ticket.com.tw 親子 OR 兒童劇 OR 巧虎 OR 舞台劇"),
+    ("OPENTIX 兩廳院文化生活", "特展", ["親子", "藝文"], "site:opentix.life 親子 OR 兒童劇 OR 音樂會"),
+    ("寬宏售票 KHAM", "特展", ["親子", "展覽"], "site:kham.com.tw 親子 OR 特展 OR 舞台劇"),
     ("文化部全國藝文活動網", "特展", ["親子", "藝文"], "site:event.culture.tw 親子 OR 兒童 OR 展覽"),
     ("文化部全國藝文活動網", "特展", ["藝文", "展覽"], "site:event.culture.tw 戲劇 OR 音樂會 OR 市集"),
     ("如果兒童劇團", "特展", ["親子", "藝文"], "site:ifkids.com.tw 演出 OR 購票 OR 劇場"),
@@ -152,6 +154,10 @@ def _detect_city(text: str, default_city: str = "台北市") -> str:
         return "花蓮縣"
     if "關西" in norm or "竹北" in norm:
         return "新竹縣"
+    if "苗北" in norm or "頭份" in norm:
+        return "苗栗縣"
+    if "衛武營" in norm or "駁二" in norm:
+        return "高雄市"
     return default_city
 
 
@@ -336,6 +342,54 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
     return items
 
 
+def _scrape_era_ticket(today: datetime.date) -> List[Dict]:
+    """直連年代售票（ticket.com.tw）親子節目列表"""
+    url = "https://ticket.com.tw/application/UTK01/UTK0101_.aspx"
+    html = _fetch_html(url, timeout=8)
+    if not html:
+        return []
+
+    soup = BeautifulSoup(html, "html.parser")
+    items: List[Dict] = []
+    seen = set()
+
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if "UTK0201_" not in href:
+            continue
+        full_url = urllib.parse.urljoin(url, href)
+        if full_url in seen:
+            continue
+        title_text = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+        if len(title_text) < 4 or len(title_text) > 100:
+            continue
+        seen.add(full_url)
+        parent_txt = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True) if a.parent else title_text)
+        city = _detect_city(f"{title_text} {parent_txt}", default_city="台北市")
+        s_date, e_date = _extract_dates(f"{title_text} {parent_txt}", today)
+        items.append(
+            _build_item(
+                uid_prefix="era",
+                venue_name="年代售票 ERA Ticket",
+                raw_title=title_text,
+                detail_text=parent_txt,
+                detail_url=full_url,
+                category="特展",
+                city=city,
+                township=None,
+                address=None,
+                tags=["親子", "藝文"],
+                s_date=s_date,
+                e_date=e_date,
+                age_range="3歲以上",
+                source_name="年代售票 ERA Ticket",
+            )
+        )
+        if len(items) >= 12:
+            break
+    return items
+
+
 def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
     """直連文化部全國藝文活動資訊網（event.culture.tw）親子／展覽活動查詢"""
     url = "https://event.culture.tw/mocweb/reg/XCT/Query.init.ctr"
@@ -387,7 +441,7 @@ def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
 
 
 def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
-    """透過聚合新聞與搜尋 RSS 補給 JS 動態網站（文化部、如果兒童劇團、Klook、親子飯店）"""
+    """透過聚合新聞與搜尋 RSS 補給 JS 動態網站（年代售票、OPENTIX、寬宏、文化部、如果兒童劇團、Klook、親子飯店）"""
     source_label, default_cat, default_tags, query = feed_tuple
     rss_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     xml_txt = _fetch_html(rss_url, timeout=8)
@@ -408,7 +462,6 @@ def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
         if not raw_t or not link:
             continue
 
-        # 去掉新聞標題尾端的「 - 媒體名稱」
         clean_t = re.sub(r"\s+[-–—|｜]\s+[^-–—|｜]{2,20}$", "", raw_t).strip()
         if len(clean_t) < 6:
             continue
@@ -447,6 +500,7 @@ def fetch_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
         future_map = {}
         for v in VENUES_CATALOG:
             future_map[executor.submit(_scrape_single_venue, v, today)] = v[0]
+        future_map[executor.submit(_scrape_era_ticket, today)] = "年代售票_ERA"
         future_map[executor.submit(_scrape_moc_culture, today)] = "文化部全國藝文活動網"
         for feed in RSS_AGGREGATOR_FEEDS:
             future_map[executor.submit(_scrape_rss_feed, feed, today)] = f"{feed[0]}_{feed[3][:10]}"
@@ -460,7 +514,7 @@ def fetch_venues_and_parks() -> Tuple[List[Dict], Dict[str, str]]:
             except Exception as exc:
                 status_map[name] = f"ERROR ({exc})"
 
-    print(f"    [1B] 平行採集完成：共 {len(future_map)} 個場館/飯店/劇團/Klook/文化部入口，取得 {len(collected)} 筆資料")
+    print(f"    [1B] 平行採集完成：共 {len(future_map)} 個場館/售票網/飯店/Klook 入口，取得 {len(collected)} 筆資料")
     return collected, status_map
 
 
