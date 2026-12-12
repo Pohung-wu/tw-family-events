@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 17:23",
-  "total_count": 58,
+  "updated_at": "2026-12-12 17:27",
+  "total_count": 64,
   "events": [
     {
       "id": "桃園市_52f764e1efb5cfec",
@@ -205,7 +205,7 @@
       "category": "特展"
     },
     {
-      "id": "南投縣_74cef0ecfe4300c8",
+      "id": "南投縣_16dea8283e31fd1b",
       "city": "南投縣",
       "township": "草屯鎮",
       "village": null,
@@ -229,18 +229,18 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_32f803e156eaf4ae",
+      "id": "花蓮縣_bcb3e25ffa0a6269",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4980",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 4982",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 4980 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 4982 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -253,18 +253,18 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_2baff7aacd2f0a73",
+      "id": "花蓮縣_328bf3f1ae58622a",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": null,
       "venue_category": "圖書館",
-      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 458",
+      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 462",
       "tags": [
         "親子",
         "展覽",
         "節慶"
       ],
-      "summary": "公告日期：2026-12-11 458 分享到Facebook 分享到X 分享到微博 分享...",
+      "summary": "公告日期：2026-12-11 462 分享到Facebook 分享到X 分享到微博 分享...",
       "start_date": "2026-12-11",
       "end_date": "2026-12-19",
       "time_desc": "02:00",
@@ -323,6 +323,28 @@
       "category": "特展"
     },
     {
+      "id": "台北市_64c2156847c237a5",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 12/20(日) 弦．深語",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 12/20(日) 弦．深語",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
+      "category": "特展"
+    },
+    {
       "id": "新竹縣_3d31b7e811d4a24e",
       "city": "新竹縣",
       "township": null,
@@ -342,6 +364,28 @@
       "recommended_age": null,
       "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=0e935906-d6a4-4667-85e1-e26083c51642",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_1ced06a6d2c71062",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 12/24(四) 2026黃詩雅小提琴獨奏會《走向光明》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 12/24(四) 2026黃詩雅小提琴獨奏會《走向光明》",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
       "category": "特展"
     },
     {
@@ -436,6 +480,28 @@
       "category": "特展"
     },
     {
+      "id": "台北市_6ee944473b3b0c93",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 12/26(六) 新星扎根新秀鋼琴獨奏發表會",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 12/26(六) 新星扎根新秀鋼琴獨奏發表會",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
+      "category": "特展"
+    },
+    {
       "id": "新北市_fe677fe171916a79",
       "city": "新北市",
       "township": "主題燈區",
@@ -457,6 +523,50 @@
       "recommended_age": null,
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/column/1107",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_c5e7f45e9b09fe87",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 12/25(五)-12/27(日) 2026 鄭晟河x金永所 台灣巡迴演奏會",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 12/25(五)-12/27(日) 2026 鄭晟河x金永所 台灣巡迴演奏會",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-27",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_7efd60037b9efbee",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 12/27(日) 「拾」品樂十週年音樂會",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 12/27(日) 「拾」品樂十週年音樂會",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
       "category": "特展"
     },
     {
@@ -621,12 +731,12 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_05009139a112f73a",
+      "id": "花蓮縣_54e081075aea0160",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12484",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12486",
       "tags": [
         "親子",
         "展覽"
@@ -666,18 +776,18 @@
       "category": "特展"
     },
     {
-      "id": "花蓮縣_2187fec5924d62a4",
+      "id": "花蓮縣_a299d9c0180fe6c8",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 4590",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 4592",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4590 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4592 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -760,7 +870,7 @@
       "category": "親子飯店"
     },
     {
-      "id": "嘉義市_b900a6b14eee0682",
+      "id": "嘉義市_fa53a2f67dea0e0d",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -779,6 +889,28 @@
       "recommended_age": null,
       "source_name": "嘉義市觀光旅遊網",
       "source_url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=1460f34e-af3f-4b47-8c08-21c59f54332b&PageIndex=1&PageType=1",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_cb8421c2054998c1",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【年代售票 ERA Ticket】 01/04(一) 希望盛典・新・英雄再現",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "【年代售票 ERA Ticket】 01/04(一) 希望盛典・新・英雄再現",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
       "category": "特展"
     },
     {
@@ -1085,7 +1217,7 @@
       "category": "特展"
     },
     {
-      "id": "嘉義市_1a1704f390474206",
+      "id": "嘉義市_ce008a47c810121b",
       "city": "嘉義市",
       "township": "市區",
       "village": null,
@@ -1107,7 +1239,7 @@
       "category": "特展"
     },
     {
-      "id": "彰化縣_58de606808d31b1d",
+      "id": "彰化縣_7588a49f89591976",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1129,7 +1261,7 @@
       "category": "特展"
     },
     {
-      "id": "彰化縣_99d114c760e76de7",
+      "id": "彰化縣_dcc981d935d3db12",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1152,7 +1284,7 @@
       "category": "特展"
     },
     {
-      "id": "彰化縣_546af8baeb234013",
+      "id": "彰化縣_43117af5bc0fe303",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -1311,7 +1443,7 @@
       "category": "特展"
     },
     {
-      "id": "新北市_f4f2e95ba31a635f",
+      "id": "新北市_c23f3996fa90bc9b",
       "city": "新北市",
       "township": "八里區",
       "village": null,
