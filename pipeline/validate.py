@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 嚴格活動品質過濾版：樂園排除訂房聯票＋剔除常態水舞秀時刻/專區按鈕/過期月份總表/選單殘骸）
+自我驗證閘門（Validation Gate - 嚴格活動品質過濾版：攔截會員資格確認/套票專屬網頁＋清除圖書館『或桃園市』假鄉鎮與『其他活動 總館』尾巴）
 """
 import datetime
 import json
@@ -14,7 +14,6 @@ STRICT_ADDRESS_REGEX = re.compile(
     r"(?:路|街|大道|段|巷|弄).*?\d+.*?(?:號|樓)"
 )
 
-# 徹底攔截非活動公告：購票須知、系統服務費、取票地點、設施高度限制、客製化業務、常態設站、保養休園、取消公告、常態時刻表
 ADMIN_NOISE_REGEX = re.compile(
     r"(?:"
     r"BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書"
@@ -25,7 +24,7 @@ ADMIN_NOISE_REGEX = re.compile(
     r"|颱風|停班停課|停班公告|緊急休園|防颱"
     r"|婚宴|會議專案|工商會議|尾牙春酒|特約店家|特約商店|合作店家|場地租借|代辦生日蛋糕|客製化活動規劃"
     r"|友善寵物|商場須知|入園須知|票價表|營業時間|交通指引|年度行事曆|會員招募"
-    r"|會員登入|會員註冊|帳號管理|會員權益|限購\s*\d+\s*張|歡迎您使用|線上訂票"
+    r"|會員登入|會員註冊|帳號管理|會員權益|會員資格|資格確認|專屬網頁|限購\s*\d+\s*張|歡迎您使用|線上訂票"
     r"|購票教學|教學影片|系統服務費|退票手續費|取票地點|現場售票服務台|使用注意事項|退券辦理|票券使用說明"
     r"|身高滿\d+公分|暢玩的設施|全自動借書站|設置緣由|服務據點"
     r"|定點解說|導覽服務|小檔案|小故事|使用指南"
@@ -37,7 +36,6 @@ ADMIN_NOISE_REGEX = re.compile(
     re.IGNORECASE,
 )
 
-# 精準比對整段標題是否為網站按鈕、語系切換、分類專區標籤、購票平台名或純場館樓層
 MENU_TITLE_EXACT_REGEX = re.compile(
     r"^(?:"
     r"more\s*[>＞»]?|更多詳情\s*[>＞»]?|看更多|詳細內容|了解更多|回列表|回首頁|返回列表|回上頁|更多活動|詳細介紹"
@@ -56,15 +54,12 @@ MENU_TITLE_EXACT_REGEX = re.compile(
     re.IGNORECASE,
 )
 
-# 條列式規則開頭（例如 "a.取票地點..."、"1.購票須知..."）
 RULE_ITEM_PREFIX_REGEX = re.compile(r"^(?:[a-zA-Z]\.|[0-9]{1,2}[.、．])\s*(?:取票|購票|退票|入場|注意)")
 
-# 樂園專屬過濾：遊樂園分類不收純訂房、住宿與高鐵聯票促銷
 PARK_LODGING_OR_RAIL_NOISE_REGEX = re.compile(
     r"(?:訂房|住宿|營地車|會館|國旅聯票|高鐵聯票|平日限定)"
 )
 
-# 飯店專屬過濾：剔除純房型展示、伴手禮、官網首頁、票券退費說明，要求必須具備優惠/專案/檔期性質
 HOTEL_ROOM_OR_SHOP_NOISE_REGEX = re.compile(
     r"(?:客房|套房|池房|房型介紹|房型一覽|伴手禮|禮盒|官網|官方網站|注意事項|退券|客製化)"
 )
@@ -72,9 +67,9 @@ HOTEL_PROMO_REQUIRED_REGEX = re.compile(
     r"(?:優惠|專案|一泊|假期|住房|住宿|方案|特惠|折扣|加贈|早鳥|春節|年菜|圍爐|聖誕|跨年|連假|暑假|寒假|親子遊|套票)"
 )
 
-# 攔截假鄉鎮
+# 攔截假鄉鎮（含「或桃園市」、「市安樂區」等錯誤截斷）
 FAKE_TOWNSHIP_REGEX = re.compile(
-    r"(?:內容區|跳到|導覽|選單|首頁|網站|無障礙|主要|中央|^年|^市|專區)"
+    r"(?:內容區|跳到|導覽|選單|首頁|網站|無障礙|主要|中央|^年|^市|^或|專區)"
 )
 
 HOTEL_KEYWORD_REGEX = re.compile(
@@ -87,10 +82,9 @@ _DATE_RANGE_IN_TITLE = re.compile(
 )
 _TIME_IN_TITLE = re.compile(r"[🕒⏰]?\s*\d{1,2}:\d{2}(?:\s*/\s*\d{1,2}:\d{2})*\s*演?")
 _TAIL_NOISE_IN_TITLE = re.compile(
-    r"(?:\s*[|｜]\s*發布日期[:：].*$|\s+(?:表演藝術科|視覺藝術科|展覽演出科|推廣教育科)\b.*$|\s+《[^》]{1,12}\.\.\.\s*活動$|\s+活動$)"
+    r"(?:\s*[|｜]\s*發布日期[:：].*$|\s+(?:表演藝術科|視覺藝術科|展覽演出科|推廣教育科)\b.*$|\s+《[^》]{1,12}\.\.\.\s*活動$|\s+(?:其他活動|親子活動|藝文活動)\s*(?:總館|分館)?$|\s+活動$)"
 )
 
-# 檢查標題中是否明確寫出已過期的「民國/西元特定月份」（如「115年7月份」= 2026-07）
 _TITLE_EXPLICIT_YM_REGEX = re.compile(r"(?:(11[0-9]|12\d)\s*年|(20\d{2})\s*年)\s*(\d{1,2})\s*月")
 
 _SUMMARY_BOILERPLATE_REGEX = re.compile(
@@ -101,11 +95,14 @@ _SUMMARY_BOILERPLATE_REGEX = re.compile(
     r"|跳到主要內容區?|略過字型大小切換|友善列印|回上一頁|暫停|往下捲動"
     r"|[^\s]{0,4}\s*手機版選單\s*search\s*搜尋\s*進階搜尋|分享\s*(?:Facebook|Line|Plurk|Twitter)"
     r"|Language\s*EN\s*TW|警示訊息\s*網站導覽\s*回首頁\s*Menu"
+    r"|^(?:其他活動|親子活動|藝文活動)\s+"
     r")",
     re.IGNORECASE,
 )
 
 KNOWN_VENUE_ADDRESSES = {
+    "東興圳": "新竹縣竹北市文興路一段236號",
+    "東興圳公園": "新竹縣竹北市文興路一段236號",
     "六福村": "新竹縣關西鎮仁安里拱子溝60號",
     "六福莊": "新竹縣關西鎮仁安里拱子溝60號",
     "小叮噹科學主題樂園": "新竹縣新豐鄉康和路199號",
@@ -222,9 +219,19 @@ def _clean_event_fields(ev: Dict) -> None:
         cat = "特展"
     ev["category"] = cat
 
+    city = (ev.get("city") or "").strip()
     town = (ev.get("township") or "").strip()
-    if town and (FAKE_TOWNSHIP_REGEX.search(town) or len(town) > 5 or not town.endswith(("區", "鄉", "鎮", "市"))):
-        ev["township"] = None
+    if town:
+        if FAKE_TOWNSHIP_REGEX.search(town) or town == city or len(town) > 5 or not town.endswith(("區", "鄉", "鎮", "市")):
+            ev["township"] = None
+
+    # 清除地點開頭誤抓的「或桃園市立圖書館」或「總館活動」
+    loc = (ev.get("location_name") or "").strip()
+    if loc.startswith("或"):
+        loc = loc.lstrip("或").strip()
+    if loc in ("總館活動", "分館活動", "其他活動"):
+        loc = (ev.get("source_name") or "").split("（")[0].strip() or city
+    ev["location_name"] = loc
 
     raw_sum = (ev.get("summary") or "").strip()
     if raw_sum:
@@ -251,7 +258,6 @@ def _clean_event_fields(ev: Dict) -> None:
 
 
 def _is_title_month_expired(title: str, today: datetime.date) -> bool:
-    """若標題明確寫出『115年7月份』或『2026年7月』且該月份已過期，直接淘汰"""
     m = _TITLE_EXPLICIT_YM_REGEX.search(title)
     if not m:
         return False
@@ -279,12 +285,10 @@ def _is_garbage_title(ev: Dict) -> bool:
     if MENU_TITLE_EXACT_REGEX.match(core):
         return True
 
-    # 遊樂園分類：排除附設住宿訂房、營地車住宿與高鐵聯票促銷
     if ev.get("category") == "樂園動物園":
         if PARK_LODGING_OR_RAIL_NOISE_REGEX.search(core):
             return True
 
-    # 飯店分類：只保留「優惠專案 / 住房專案 / 一泊二食 / 節慶住宿」，剔除純房型介紹、伴手禮、退票說明與官網首頁
     if ev.get("category") == "親子飯店":
         if HOTEL_ROOM_OR_SHOP_NOISE_REGEX.search(core):
             return True
