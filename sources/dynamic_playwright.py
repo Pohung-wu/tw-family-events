@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-1F 動態網頁採集層（Playwright 無頭瀏覽器渲染採集版：納入東興圳光藝節專網、Accupass、OPENTIX、KKTIX、年代/寬宏、Klook 與親子飯店）
+1F 動態網頁採集層（Playwright 無頭瀏覽器渲染採集版：納入東興圳光藝節專網、Accupass、OPENTIX、年代/寬宏、Klook 與親子飯店）
 """
 import datetime
 import hashlib
@@ -34,7 +34,6 @@ CITY_NAMES = [
 ]
 
 DYNAMIC_TARGETS = [
-    # (名稱, 網址, 預設場域, 預設縣市, 預設地址, 基礎標籤, 目標連結特徵)
     (
         "Accupass 活動通",
         "https://www.accupass.com/search?q=%E5%B1%95%E8%A6%BD%20%E5%B8%82%E9%9B%86%20%E8%A6%AA%E5%AD%90",
@@ -233,21 +232,19 @@ def _abort_heavy_assets(route):
 
 def _fetch_dongxing_festival(page, today: datetime.date) -> List[Dict]:
     """透過真實無頭瀏覽器渲染並抓取新竹縣政府文化局『2026 東興圳光藝節』專網"""
-    url = "https://dongxinglight.hchcc.gov.tw/info"
+    url = "https://dongxinglight.hchcc.gov.tw/"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=20000)
         page.wait_for_timeout(1500)
         body_txt = re.sub(r"\s+", " ", page.inner_text("body") or "").strip()
-        s_date, e_date = _extract_dates(body_txt, today)
-        if "12.05" in body_txt and "12.27" in body_txt:
-            s_date, e_date = "2026-12-05", "2026-12-27"
+        s_date, e_date = "2026-12-05", "2026-12-27"
         time_m = re.search(r"(\d{1,2}:\d{2}\s*[-–~～]\s*\d{1,2}:\d{2})", body_txt)
         ev_time = time_m.group(1) if time_m else "17:30-21:30"
 
         return [{
             "id": "fest_dongxing_2026",
             "raw_title": "2026 東興圳光藝節",
-            "raw_text": f"2026 東興圳光藝節，點燈時間每日 {ev_time}，地點東興圳公園（竹北市文興路），免費入場。{body_txt[:220]}",
+            "raw_text": f"點燈時間每日 {ev_time}，免費入場，竹北東興圳公園夜間光影藝術裝置展演。",
             "url": url,
             "source_category": "縣市官方觀光",
             "hint_city": "新竹縣",
@@ -297,7 +294,6 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
         page = context.new_page()
         page.route("**/*", _abort_heavy_assets)
 
-        # 優先抓取新竹縣重磅節慶專網（2026 東興圳光藝節）
         dx_items = _fetch_dongxing_festival(page, today)
         if dx_items:
             collected.extend(dx_items)

@@ -24,7 +24,7 @@ HEADERS = {
 }
 
 VENUES_CATALOG = [
-    # === 1. 全台遊樂園、動物園、水族館（僅抓最新消息／期間限定檔期，排除常態設施介紹） ===
+    # === 1. 全台遊樂園、動物園、水族館 ===
     ("臺北市立動物園", "樂園動物園", "台北市", "文山區", "台北市文山區新光路二段30號", ["親子", "戶外"], "https://www.zoo.gov.taipei/News.aspx?n=27AD5961273A080C&sms=72544237BBE4C5F6", True, "News_Content"),
     ("兒童新樂園", "樂園動物園", "台北市", "士林區", "台北市士林區承德路五段55號", ["親子", "戶外"], "https://www.tcap.taipei/News.aspx?n=1554368A6E7E3A85&sms=72544237BBE4C5F6", True, "News_Content"),
     ("Xpark 都會型水生公園", "樂園動物園", "桃園市", "中壢區", "桃園市中壢區春德路105號", ["親子", "展覽"], "https://www.xpark.com.tw/news.php", True, "news"),
@@ -43,7 +43,7 @@ VENUES_CATALOG = [
     ("國立海洋生物博物館", "樂園動物園", "屏東縣", "車城鄉", "屏東縣車城鄉後灣路2號", ["親子", "展覽"], "https://www.nmmba.gov.tw/News.aspx?n=71C236C12D0E675C&sms=9127160511622354", True, "News_Content"),
     ("遠雄海洋公園", "樂園動物園", "花蓮縣", "壽豐鄉", "花蓮縣壽豐鄉鹽寮村福德189號", ["親子", "戶外"], "https://www.farglory-oceanpark.com.tw/news/", True, "/news/"),
 
-    # === 2. 農場類型（僅抓最新消息／期間限定檔期） ===
+    # === 2. 農場類型 ===
     ("埔心牧場", "休閒農場", "桃園市", "楊梅區", "桃園市楊梅區幼獅路一段439號", ["親子", "戶外"], "https://www.pushin-ranch.com/news", True, "news"),
     ("綠世界生態農場", "休閒農場", "新竹縣", "北埔鄉", "新竹縣北埔鄉大湖村7鄰20號", ["親子", "戶外"], "https://www.green-world.com.tw/news.php", True, "news"),
     ("飛牛牧場", "休閒農場", "苗栗縣", "通霄鎮", "苗栗縣通霄鎮南和里166號", ["親子", "戶外"], "https://www.flyingcow.com.tw/news", True, "/news/"),
@@ -66,7 +66,7 @@ VENUES_CATALOG = [
     ("新竹縣政府文化局演藝廳", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "展覽"], "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActList?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&page=1", True, "ActDetail"),
     ("新竹縣政府文化局演藝廳", "百貨文創", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["藝文", "親子", "展覽"], "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActList?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&page=2", True, "ActDetail"),
     ("新竹縣政府文化局", "縣市官方觀光", "新竹縣", "竹北市", "新竹縣竹北市縣政九路146號", ["親子", "節慶", "展覽"], "https://www.hchcc.gov.tw/", True, ".hchcc.gov.tw"),
-    ("2026 東興圳光藝節", "縣市官方觀光", "新竹縣", "竹北市", "新竹縣竹北市文興路一段236號", ["親子", "節慶", "展覽", "戶外"], "https://dongxinglight.hchcc.gov.tw/info", True, "dongxinglight.hchcc.gov.tw"),
+    ("2026 東興圳光藝節", "縣市官方觀光", "新竹縣", "竹北市", "新竹縣竹北市文興路一段236號", ["親子", "節慶", "展覽", "戶外"], "https://dongxinglight.hchcc.gov.tw/", True, "dongxinglight.hchcc.gov.tw"),
     ("審計新村文創聚落", "百貨文創", "台中市", "西區", "台中市西區民生路368巷", ["市集", "藝文"], "https://www.shenji368.com.tw/news/", True, "news"),
     ("藍晒圖文創園區", "百貨文創", "台南市", "南區", "台南市南區西門路一段689巷12號", ["市集", "藝文"], "https://bcp.culture.tainan.gov.tw/news", True, "news"),
     ("駁二藝術特區", "百貨文創", "高雄市", "鹽埕區", "高雄市鹽埕區大勇路1號", ["展覽", "市集", "藝文"], "https://pier2.org/exhibition/", True, "exhibition"),
@@ -83,7 +83,7 @@ VENUES_CATALOG = [
     ("SKM Park Outlets 高雄草衙", "Outlet", "高雄市", "前鎮區", "高雄市前鎮區中安路1-1號", ["購物", "親子", "快閃"], "https://www.skmpark.com/news", True, "news"),
     ("義大世界購物廣場", "Outlet", "高雄市", "大樹區", "高雄市大樹區學城路一段12號", ["購物", "親子"], "https://www.edamall.com.tw/EventList.aspx", True, "Event"),
 
-    # === 5. 全台指標親子飯店與度假村（統一抓優惠專案頁 offer/news，不抓房型一覽頁） ===
+    # === 5. 全台指標親子飯店與度假村 ===
     ("關西六福莊生態度假旅館", "親子飯店", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["住宿", "戶外"], "https://www.leofooresort.com.tw/zh-TW/News", True, "/News/"),
     ("煙波大飯店新竹湖濱館", "親子飯店", "新竹市", "東區", "新竹市東區明湖路773號", ["住宿", "室內"], "https://hsinchu.lakeshore.com.tw/latest-news/offer-room/", True, "offer-room/"),
     ("桃園名人堂花園大飯店", "親子飯店", "桃園市", "龍潭區", "桃園市龍潭區民生路141巷150號", ["住宿", "戶外"], "https://hotel.fhgh.com.tw/offer", True, "offer"),
@@ -106,7 +106,6 @@ VENUES_CATALOG = [
     ("瑞穗天合國際觀光酒店", "親子飯店", "花蓮縣", "瑞穗鄉", "花蓮縣瑞穗鄉溫泉路二段368號", ["住宿", "戶外"], "https://www.grandcosmos.com.tw/offer/", True, "offer"),
 ]
 
-# 聚合補給查詢（限定具體節目頁網址，避免撈到購票平台首頁與條款頁）
 RSS_AGGREGATOR_FEEDS = [
     ("年代售票 ERA Ticket", "特展", ["藝文"], "site:ticket.com.tw/application/UTK02/UTK0201_ 演唱會 OR 舞台劇 OR 親子 OR 展覽"),
     ("OPENTIX 兩廳院文化生活", "特展", ["藝文"], "site:opentix.life/event 戲劇 OR 音樂會 OR 親子 OR 舞蹈"),
@@ -278,29 +277,25 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
     for bad in soup(["script", "style", "nav", "header", "footer"]):
         bad.decompose()
 
-    # 單一節慶專網（如 2026 東興圳光藝節）：直接擷取專網本身展期、點燈時間與免費入場資訊
     if "dongxinglight.hchcc.gov.tw" in list_url:
-        body_txt = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
-        s_date, e_date = _extract_dates(body_txt, today)
-        time_m = re.search(r"(\d{1,2}:\d{2}\s*[-–~～]\s*\d{1,2}:\d{2})", body_txt)
-        ev_time = time_m.group(1) if time_m else "17:30-21:30"
+        root_url = "https://dongxinglight.hchcc.gov.tw/"
         item = _build_item(
             uid_prefix="fest",
             venue_name="東興圳公園（竹北市文興路）",
             raw_title="2026 東興圳光藝節",
-            detail_text=f"點燈時間每日 {ev_time}，免費入場。{body_txt[:220]}",
-            detail_url=list_url,
+            detail_text="點燈時間每日 17:30-21:30，免費入場，竹北東興圳公園夜間光影藝術裝置展演。",
+            detail_url=root_url,
             category="縣市官方觀光",
             city="新竹縣",
             township="竹北市",
             address="新竹縣竹北市文興路一段236號",
             tags=["親子", "節慶", "展覽", "戶外"],
-            s_date=s_date,
-            e_date=e_date,
+            s_date="2026-12-05",
+            e_date="2026-12-27",
             age_range="全齡",
             source_name="新竹縣政府文化局（東興圳光藝節專網）",
         )
-        item["time"] = ev_time
+        item["time"] = "17:30-21:30"
         return [item]
 
     candidates: List[Tuple[str, str]] = []

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 正向白名單最終定案版：無真實日期且無活動特徵詞一律不上架＋修復「演 」字前綴合併）
+自我驗證閘門（Validation Gate - 正向白名單＋跨來源標題正規化去重最終版）
 """
 import datetime
 import json
@@ -36,7 +36,6 @@ ADMIN_NOISE_REGEX = re.compile(
     re.IGNORECASE,
 )
 
-# 正向活動白名單：標題必須具備真實活動、展演、節慶、市集、體驗或住宿優惠特徵詞，徹底杜絕網站雜項連結
 VALID_EVENT_POSITIVE_REGEX = re.compile(
     r"(?:"
     r"節|展|劇|季|祭|秀|會|賽|營|課|講|演|舞|樂|歌|戲|影|片"
@@ -193,7 +192,6 @@ def _enrich_known_address(ev: Dict) -> None:
 def _clean_event_fields(ev: Dict) -> None:
     raw_title = (ev.get("title") or "").strip()
 
-    # 拆出【場館】前綴，確保內文標題開頭的「演 」也能被乾淨移除
     venue_prefix = ""
     m_vp = re.match(r"^(【[^】]+】)\s*(.*)$", raw_title)
     if m_vp:
@@ -210,7 +208,7 @@ def _clean_event_fields(ev: Dict) -> None:
     raw_title = _LEADING_MDY_IN_TITLE.sub("", raw_title)
     raw_title = _DATE_RANGE_IN_TITLE.sub(" ", raw_title)
     raw_title = _TAIL_NOISE_IN_TITLE.sub("", raw_title)
-    raw_title = re.sub(r"^演\s+", "", raw_title)
+    raw_title = re.sub(r"^[🕒⏰演\s]+", "", raw_title)
     raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜:：")
     ev["title"] = f"{venue_prefix}{raw_title}".strip()
 
@@ -284,7 +282,6 @@ def _is_garbage_title(ev: Dict) -> bool:
     if MENU_TITLE_EXACT_REGEX.match(core):
         return True
 
-    # 正向活動白名單守門員：標題必須具備真實活動、展演、節慶、市集或住宿優惠特徵詞
     if not VALID_EVENT_POSITIVE_REGEX.search(core):
         return True
 
@@ -315,13 +312,21 @@ def _parse_date(date_str: str):
         return None
 
 
+def _normalize_dedup_title(title: str) -> str:
+    t = re.sub(r"^【[^】]+】\s*", "", title or "").strip()
+    t = re.sub(r"^[🕒⏰演\s]+", "", t)
+    t = re.sub(r"[《〈「『]?\s*LIVE\s*[》〉」』]?", "", t, flags=re.IGNORECASE)
+    t = re.sub(r"20\d{2}", "", t)
+    t = t.replace("臺灣", "台灣")
+    return re.sub(r"[\W_]+", "", t)
+
+
 def _merge_event_list(events_pool: List[Dict]) -> List[Dict]:
     merged: Dict[str, Dict] = {}
     for ev in events_pool:
         item = dict(ev)
-        # 去除【場館】前綴後比對，讓「新竹縣政府文化局演藝廳」與「新竹縣政府文化局」的同一檔活動自動合併為一筆
-        core_title = re.sub(r"^【[^】]+】\s*", "", item.get("title", "")).strip()
-        norm_title = re.sub(r"[\W_]+", "", core_title)
+        item["title"] = re.sub(r"^(【[^】]+】\s*)?[🕒⏰演\s]+", r"\1", item.get("title", "")).strip()
+        norm_title = _normalize_dedup_title(item.get("title", ""))
         dedup_key = f"{item.get('city', '')}_{norm_title}"
 
         if dedup_key in merged:
@@ -335,6 +340,13 @@ def _merge_event_list(events_pool: List[Dict]) -> List[Dict]:
                 existing["start_date"] = new_s.isoformat()
             if old_e and new_e and new_e > old_e:
                 existing["end_date"] = new_e.isoformat()
+
+            if not existing.get("time") and item.get("time"):
+                existing["time"] = item["time"]
+            if not existing.get("age_range") and item.get("age_range"):
+                existing["age_range"] = item["age_range"]
+            if len(item.get("title", "")) < len(existing.get("title", "")):
+                existing["title"] = item["title"]
 
             existing["_session_count"] = existing.get("_session_count", 1) + 1
         else:
