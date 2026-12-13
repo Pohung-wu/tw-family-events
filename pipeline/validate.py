@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 嚴格活動品質過濾版：攔截會員資格確認/套票專屬網頁＋清除圖書館『或桃園市』假鄉鎮與『其他活動 總館』尾巴）
+自我驗證閘門（Validation Gate - 正向白名單最終定案版：無真實日期且無活動特徵詞一律不上架＋修復「演 」字前綴合併）
 """
 import datetime
 import json
@@ -26,7 +26,7 @@ ADMIN_NOISE_REGEX = re.compile(
     r"|友善寵物|商場須知|入園須知|票價表|營業時間|交通指引|年度行事曆|會員招募"
     r"|會員登入|會員註冊|帳號管理|會員權益|會員資格|資格確認|專屬網頁|限購\s*\d+\s*張|歡迎您使用|線上訂票"
     r"|購票教學|教學影片|系統服務費|退票手續費|取票地點|現場售票服務台|使用注意事項|退券辦理|票券使用說明"
-    r"|身高滿\d+公分|暢玩的設施|全自動借書站|設置緣由|服務據點"
+    r"|身高滿\d+公分|暢玩的設施|全自動借書站|設置緣由|服務據點|雙語詞彙|詞彙表"
     r"|定點解說|導覽服務|小檔案|小故事|使用指南"
     r"|動物見面會|皇家魔幻奇緣|從夢幻到璀璨|魔法星光饗宴|(?:表演|遊行|水舞秀?|燈光秀?|劇場)\s*(?:時間|時刻)表?"
     r"|現場購票|購票優惠總整理|最新專屬優惠|鄉親作伙玩|鄉親帶你玩|居民優惠|市民優惠|壽星優惠|刷卡優惠|國旅卡|國民旅遊卡"
@@ -34,6 +34,15 @@ ADMIN_NOISE_REGEX = re.compile(
     r"|華山文旅學|下一頁\s*>|<\s*上一頁|消息列表|News\s*List"
     r")",
     re.IGNORECASE,
+)
+
+# 正向活動白名單：標題必須具備真實活動、展演、節慶、市集、體驗或住宿優惠特徵詞，徹底杜絕網站雜項連結
+VALID_EVENT_POSITIVE_REGEX = re.compile(
+    r"(?:"
+    r"節|展|劇|季|祭|秀|會|賽|營|課|講|演|舞|樂|歌|戲|影|片"
+    r"|市集|快閃|派對|嘉年華|音樂會|演唱會|演奏會|舞台劇|兒童劇|故事屋|說故事|繪本|工作坊|手作|體驗|DIY|導覽遊"
+    r"|優惠|專案|一泊|假期|住房|住宿|方案|特惠|折扣|早鳥|春節|年菜|圍爐|聖誕|耶誕|跨年|元旦|寒假|暑假|賞花|櫻花|螢火蟲|燈會|光藝"
+    r")"
 )
 
 MENU_TITLE_EXACT_REGEX = re.compile(
@@ -55,26 +64,11 @@ MENU_TITLE_EXACT_REGEX = re.compile(
 )
 
 RULE_ITEM_PREFIX_REGEX = re.compile(r"^(?:[a-zA-Z]\.|[0-9]{1,2}[.、．])\s*(?:取票|購票|退票|入場|注意)")
-
-PARK_LODGING_OR_RAIL_NOISE_REGEX = re.compile(
-    r"(?:訂房|住宿|營地車|會館|國旅聯票|高鐵聯票|平日限定)"
-)
-
-HOTEL_ROOM_OR_SHOP_NOISE_REGEX = re.compile(
-    r"(?:客房|套房|池房|房型介紹|房型一覽|伴手禮|禮盒|官網|官方網站|注意事項|退券|客製化)"
-)
-HOTEL_PROMO_REQUIRED_REGEX = re.compile(
-    r"(?:優惠|專案|一泊|假期|住房|住宿|方案|特惠|折扣|加贈|早鳥|春節|年菜|圍爐|聖誕|跨年|連假|暑假|寒假|親子遊|套票)"
-)
-
-# 攔截假鄉鎮（含「或桃園市」、「市安樂區」等錯誤截斷）
-FAKE_TOWNSHIP_REGEX = re.compile(
-    r"(?:內容區|跳到|導覽|選單|首頁|網站|無障礙|主要|中央|^年|^市|^或|專區)"
-)
-
-HOTEL_KEYWORD_REGEX = re.compile(
-    r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊|住宿專案|一泊二食|住房專案)"
-)
+PARK_LODGING_OR_RAIL_NOISE_REGEX = re.compile(r"(?:訂房|住宿|營地車|會館|國旅聯票|高鐵聯票|平日限定)")
+HOTEL_ROOM_OR_SHOP_NOISE_REGEX = re.compile(r"(?:客房|套房|池房|房型介紹|房型一覽|伴手禮|禮盒|官網|官方網站|注意事項|退券|客製化)")
+HOTEL_PROMO_REQUIRED_REGEX = re.compile(r"(?:優惠|專案|一泊|假期|住房|住宿|方案|特惠|折扣|加贈|早鳥|春節|年菜|圍爐|聖誕|跨年|連假|暑假|寒假|親子遊|套票)")
+FAKE_TOWNSHIP_REGEX = re.compile(r"(?:內容區|跳到|導覽|選單|首頁|網站|無障礙|主要|中央|^年|^市|^或|專區)")
+HOTEL_KEYWORD_REGEX = re.compile(r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊|住宿專案|一泊二食|住房專案)")
 
 _LEADING_MDY_IN_TITLE = re.compile(r"^(?:\d{1,2}/\d{1,2}\s+20\d{2}|1[01]\d[./-]\d{1,2}[./-]\d{1,2})\s*")
 _DATE_RANGE_IN_TITLE = re.compile(
@@ -84,7 +78,6 @@ _TIME_IN_TITLE = re.compile(r"[🕒⏰]?\s*\d{1,2}:\d{2}(?:\s*/\s*\d{1,2}:\d{2})
 _TAIL_NOISE_IN_TITLE = re.compile(
     r"(?:\s*[|｜]\s*發布日期[:：].*$|\s+(?:表演藝術科|視覺藝術科|展覽演出科|推廣教育科)\b.*$|\s+《[^》]{1,12}\.\.\.\s*活動$|\s+(?:其他活動|親子活動|藝文活動)\s*(?:總館|分館)?$|\s+活動$)"
 )
-
 _TITLE_EXPLICIT_YM_REGEX = re.compile(r"(?:(11[0-9]|12\d)\s*年|(20\d{2})\s*年)\s*(\d{1,2})\s*月")
 
 _SUMMARY_BOILERPLATE_REGEX = re.compile(
@@ -200,6 +193,13 @@ def _enrich_known_address(ev: Dict) -> None:
 def _clean_event_fields(ev: Dict) -> None:
     raw_title = (ev.get("title") or "").strip()
 
+    # 拆出【場館】前綴，確保內文標題開頭的「演 」也能被乾淨移除
+    venue_prefix = ""
+    m_vp = re.match(r"^(【[^】]+】)\s*(.*)$", raw_title)
+    if m_vp:
+        venue_prefix = m_vp.group(1) + " "
+        raw_title = m_vp.group(2).strip()
+
     time_m = _TIME_IN_TITLE.search(raw_title)
     if time_m:
         extracted_time = re.sub(r"[🕒⏰演\s]", "", time_m.group(0)).replace("/", " / ")
@@ -212,7 +212,7 @@ def _clean_event_fields(ev: Dict) -> None:
     raw_title = _TAIL_NOISE_IN_TITLE.sub("", raw_title)
     raw_title = re.sub(r"^演\s+", "", raw_title)
     raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜:：")
-    ev["title"] = raw_title
+    ev["title"] = f"{venue_prefix}{raw_title}".strip()
 
     cat = (ev.get("category") or ev.get("venue_type") or "").strip()
     if not cat:
@@ -225,7 +225,6 @@ def _clean_event_fields(ev: Dict) -> None:
         if FAKE_TOWNSHIP_REGEX.search(town) or town == city or len(town) > 5 or not town.endswith(("區", "鄉", "鎮", "市")):
             ev["township"] = None
 
-    # 清除地點開頭誤抓的「或桃園市立圖書館」或「總館活動」
     loc = (ev.get("location_name") or "").strip()
     if loc.startswith("或"):
         loc = loc.lstrip("或").strip()
@@ -238,7 +237,7 @@ def _clean_event_fields(ev: Dict) -> None:
         raw_sum = _SUMMARY_BOILERPLATE_REGEX.sub(" ", raw_sum)
         raw_sum = re.sub(r"\s{2,}", " ", raw_sum).strip(" >＞|:：-")
         norm_sum = re.sub(r"[\s【】()（）:：]", "", raw_sum)
-        norm_ttl = re.sub(r"[\s【】()（）:：]", "", raw_title)
+        norm_ttl = re.sub(r"[\s【】()（）:：]", "", ev["title"])
         if norm_sum == norm_ttl:
             raw_sum = ""
         ev["summary"] = raw_sum
@@ -285,6 +284,10 @@ def _is_garbage_title(ev: Dict) -> bool:
     if MENU_TITLE_EXACT_REGEX.match(core):
         return True
 
+    # 正向活動白名單守門員：標題必須具備真實活動、展演、節慶、市集或住宿優惠特徵詞
+    if not VALID_EVENT_POSITIVE_REGEX.search(core):
+        return True
+
     if ev.get("category") == "樂園動物園":
         if PARK_LODGING_OR_RAIL_NOISE_REGEX.search(core):
             return True
@@ -316,7 +319,9 @@ def _merge_event_list(events_pool: List[Dict]) -> List[Dict]:
     merged: Dict[str, Dict] = {}
     for ev in events_pool:
         item = dict(ev)
-        norm_title = re.sub(r"[\W_]+", "", item.get("title", ""))
+        # 去除【場館】前綴後比對，讓「新竹縣政府文化局演藝廳」與「新竹縣政府文化局」的同一檔活動自動合併為一筆
+        core_title = re.sub(r"^【[^】]+】\s*", "", item.get("title", "")).strip()
+        norm_title = re.sub(r"[\W_]+", "", core_title)
         dedup_key = f"{item.get('city', '')}_{norm_title}"
 
         if dedup_key in merged:
