@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-1F 動態網頁採集層（Playwright 無頭瀏覽器：年代售票親子專區、如果兒童劇團、Klook、指標親子飯店專案）
+1F 動態網頁採集層（Playwright 無頭瀏覽器全活動採集版：先剔除 nav/header/footer 選單，抓取全部真實活動並精準自動貼標）
 """
 import datetime
 import hashlib
 import re
 import urllib.parse
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Tuple
 
 try:
     from playwright.sync_api import sync_playwright
@@ -15,9 +15,16 @@ except ImportError:
     PLAYWRIGHT_AVAILABLE = False
 
 _DATE_PAIR_RE = re.compile(
-    r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?\s*[~～\-–—至到]\s*(?:(20\d{2})[./年-])?(\d{1,2})[./月-](\d{1,2})日?"
+    r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?(?:\([一二三四五六日]\))?\s*[~～\-–—至到]\s*(?:(20\d{2})[./年-])?(\d{1,2})[./月-](\d{1,2})日?"
 )
 _SINGLE_DATE_RE = re.compile(r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?")
+
+_NAV_NOISE_RE = re.compile(
+    r"(?:登入|登出|註冊|帳號|行事曆|會員權益|關於如果|最新消息|線上訂票|更多詳情|more|首頁|網站導覽|寬宏售票系統|年代售票系統|限購\s*\d+\s*張)",
+    re.IGNORECASE,
+)
+
+_KIDS_KEYWORD_RE = re.compile(r"(?:親子|兒童|巧虎|寶寶|幼兒|童話|小英雄|佩佩豬|波力|卡通|動漫|樂園|牧場)")
 
 CITY_NAMES = [
     "基隆市", "台北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣",
@@ -27,35 +34,41 @@ CITY_NAMES = [
 ]
 
 DYNAMIC_TARGETS = [
-    # (名稱, 網址, 預設場域, 預設縣市, 預設地址, 預設標籤, 等待選擇器, 目標連結特徵)
+    # (名稱, 網址, 預設場域, 預設縣市, 預設地址, 基礎標籤, 目標連結特徵)
     (
         "年代售票 ERA Ticket",
         "https://ticket.com.tw/application/UTK01/UTK0101_.aspx",
         "特展",
         "台北市",
         None,
-        ["親子", "藝文"],
-        "a[href*='UTK0201_']",
-        "UTK0201_",
+        ["藝文"],
+        "UTK02",
+    ),
+    (
+        "寬宏售票 KHAM",
+        "https://kham.com.tw/application/UTK01/UTK0101_.aspx",
+        "特展",
+        "台北市",
+        None,
+        ["藝文", "展覽"],
+        "UTK02",
     ),
     (
         "如果兒童劇團",
-        "https://www.ifkids.com.tw/calendar",
+        "https://www.ifkids.com.tw/",
         "特展",
         "台北市",
         None,
         ["親子", "藝文"],
-        "a",
-        "ifkids.com.tw",
+        "/news/",
     ),
     (
-        "Klook 台灣親子精選",
+        "Klook 台灣精選活動",
         "https://www.klook.com/zh-TW/experiences/cate/15-family-friendly/?country_id=20",
         "樂園動物園",
         "台北市",
         None,
-        ["親子", "戶外"],
-        "a[href*='/activity/']",
+        ["戶外"],
         "/activity/",
     ),
     (
@@ -64,8 +77,7 @@ DYNAMIC_TARGETS = [
         "親子飯店",
         "新竹市",
         "新竹市東區明湖路773號",
-        ["親子", "住宿", "室內"],
-        "a[href*='offer-room']",
+        ["住宿", "室內"],
         "offer-room/",
     ),
     (
@@ -74,8 +86,7 @@ DYNAMIC_TARGETS = [
         "親子飯店",
         "宜蘭縣",
         "宜蘭縣宜蘭市民權路二段36號",
-        ["親子", "住宿", "室內"],
-        "a",
+        ["住宿", "室內"],
         "offer",
     ),
     (
@@ -84,8 +95,7 @@ DYNAMIC_TARGETS = [
         "親子飯店",
         "台南市",
         "台南市中西區西門路一段658之2號",
-        ["親子", "住宿", "室內"],
-        "a",
+        ["住宿", "室內"],
         "hotelcozzi.com",
     ),
     (
@@ -94,8 +104,7 @@ DYNAMIC_TARGETS = [
         "親子飯店",
         "新北市",
         "新北市淡水區觀海路83號",
-        ["親子", "住宿", "戶外"],
-        "a[href*='offer']",
+        ["住宿", "戶外"],
         "offer",
     ),
     (
@@ -104,8 +113,34 @@ DYNAMIC_TARGETS = [
         "親子飯店",
         "台中市",
         "台中市后里區福容路88號",
-        ["親子", "住宿", "戶外"],
-        "a[href*='offer']",
+        ["住宿", "戶外"],
+        "offer",
+    ),
+    (
+        "高雄義大皇家酒店",
+        "https://www.edaroyal.com.tw/offer/",
+        "親子飯店",
+        "高雄市",
+        "高雄市大樹區學城路一段153號",
+        ["住宿", "戶外"],
+        "offer",
+    ),
+    (
+        "墾丁凱撒大飯店",
+        "https://kenting.caesarpark.com.tw/offer",
+        "親子飯店",
+        "屏東縣",
+        "屏東縣恆春鎮墾丁路6號",
+        ["住宿", "戶外"],
+        "offer",
+    ),
+    (
+        "花蓮遠雄悅來大飯店",
+        "https://www.farglory-hotel.com.tw/offer/",
+        "親子飯店",
+        "花蓮縣",
+        "花蓮縣壽豐鄉山嶺18號",
+        ["住宿", "戶外"],
         "offer",
     ),
 ]
@@ -116,6 +151,16 @@ def _detect_city(text: str, default_city: str) -> str:
     for c in CITY_NAMES:
         if c in norm or c[:2] in norm:
             return c
+    if "墾丁" in norm or "恆春" in norm:
+        return "屏東縣"
+    if "日月潭" in norm or "清境" in norm:
+        return "南投縣"
+    if "礁溪" in norm or "羅東" in norm:
+        return "宜蘭縣"
+    if "關西" in norm or "竹北" in norm:
+        return "新竹縣"
+    if "小琉球" in norm:
+        return "屏東縣"
     return default_city
 
 
@@ -145,11 +190,24 @@ def _extract_dates(text: str, today: datetime.date) -> Tuple[str, str]:
     if len(valid) == 1:
         return valid[0].isoformat(), (valid[0] + datetime.timedelta(days=14)).isoformat()
 
-    return today.isoformat(), (today + datetime.timedelta(days=30)).isoformat()
+    return today.isoformat(), (today + datetime.timedelta(days=45)).isoformat()
+
+
+def _infer_tags(base_tags: List[str], full_text: str) -> List[str]:
+    tags = list(base_tags)
+    if _KIDS_KEYWORD_RE.search(full_text) and "親子" not in tags:
+        tags.insert(0, "親子")
+    if ("展覽" in full_text or "特展" in full_text) and "展覽" not in tags:
+        tags.append("展覽")
+    if ("市集" in full_text) and "市集" not in tags:
+        tags.append("市集")
+    if ("演唱會" in full_text or "音樂會" in full_text or "舞台劇" in full_text) and "藝文" not in tags:
+        tags.append("藝文")
+    return tags
 
 
 def _abort_heavy_assets(route):
-    if route.request.resource_type in ("image", "media", "font", "stylesheet"):
+    if route.request.resource_type in ("image", "media", "font"):
         route.abort()
     else:
         route.continue_()
@@ -157,7 +215,7 @@ def _abort_heavy_assets(route):
 
 def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
     if not PLAYWRIGHT_AVAILABLE:
-        print("    [1F] 略過動態採集：環境尚未安裝 playwright（執行 pip install playwright && playwright install chromium 即可啟用）")
+        print("    [1F] 略過動態採集：環境尚未安裝 playwright")
         return [], {"Playwright動態層": "SKIPPED (未安裝)"}
 
     today = datetime.date.today()
@@ -172,30 +230,28 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
                 "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
             ),
             locale="zh-TW",
-            viewport={"width": 1280, "height": 800},
+            viewport={"width": 1366, "height": 900},
         )
         page = context.new_page()
         page.route("**/*", _abort_heavy_assets)
 
         for target in DYNAMIC_TARGETS:
-            venue_name, list_url, category, default_city, address, tags, wait_sel, href_filter = target
+            venue_name, list_url, category, default_city, address, base_tags, href_filter = target
             target_items: List[Dict] = []
-            seen_urls = set()
+            seen_titles = set()
 
             try:
-                page.goto(list_url, wait_until="domcontentloaded", timeout=20000)
-                try:
-                    page.wait_for_selector(wait_sel, timeout=6000)
-                except Exception:
-                    pass
-                page.wait_for_timeout(1200)
+                page.goto(list_url, wait_until="domcontentloaded", timeout=22000)
+                page.wait_for_timeout(1500)
 
-                # 若為年代售票首頁，嘗試點擊「親子」分類按鈕觸發動態更新
-                if "ticket.com.tw" in list_url:
-                    kid_tab = page.locator("text=親子").first
-                    if kid_tab.count() > 0:
-                        kid_tab.click()
-                        page.wait_for_timeout(1500)
+                for _ in range(2):
+                    page.evaluate("window.scrollBy(0, 900)")
+                    page.wait_for_timeout(700)
+
+                # 移除頂端導覽列、頁首與頁尾，避免抓到登入/註冊/行事曆選單
+                page.evaluate("""() => {
+                    document.querySelectorAll('nav, header, footer, .navbar, .menu, .breadcrumb').forEach(el => el.remove());
+                }""")
 
                 anchors = page.locator("a[href]").all()
                 for a in anchors:
@@ -203,28 +259,38 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
                     if not href or href.startswith(("javascript:", "#", "mailto:", "tel:")):
                         continue
                     full_url = urllib.parse.urljoin(list_url, href)
-                    if full_url == list_url or full_url in seen_urls:
+                    if full_url == list_url:
                         continue
                     if href_filter and href_filter not in full_url:
                         continue
 
-                    # 取得卡片容器文字（包含日期與副標）與連結標題
-                    title_txt = re.sub(r"\s+", " ", a.inner_text() or "").strip()
-                    card_txt = title_txt
+                    raw_link_txt = re.sub(r"\s+", " ", a.inner_text() or "").strip()
+                    card_txt = raw_link_txt
                     try:
                         parent_txt = a.locator("xpath=..").inner_text() or ""
-                        if 10 <= len(parent_txt) <= 300:
+                        if 8 <= len(parent_txt) <= 350:
                             card_txt = re.sub(r"\s+", " ", parent_txt).strip()
                     except Exception:
                         pass
 
-                    if len(title_txt) < 5 or len(title_txt) > 100:
+                    title_txt = raw_link_txt
+                    if len(title_txt) < 5 or _NAV_NOISE_RE.search(title_txt):
+                        lines = [ln.strip() for ln in card_txt.split("\n") if len(ln.strip()) >= 5 and not _NAV_NOISE_RE.search(ln)]
+                        if lines:
+                            title_txt = lines[0]
+
+                    title_txt = re.sub(r"20\d{2}[./-]\d{1,2}[./-]\d{1,2}.*$", "", title_txt).strip()
+                    if len(title_txt) < 5 or len(title_txt) > 95 or title_txt in seen_titles:
+                        continue
+                    if _NAV_NOISE_RE.search(title_txt) or ">" in title_txt or "＞" in title_txt:
                         continue
 
-                    seen_urls.add(full_url)
-                    city = _detect_city(f"{title_txt} {card_txt}", default_city=default_city)
+                    seen_titles.add(title_txt)
+                    combined = f"{title_txt} {card_txt}"
+                    city = _detect_city(combined, default_city=default_city)
                     s_date, e_date = _extract_dates(card_txt, today)
-                    uid = hashlib.md5(f"dyn_{venue_name}_{title_txt}_{full_url}".encode("utf-8")).hexdigest()[:12]
+                    tags = _infer_tags(base_tags, combined)
+                    uid = hashlib.md5(f"dyn_{venue_name}_{title_txt}".encode("utf-8")).hexdigest()[:12]
                     full_title = f"【{venue_name}】 {title_txt}" if venue_name not in title_txt else title_txt
 
                     target_items.append({
@@ -237,24 +303,24 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
                         "hint_township": None,
                         "hint_venue": venue_name,
                         "hint_address": address,
-                        "hint_tags": list(tags),
+                        "hint_tags": tags,
                         "title": full_title,
                         "category": category,
                         "city": city,
                         "township": None,
                         "location_name": venue_name,
                         "address": address,
-                        "tags": list(tags),
+                        "tags": tags,
                         "start_date": s_date,
                         "end_date": e_date,
                         "time": None,
-                        "age_range": "全齡" if category == "親子飯店" else "3歲以上",
+                        "age_range": None,
                         "summary": card_txt[:160],
                         "source_name": f"{venue_name}（動態採集）",
                         "source_url": full_url,
                     })
 
-                    if len(target_items) >= 8:
+                    if len(target_items) >= 15:
                         break
 
                 collected.extend(target_items)

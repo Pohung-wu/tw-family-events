@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 語系選單/認識場館/婚宴會議/特約店家/颱風休園全攔截＋開頭日期清洗＋多場次合併版）
+自我驗證閘門（Validation Gate - 嚴格親子活動品質過濾版：徹底剔除設施保養/暫停演出/營運異動/導覽列/會員登入/售票須知/常態介紹）
 """
 import datetime
 import json
@@ -14,35 +14,40 @@ STRICT_ADDRESS_REGEX = re.compile(
     r"(?:路|街|大道|段|巷|弄).*?\d+.*?(?:號|樓)"
 )
 
-# 徹底攔截行政公告、獎助學金、樓層/園區介紹、設備施工、颱風休園、婚宴會議、語系選單與選單雜訊
+# 徹底攔截所有非活動公告：設施保養、暫停演出、營運異動、會員登入、售票規則、場地租借、常態須知
 ADMIN_NOISE_REGEX = re.compile(
     r"(?:"
     r"BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書"
     r"|獎助申請|獎助要點|論文獎助|獎學金|補助申請|補助計畫|徵件簡章|計畫申請"
     r"|樓層介紹|園區介紹|館舍介紹|設施介紹|環境與設備|設備升級|空間改造|閉館整修|休館公告|休園公告|施工公告|團體預約"
+    r"|保養日|設施保養|纜車保養|例行保養|歲修|暫停演|暫停開放|暫停服務|營運異動|營業異動|營業時間異動"
     r"|颱風|停班停課|停班公告|緊急休園|防颱"
-    r"|婚宴|會議專案|工商會議|尾牙春酒|特約店家|特約商店"
-    r"|現場購票|購票優惠總整理|最新專屬優惠|票價表|營業時間|交通指引|入園須知|年度行事曆|會員招募"
-    r"|鄉親作伙玩|鄉親帶你玩|居民優惠|市民優惠|壽星優惠|刷卡優惠|國旅卡"
+    r"|婚宴|會議專案|工商會議|尾牙春酒|特約店家|特約商店|合作店家|場地租借|代辦生日蛋糕"
+    r"|友善寵物|商場須知|入園須知|票價表|營業時間|交通指引|年度行事曆|會員招募"
+    r"|會員登入|會員註冊|帳號管理|會員權益|限購\s*\d+\s*張|歡迎您使用|線上訂票"
+    r"|定點解說|導覽服務|小檔案|小故事|使用指南"
+    r"|現場購票|購票優惠總整理|最新專屬優惠|鄉親作伙玩|鄉親帶你玩|居民優惠|市民優惠|壽星優惠|刷卡優惠|國旅卡"
     r"|園區內接駁|接駁服務|接駁車時刻|無障礙服務|常見問題|FAQ|聯絡我們|關於我們|網站導覽|隱私權|版權宣告"
     r"|華山文旅學|下一頁\s*>|<\s*上一頁|消息列表|News\s*List"
+    r"|大師課程|情歌演唱會"
     r")",
     re.IGNORECASE,
 )
 
-# 精準比對整段標題是否為網站選單按鈕、語系切換、或「認識XXX / XXX簡介」
+# 精準比對整段標題是否為網站按鈕、語系切換、麵包屑導覽、售票系統名稱或「XXX公告 (數字)」
 MENU_TITLE_EXACT_REGEX = re.compile(
     r"^(?:"
-    r"中文\s*[\(（]?(?:繁體|簡體)[\)）]?|繁體中文|簡體中文|English|日本語|한국어|EN|TW|CN|JP|KR"
+    r"more\s*[>＞»]?|更多詳情\s*[>＞»]?|看更多|詳細內容|了解更多|回列表|回首頁|返回列表|回上頁|更多活動|詳細介紹"
+    r"|中文\s*[\(（]?(?:繁體|簡體)[\)）]?|繁體中文|簡體中文|English|日本語|한국어|EN|TW|CN|JP|KR"
     r"|公告及活動|活動內容|活動訊息(?:\(報名\))?|活動[、,／/]研習報名|最新消息|最新公告|活動資訊|藝文活動|活動總覽|活動行事曆"
-    r"|回[^\s]{1,12}首頁|回首頁|返回列表|回上頁|更多活動|了解更多|詳細介紹"
+    r"|回[^\s]{1,12}首頁|寬宏售票系統|年代售票系統|OPENTIX兩廳院文化生活"
     r"|(?:認識|走進|探索|關於)[^\s]{2,18}"
+    r"|[^\s]{2,12}公告\s*[\(（]\d+[\)）]"
     r"|[^\s]{2,18}(?:簡介|沿革|組織架構|交通資訊|參觀資訊|開放時間|票價資訊|樓層介紹|園區介紹)"
     r")$",
     re.IGNORECASE,
 )
 
-# 攔截無障礙按鈕或截斷錯誤的假鄉鎮（例如「要內容區」、「央內容區」、「年公館鄉」）
 FAKE_TOWNSHIP_REGEX = re.compile(
     r"(?:內容區|跳到|導覽|選單|首頁|網站|無障礙|主要|中央|^年)"
 )
@@ -180,7 +185,7 @@ def _clean_event_fields(ev: Dict) -> None:
     raw_title = _DATE_RANGE_IN_TITLE.sub(" ", raw_title)
     raw_title = _TAIL_NOISE_IN_TITLE.sub("", raw_title)
     raw_title = re.sub(r"^演\s+", "", raw_title)
-    raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜")
+    raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜:：")
     ev["title"] = raw_title
 
     cat = (ev.get("category") or ev.get("venue_type") or "").strip()
@@ -196,9 +201,8 @@ def _clean_event_fields(ev: Dict) -> None:
     if raw_sum:
         raw_sum = _SUMMARY_BOILERPLATE_REGEX.sub(" ", raw_sum)
         raw_sum = re.sub(r"\s{2,}", " ", raw_sum).strip(" >＞|:：-")
-        # 若摘要跟標題完全一樣（沒有額外資訊），清空以免卡片上重複印兩遍標題
-        norm_sum = re.sub(r"[\s【】()（）]", "", raw_sum)
-        norm_ttl = re.sub(r"[\s【】()（）]", "", raw_title)
+        norm_sum = re.sub(r"[\s【】()（）:：]", "", raw_sum)
+        norm_ttl = re.sub(r"[\s【】()（）:：]", "", raw_title)
         if norm_sum == norm_ttl:
             raw_sum = ""
         ev["summary"] = raw_sum
@@ -223,6 +227,9 @@ def _is_garbage_title(ev: Dict) -> bool:
     title = ev.get("title", "")
     core = re.sub(r"^【[^】]+】\s*", "", title).strip()
     if len(core) < 4:
+        return True
+    # 含有麵包屑符號（如「首頁 > 行事曆」）直接判定為選單導覽
+    if ">" in core or "＞" in core or "»" in core:
         return True
     if re.fullmatch(r"[\d\s<>＞＜\-–—./]+", core):
         return True

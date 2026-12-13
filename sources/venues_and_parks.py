@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-1B 固定場館與多元平台來源（多執行緒平行採集版：樂園動物園、休閒農場、百貨文創、Outlet、20間親子飯店、售票平台親子節目、如果兒童劇團、Klook、文化部藝文網）
+1B 固定場館與多元平台來源（多執行緒平行採集版：樂園動物園、休閒農場、百貨文創、Outlet、20間親子飯店、售票平台全活動、如果兒童劇團、Klook、文化部藝文網）
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime
@@ -105,19 +105,17 @@ VENUES_CATALOG = [
     ("瑞穗天合國際觀光酒店", "親子飯店", "花蓮縣", "瑞穗鄉", "花蓮縣瑞穗鄉溫泉路二段368號", ["親子", "住宿", "戶外"], "https://www.grandcosmos.com.tw/offer/", True, "grandcosmos.com.tw"),
 ]
 
-# 聚合補給查詢（補足 JS 動態渲染網站：年代售票親子節目、OPENTIX、寬宏售票、文化部藝文網、如果兒童劇團、Klook、全台親子飯店專案）
+# 聚合補給查詢（涵蓋售票平台全類型演出/展覽/演唱會/親子劇、文化部藝文網、如果兒童劇團、Klook、飯店專案）
 RSS_AGGREGATOR_FEEDS = [
-    ("年代售票 ERA Ticket", "特展", ["親子", "藝文"], "site:ticket.com.tw 親子 OR 兒童劇 OR 巧虎 OR 舞台劇"),
-    ("OPENTIX 兩廳院文化生活", "特展", ["親子", "藝文"], "site:opentix.life 親子 OR 兒童劇 OR 音樂會"),
-    ("寬宏售票 KHAM", "特展", ["親子", "展覽"], "site:kham.com.tw 親子 OR 特展 OR 舞台劇"),
-    ("文化部全國藝文活動網", "特展", ["親子", "藝文"], "site:event.culture.tw 親子 OR 兒童 OR 展覽"),
-    ("文化部全國藝文活動網", "特展", ["藝文", "展覽"], "site:event.culture.tw 戲劇 OR 音樂會 OR 市集"),
+    ("年代售票 ERA Ticket", "特展", ["藝文"], "site:ticket.com.tw/application/UTK02 演唱會 OR 舞台劇 OR 親子 OR 展覽"),
+    ("OPENTIX 兩廳院文化生活", "特展", ["藝文"], "site:opentix.life/event 戲劇 OR 音樂會 OR 親子 OR 舞蹈"),
+    ("寬宏售票 KHAM", "特展", ["藝文", "展覽"], "site:kham.com.tw/application/UTK02 展覽 OR 演唱會 OR 舞台劇 OR 親子"),
+    ("文化部全國藝文活動網", "特展", ["藝文", "展覽"], "site:event.culture.tw 展覽 OR 戲劇 OR 音樂會 OR 親子 OR 市集"),
     ("如果兒童劇團", "特展", ["親子", "藝文"], "site:ifkids.com.tw 演出 OR 購票 OR 劇場"),
-    ("Klook 台灣親子精選", "樂園動物園", ["親子", "戶外"], "site:klook.com/zh-TW/activity 台灣 親子 OR 樂園 OR 農場"),
-    ("Klook 親子飯店專案", "親子飯店", ["親子", "住宿"], "site:klook.com/zh-TW 親子飯店 OR 住宿專案 台灣"),
-    ("全台親子飯店住宿專案", "親子飯店", ["親子", "住宿"], "親子飯店 住宿專案 一泊二食 2026 OR 2027 台灣"),
-    ("煙波・晶英・福容親子專案", "親子飯店", ["親子", "住宿"], "(煙波大飯店 OR 蘭城晶英 OR 福容大飯店 OR 雲品溫泉酒店) 親子 住房專案"),
-    ("和逸・凱撒・悅來親子專案", "親子飯店", ["親子", "住宿"], "(和逸飯店 OR 墾丁凱撒 OR 遠雄悅來 OR 瑞穗天合 OR 名人堂花園大飯店) 親子 專案"),
+    ("Klook 台灣精選活動", "樂園動物園", ["戶外"], "site:klook.com/zh-TW/activity 台灣 樂園 OR 展覽 OR 農場 OR 體驗"),
+    ("全台飯店住宿專案", "親子飯店", ["住宿"], "飯店 住宿專案 一泊二食 2026 OR 2027 台灣"),
+    ("煙波・晶英・福容住宿專案", "親子飯店", ["住宿"], "(煙波大飯店 OR 蘭城晶英 OR 福容大飯店 OR 雲品溫泉酒店) 住房專案"),
+    ("和逸・凱撒・悅來住宿專案", "親子飯店", ["住宿"], "(和逸飯店 OR 墾丁凱撒 OR 遠雄悅來 OR 瑞穗天合 OR 名人堂花園大飯店) 專案"),
 ]
 
 _DATE_PAIR_RE = re.compile(
@@ -126,6 +124,7 @@ _DATE_PAIR_RE = re.compile(
 _SINGLE_DATE_RE = re.compile(r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?")
 _ROC_DATE_RE = re.compile(r"(11[4-9]|12\d)[./年-](\d{1,2})[./月-](\d{1,2})日?")
 _AGE_RE = re.compile(r"(\d{1,2}\s*歲以上|\d{1,2}\s*[~～-]\s*\d{1,2}\s*歲|親子共學|全齡)")
+_KIDS_KEYWORD_RE = re.compile(r"(?:親子|兒童|巧虎|寶寶|幼兒|童話|小英雄|佩佩豬|波力|卡通|動漫)")
 _PAGINATION_TEXT_RE = re.compile(
     r"^(?:下一頁|上一頁|第一頁|最後一頁|more|看更多|詳細內容|了解更多|回列表|消息列表|優惠專案|最新消息|[\d\s<>＞＜\-–—./]+)$",
     re.IGNORECASE,
@@ -144,7 +143,7 @@ def _detect_city(text: str, default_city: str = "台北市") -> str:
     for c in CITY_NAMES:
         if c in norm or c[:2] in norm:
             return c
-    if "墾丁" in norm or "恆春" in norm or "車城" in norm:
+    if "墾丁" in norm or "恆春" in norm or "車城" in norm or "小琉球" in norm:
         return "屏東縣"
     if "日月潭" in norm or "清境" in norm or "溪頭" in norm:
         return "南投縣"
@@ -343,7 +342,7 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
 
 
 def _scrape_era_ticket(today: datetime.date) -> List[Dict]:
-    """直連年代售票（ticket.com.tw）親子節目列表"""
+    """直連年代售票（ticket.com.tw）全類型活動列表"""
     url = "https://ticket.com.tw/application/UTK01/UTK0101_.aspx"
     html = _fetch_html(url, timeout=8)
     if not html:
@@ -365,8 +364,12 @@ def _scrape_era_ticket(today: datetime.date) -> List[Dict]:
             continue
         seen.add(full_url)
         parent_txt = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True) if a.parent else title_text)
-        city = _detect_city(f"{title_text} {parent_txt}", default_city="台北市")
-        s_date, e_date = _extract_dates(f"{title_text} {parent_txt}", today)
+        combined = f"{title_text} {parent_txt}"
+        city = _detect_city(combined, default_city="台北市")
+        s_date, e_date = _extract_dates(combined, today)
+        tags = ["藝文"]
+        if _KIDS_KEYWORD_RE.search(combined):
+            tags.insert(0, "親子")
         items.append(
             _build_item(
                 uid_prefix="era",
@@ -378,20 +381,20 @@ def _scrape_era_ticket(today: datetime.date) -> List[Dict]:
                 city=city,
                 township=None,
                 address=None,
-                tags=["親子", "藝文"],
+                tags=tags,
                 s_date=s_date,
                 e_date=e_date,
-                age_range="3歲以上",
+                age_range=_extract_age(combined),
                 source_name="年代售票 ERA Ticket",
             )
         )
-        if len(items) >= 12:
+        if len(items) >= 15:
             break
     return items
 
 
 def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
-    """直連文化部全國藝文活動資訊網（event.culture.tw）親子／展覽活動查詢"""
+    """直連文化部全國藝文活動資訊網（event.culture.tw）活動查詢"""
     url = "https://event.culture.tw/mocweb/reg/XCT/Query.init.ctr"
     html = _fetch_html(url, timeout=8)
     if not html:
@@ -415,8 +418,12 @@ def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
             continue
         seen.add(full_url)
         parent_txt = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True) if a.parent else title_text)
-        city = _detect_city(f"{title_text} {parent_txt}", default_city="台北市")
-        s_date, e_date = _extract_dates(f"{title_text} {parent_txt}", today)
+        combined = f"{title_text} {parent_txt}"
+        city = _detect_city(combined, default_city="台北市")
+        s_date, e_date = _extract_dates(combined, today)
+        tags = ["藝文", "展覽"]
+        if _KIDS_KEYWORD_RE.search(combined):
+            tags.insert(0, "親子")
         items.append(
             _build_item(
                 uid_prefix="moc",
@@ -428,10 +435,10 @@ def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
                 city=city,
                 township=None,
                 address=None,
-                tags=["藝文", "展覽", "親子"],
+                tags=tags,
                 s_date=s_date,
                 e_date=e_date,
-                age_range=None,
+                age_range=_extract_age(combined),
                 source_name="文化部全國藝文活動資訊網",
             )
         )
@@ -441,8 +448,8 @@ def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
 
 
 def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
-    """透過聚合新聞與搜尋 RSS 補給 JS 動態網站（年代售票、OPENTIX、寬宏、文化部、如果兒童劇團、Klook、親子飯店）"""
-    source_label, default_cat, default_tags, query = feed_tuple
+    """透過聚合新聞與搜尋 RSS 補給 JS 動態網站（年代售票、OPENTIX、寬宏、文化部、如果兒童劇團、Klook、飯店專案）"""
+    source_label, default_cat, base_tags, query = feed_tuple
     rss_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     xml_txt = _fetch_html(rss_url, timeout=8)
     if not xml_txt:
@@ -454,7 +461,7 @@ def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
     except Exception:
         return []
 
-    for item_el in root.findall(".//item")[:8]:
+    for item_el in root.findall(".//item")[:10]:
         raw_t = (item_el.findtext("title") or "").strip()
         link = (item_el.findtext("link") or "").strip()
         desc = re.sub(r"<[^>]+>", " ", item_el.findtext("description") or "")
@@ -469,6 +476,9 @@ def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
         combined = f"{clean_t} {desc}"
         city = _detect_city(combined, default_city="台北市")
         s_date, e_date = _extract_dates(combined, today)
+        tags = list(base_tags)
+        if _KIDS_KEYWORD_RE.search(combined) and "親子" not in tags:
+            tags.insert(0, "親子")
 
         items.append(
             _build_item(
@@ -481,7 +491,7 @@ def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
                 city=city,
                 township=None,
                 address=None,
-                tags=list(default_tags),
+                tags=tags,
                 s_date=s_date,
                 e_date=e_date,
                 age_range=_extract_age(combined),
