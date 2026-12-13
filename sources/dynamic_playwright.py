@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-1F 動態網頁採集層（Playwright 無頭瀏覽器全活動採集版：先剔除 nav/header/footer 選單，抓取全部真實活動並精準自動貼標）
+1F 動態網頁採集層（Playwright 無頭瀏覽器渲染採集版：納入東興圳光藝節專網、Accupass、OPENTIX、KKTIX、年代/寬宏、Klook 與親子飯店）
 """
 import datetime
 import hashlib
@@ -15,7 +15,7 @@ except ImportError:
     PLAYWRIGHT_AVAILABLE = False
 
 _DATE_PAIR_RE = re.compile(
-    r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?(?:\([一二三四五六日]\))?\s*[~～\-–—至到]\s*(?:(20\d{2})[./年-])?(\d{1,2})[./月-](\d{1,2})日?"
+    r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?(?:\s*\([一二三四五六日]\))?\s*[~～\-–—至到]\s*(?:(20\d{2})[./年-])?(\d{1,2})[./月-](\d{1,2})日?"
 )
 _SINGLE_DATE_RE = re.compile(r"(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})日?")
 
@@ -35,6 +35,24 @@ CITY_NAMES = [
 
 DYNAMIC_TARGETS = [
     # (名稱, 網址, 預設場域, 預設縣市, 預設地址, 基礎標籤, 目標連結特徵)
+    (
+        "Accupass 活動通",
+        "https://www.accupass.com/search?q=%E5%B1%95%E8%A6%BD%20%E5%B8%82%E9%9B%86%20%E8%A6%AA%E5%AD%90",
+        "特展",
+        "台北市",
+        None,
+        ["市集", "展覽"],
+        "/event/",
+    ),
+    (
+        "OPENTIX 兩廳院文化生活",
+        "https://www.opentix.life/search",
+        "特展",
+        "台北市",
+        None,
+        ["藝文"],
+        "/event/",
+    ),
     (
         "年代售票 ERA Ticket",
         "https://ticket.com.tw/application/UTK01/UTK0101_.aspx",
@@ -157,7 +175,7 @@ def _detect_city(text: str, default_city: str) -> str:
         return "南投縣"
     if "礁溪" in norm or "羅東" in norm:
         return "宜蘭縣"
-    if "關西" in norm or "竹北" in norm:
+    if "關西" in norm or "竹北" in norm or "東興圳" in norm:
         return "新竹縣"
     if "小琉球" in norm:
         return "屏東縣"
@@ -213,6 +231,49 @@ def _abort_heavy_assets(route):
         route.continue_()
 
 
+def _fetch_dongxing_festival(page, today: datetime.date) -> List[Dict]:
+    """透過真實無頭瀏覽器渲染並抓取新竹縣政府文化局『2026 東興圳光藝節』專網"""
+    url = "https://dongxinglight.hchcc.gov.tw/info"
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=20000)
+        page.wait_for_timeout(1500)
+        body_txt = re.sub(r"\s+", " ", page.inner_text("body") or "").strip()
+        s_date, e_date = _extract_dates(body_txt, today)
+        if "12.05" in body_txt and "12.27" in body_txt:
+            s_date, e_date = "2026-12-05", "2026-12-27"
+        time_m = re.search(r"(\d{1,2}:\d{2}\s*[-–~～]\s*\d{1,2}:\d{2})", body_txt)
+        ev_time = time_m.group(1) if time_m else "17:30-21:30"
+
+        return [{
+            "id": "fest_dongxing_2026",
+            "raw_title": "2026 東興圳光藝節",
+            "raw_text": f"2026 東興圳光藝節，點燈時間每日 {ev_time}，地點東興圳公園（竹北市文興路），免費入場。{body_txt[:220]}",
+            "url": url,
+            "source_category": "縣市官方觀光",
+            "hint_city": "新竹縣",
+            "hint_township": "竹北市",
+            "hint_venue": "東興圳公園（竹北市文興路）",
+            "hint_address": "新竹縣竹北市文興路一段236號",
+            "hint_tags": ["親子", "節慶", "展覽", "戶外"],
+            "title": "2026 東興圳光藝節",
+            "category": "縣市官方觀光",
+            "city": "新竹縣",
+            "township": "竹北市",
+            "location_name": "東興圳公園（竹北市文興路）",
+            "address": "新竹縣竹北市文興路一段236號",
+            "tags": ["親子", "節慶", "展覽", "戶外"],
+            "start_date": s_date,
+            "end_date": e_date,
+            "time": ev_time,
+            "age_range": "全齡",
+            "summary": f"點燈時間每日 {ev_time}，免費入場，竹北東興圳公園夜間光影藝術裝置展演。",
+            "source_name": "新竹縣政府文化局（東興圳光藝節專網）",
+            "source_url": url,
+        }]
+    except Exception:
+        return []
+
+
 def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
     if not PLAYWRIGHT_AVAILABLE:
         print("    [1F] 略過動態採集：環境尚未安裝 playwright")
@@ -231,9 +292,16 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
             ),
             locale="zh-TW",
             viewport={"width": 1366, "height": 900},
+            ignore_https_errors=True,
         )
         page = context.new_page()
         page.route("**/*", _abort_heavy_assets)
+
+        # 優先抓取新竹縣重磅節慶專網（2026 東興圳光藝節）
+        dx_items = _fetch_dongxing_festival(page, today)
+        if dx_items:
+            collected.extend(dx_items)
+            status_map["動態_2026東興圳光藝節"] = f"OK ({len(dx_items)} 筆)"
 
         for target in DYNAMIC_TARGETS:
             venue_name, list_url, category, default_city, address, base_tags, href_filter = target
@@ -248,7 +316,6 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
                     page.evaluate("window.scrollBy(0, 900)")
                     page.wait_for_timeout(700)
 
-                # 移除頂端導覽列、頁首與頁尾，避免抓到登入/註冊/行事曆選單
                 page.evaluate("""() => {
                     document.querySelectorAll('nav, header, footer, .navbar, .menu, .breadcrumb').forEach(el => el.remove());
                 }""")
@@ -330,5 +397,5 @@ def fetch_dynamic_sources() -> Tuple[List[Dict], Dict[str, str]]:
 
         browser.close()
 
-    print(f"    [1F] Playwright 動態採集完成：共 {len(DYNAMIC_TARGETS)} 個動態入口，取得 {len(collected)} 筆資料")
+    print(f"    [1F] Playwright 動態採集完成：共 {len(DYNAMIC_TARGETS) + 1} 個動態入口，取得 {len(collected)} 筆資料")
     return collected, status_map
