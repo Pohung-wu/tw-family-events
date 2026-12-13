@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 獎助/樓層/設備升級/場館簡介全攔截＋假鄉鎮清理＋已知場館門牌補全＋多場次合併版）
+自我驗證閘門（Validation Gate - 語系選單/認識場館/婚宴會議/特約店家/颱風休園全攔截＋開頭日期清洗＋多場次合併版）
 """
 import datetime
 import json
@@ -14,12 +14,14 @@ STRICT_ADDRESS_REGEX = re.compile(
     r"(?:路|街|大道|段|巷|弄).*?\d+.*?(?:號|樓)"
 )
 
-# 徹底攔截行政公告、獎助學金、樓層/園區介紹、設備施工、常態居民優惠與選單雜訊
+# 徹底攔截行政公告、獎助學金、樓層/園區介紹、設備施工、颱風休園、婚宴會議、語系選單與選單雜訊
 ADMIN_NOISE_REGEX = re.compile(
     r"(?:"
     r"BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書"
     r"|獎助申請|獎助要點|論文獎助|獎學金|補助申請|補助計畫|徵件簡章|計畫申請"
-    r"|樓層介紹|園區介紹|館舍介紹|設施介紹|環境與設備|設備升級|空間改造|閉館整修|休館公告|施工公告|團體預約"
+    r"|樓層介紹|園區介紹|館舍介紹|設施介紹|環境與設備|設備升級|空間改造|閉館整修|休館公告|休園公告|施工公告|團體預約"
+    r"|颱風|停班停課|停班公告|緊急休園|防颱"
+    r"|婚宴|會議專案|工商會議|尾牙春酒|特約店家|特約商店"
     r"|現場購票|購票優惠總整理|最新專屬優惠|票價表|營業時間|交通指引|入園須知|年度行事曆|會員招募"
     r"|鄉親作伙玩|鄉親帶你玩|居民優惠|市民優惠|壽星優惠|刷卡優惠|國旅卡"
     r"|園區內接駁|接駁服務|接駁車時刻|無障礙服務|常見問題|FAQ|聯絡我們|關於我們|網站導覽|隱私權|版權宣告"
@@ -28,13 +30,16 @@ ADMIN_NOISE_REGEX = re.compile(
     re.IGNORECASE,
 )
 
-# 精準比對整段標題是否為網站選單按鈕或「XXX簡介 / 回XXX首頁」
+# 精準比對整段標題是否為網站選單按鈕、語系切換、或「認識XXX / XXX簡介」
 MENU_TITLE_EXACT_REGEX = re.compile(
     r"^(?:"
-    r"公告及活動|活動內容|活動訊息(?:\(報名\))?|活動[、,／/]研習報名|最新消息|最新公告|活動資訊|藝文活動|活動總覽|活動行事曆"
+    r"中文\s*[\(（]?(?:繁體|簡體)[\)）]?|繁體中文|簡體中文|English|日本語|한국어|EN|TW|CN|JP|KR"
+    r"|公告及活動|活動內容|活動訊息(?:\(報名\))?|活動[、,／/]研習報名|最新消息|最新公告|活動資訊|藝文活動|活動總覽|活動行事曆"
     r"|回[^\s]{1,12}首頁|回首頁|返回列表|回上頁|更多活動|了解更多|詳細介紹"
+    r"|(?:認識|走進|探索|關於)[^\s]{2,18}"
     r"|[^\s]{2,18}(?:簡介|沿革|組織架構|交通資訊|參觀資訊|開放時間|票價資訊|樓層介紹|園區介紹)"
-    r")$"
+    r")$",
+    re.IGNORECASE,
 )
 
 # 攔截無障礙按鈕或截斷錯誤的假鄉鎮（例如「要內容區」、「央內容區」、「年公館鄉」）
@@ -46,6 +51,7 @@ HOTEL_KEYWORD_REGEX = re.compile(
     r"(?:飯店|親子飯店|酒店|親子旅館|旅店|渡假村|度假村|露營區|六福莊|行館|山莊|住宿專案|一泊二食|住房專案)"
 )
 
+_LEADING_MDY_IN_TITLE = re.compile(r"^\d{1,2}/\d{1,2}\s+20\d{2}\s*")
 _DATE_RANGE_IN_TITLE = re.compile(
     r"(?:20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*[~～\-–—]\s*(?:20\d{2}[./-])?\d{1,2}[./-]\d{1,2}|20\d{2}[./-]\d{1,2}[./-]\d{1,2})"
 )
@@ -170,19 +176,18 @@ def _clean_event_fields(ev: Dict) -> None:
             ev["time"] = extracted_time
         raw_title = _TIME_IN_TITLE.sub(" ", raw_title)
 
+    raw_title = _LEADING_MDY_IN_TITLE.sub("", raw_title)
     raw_title = _DATE_RANGE_IN_TITLE.sub(" ", raw_title)
     raw_title = _TAIL_NOISE_IN_TITLE.sub("", raw_title)
     raw_title = re.sub(r"^演\s+", "", raw_title)
     raw_title = re.sub(r"\s{2,}", " ", raw_title).strip(" -–—|｜")
     ev["title"] = raw_title
 
-    # 確保 category 永遠有合法值，避免前端出現空白黃框
     cat = (ev.get("category") or ev.get("venue_type") or "").strip()
     if not cat:
         cat = "特展"
     ev["category"] = cat
 
-    # 清除截斷或無障礙殘骸假鄉鎮（例如「年公館鄉」、「要內容區」）
     town = (ev.get("township") or "").strip()
     if town and (FAKE_TOWNSHIP_REGEX.search(town) or len(town) > 5 or not town.endswith(("區", "鄉", "鎮", "市"))):
         ev["township"] = None
@@ -191,6 +196,11 @@ def _clean_event_fields(ev: Dict) -> None:
     if raw_sum:
         raw_sum = _SUMMARY_BOILERPLATE_REGEX.sub(" ", raw_sum)
         raw_sum = re.sub(r"\s{2,}", " ", raw_sum).strip(" >＞|:：-")
+        # 若摘要跟標題完全一樣（沒有額外資訊），清空以免卡片上重複印兩遍標題
+        norm_sum = re.sub(r"[\s【】()（）]", "", raw_sum)
+        norm_ttl = re.sub(r"[\s【】()（）]", "", raw_title)
+        if norm_sum == norm_ttl:
+            raw_sum = ""
         ev["summary"] = raw_sum
 
     age_str = str(ev.get("age_range") or "")
@@ -218,7 +228,6 @@ def _is_garbage_title(ev: Dict) -> bool:
         return True
     if MENU_TITLE_EXACT_REGEX.match(core):
         return True
-    # 若標題去掉括號標點後跟場館名完全相同（例如「國立故宮博物院南部院區」），屬於常態場館介紹而非活動
     loc = (ev.get("location_name") or "").strip()
     norm_core = re.sub(r"[\s()（）【】]", "", core)
     norm_loc = re.sub(r"[\s()（）【】]", "", loc)

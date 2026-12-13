@@ -619,7 +619,6 @@
           ? `<div class="meta-row"><span class="meta-label">⏰ 時間：</span><span class="meta-val">${escapeHtml(ev.time)}</span></div>`
           : "";
 
-        // 地址連結獨立成靠左的整列，不再向內縮排
         let addrRow = "";
         if (ev.address && ev.map_url) {
           addrRow = `<div class="map-row"><span>📍</span><a class="map-link" href="${escapeHtml(ev.map_url)}" target="_blank" rel="noopener">${escapeHtml(ev.address)}（開啟地圖）</a></div>`;
@@ -631,8 +630,15 @@
           ? `<span class="age-pill">${escapeHtml(ev.age_range)}</span>`
           : `<span style="color:#64748b;">官方未特別標註年齡限制</span>`;
 
-        const summaryHtml = ev.summary
-          ? `<p class="card-summary">${escapeHtml(ev.summary)}</p>`
+        // 若摘要與標題重複則隱藏，避免版面重覆兩行相同文字
+        let cleanSummary = (ev.summary || "").trim();
+        const normSum = cleanSummary.replace(/[\s【】()（）]/g, "");
+        const normTitle = (ev.title || "").replace(/[\s【】()（）]/g, "");
+        if (normSum === normTitle) {
+          cleanSummary = "";
+        }
+        const summaryHtml = cleanSummary
+          ? `<p class="card-summary">${escapeHtml(cleanSummary)}</p>`
           : "";
 
         return `
