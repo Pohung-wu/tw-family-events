@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-自我驗證閘門（Validation Gate - 正向白名單＋跨來源標題正規化去重最終版）
+自我驗證閘門（Validation Gate - 場地申請/電子書/常態空間/系統上線公告全攔截＋乾淨合併摘要版）
 """
 import datetime
 import json
@@ -17,7 +17,7 @@ STRICT_ADDRESS_REGEX = re.compile(
 ADMIN_NOISE_REGEX = re.compile(
     r"(?:"
     r"BOT案|招商說明會|公聽會|招標|決標|採購案|標租|促參|委外經營|評選結果|開標|流標|廢標|徵才|人事異動|政令宣導|預算書|決算書"
-    r"|獎助申請|獎助要點|論文獎助|獎學金|補助申請|補助計畫|徵件簡章|計畫申請"
+    r"|獎助申請|獎助要點|論文獎助|獎學金|補助申請|補助計畫|徵件簡章|計畫申請|申請展覽場地|展覽場地申請|場地申請"
     r"|樓層介紹|園區介紹|館舍介紹|設施介紹|環境與設備|設備升級|空間改造|閉館整修|休館公告|休園公告|施工公告|團體預約"
     r"|節目取消|演出取消|活動取消|取消公告|延期公告"
     r"|保養日|設施保養|纜車保養|例行保養|歲修|暫停演|暫停開放|暫停服務|營運異動|營業異動|營業時間異動"
@@ -27,6 +27,7 @@ ADMIN_NOISE_REGEX = re.compile(
     r"|會員登入|會員註冊|帳號管理|會員權益|會員資格|資格確認|專屬網頁|限購\s*\d+\s*張|歡迎您使用|線上訂票"
     r"|購票教學|教學影片|系統服務費|退票手續費|取票地點|現場售票服務台|使用注意事項|退券辦理|票券使用說明"
     r"|身高滿\d+公分|暢玩的設施|全自動借書站|設置緣由|服務據點|雙語詞彙|詞彙表"
+    r"|電子書|年鑑|數位典藏|線上閱讀|光影閱讀|好讀點|正式上線|另開視窗"
     r"|定點解說|導覽服務|小檔案|小故事|使用指南"
     r"|動物見面會|皇家魔幻奇緣|從夢幻到璀璨|魔法星光饗宴|(?:表演|遊行|水舞秀?|燈光秀?|劇場)\s*(?:時間|時刻)表?"
     r"|現場購票|購票優惠總整理|最新專屬優惠|鄉親作伙玩|鄉親帶你玩|居民優惠|市民優惠|壽星優惠|刷卡優惠|國旅卡|國民旅遊卡"
@@ -88,6 +89,9 @@ _SUMMARY_BOILERPLATE_REGEX = re.compile(
     r"|[^\s]{0,4}\s*手機版選單\s*search\s*搜尋\s*進階搜尋|分享\s*(?:Facebook|Line|Plurk|Twitter)"
     r"|Language\s*EN\s*TW|警示訊息\s*網站導覽\s*回首頁\s*Menu"
     r"|^(?:其他活動|親子活動|藝文活動)\s+"
+    r"|【[^】]+】\s*"
+    r"|20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*[~～\-–—]\s*(?:20\d{2}[./-])?\d{1,2}[./-]\d{1,2}(?:\s*[🕒⏰]?\s*\d{1,2}:\d{2})?"
+    r"|\s*[|｜]\s*(?:更新|發布)日期[:：].*$"
     r")",
     re.IGNORECASE,
 )
@@ -233,10 +237,11 @@ def _clean_event_fields(ev: Dict) -> None:
     raw_sum = (ev.get("summary") or "").strip()
     if raw_sum:
         raw_sum = _SUMMARY_BOILERPLATE_REGEX.sub(" ", raw_sum)
+        raw_sum = re.sub(r"^[🕒⏰演\s]+", "", raw_sum)
         raw_sum = re.sub(r"\s{2,}", " ", raw_sum).strip(" >＞|:：-")
-        norm_sum = re.sub(r"[\s【】()（）:：]", "", raw_sum)
-        norm_ttl = re.sub(r"[\s【】()（）:：]", "", ev["title"])
-        if norm_sum == norm_ttl:
+        norm_sum = _normalize_dedup_title(raw_sum)
+        norm_ttl = _normalize_dedup_title(ev["title"])
+        if not norm_sum or norm_sum == norm_ttl or (norm_ttl and norm_sum.startswith(norm_ttl)):
             raw_sum = ""
         ev["summary"] = raw_sum
 
@@ -358,9 +363,9 @@ def _merge_event_list(events_pool: List[Dict]) -> List[Dict]:
         cnt = item.pop("_session_count", 1)
         if cnt > 1:
             summary = item.get("summary") or ""
-            tag = f"（全檔期共 {cnt} 場次）"
+            tag = f"全檔期共 {cnt} 場次"
             if tag not in summary:
-                item["summary"] = f"{tag} {summary}".strip()
+                item["summary"] = f"{tag}・{summary}".strip("・")
         result.append(item)
     return result
 
