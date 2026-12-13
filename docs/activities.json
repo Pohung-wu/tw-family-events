@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 12:06",
-  "total_count": 153,
+  "updated_at": "2026-12-13 12:22",
+  "total_count": 155,
   "events": [
     {
       "id": "台北市_aba021129dfd88cd",
@@ -177,8 +177,30 @@
       "recommended_age": null,
       "source_name": "新竹縣政府文化局演藝廳（百貨文創）",
       "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=00a1e3ae-ddca-48bf-b8f6-d732f8878560",
-      "category": "百貨文創",
+      "category": "縣市官方觀光",
       "time": "14:30"
+    },
+    {
+      "id": "新竹縣_09446173177cbf92",
+      "city": "新竹縣",
+      "township": "竹北市",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【新竹縣政府文化局】 維也納銅管樂團臺灣巡演-新竹站",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣竹北市縣政九路146號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "新竹縣政府文化局（縣市官方觀光）",
+      "source_url": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=8961630F-BD1B-4576-A844-2A4C1E2D49B4&id=00a1e3ae-ddca-48bf-b8f6-d732f8878560",
+      "category": "縣市官方觀光"
     },
     {
       "id": "南投縣_43594111a1e6e6ff",
@@ -250,18 +272,18 @@
       "time": "12:00"
     },
     {
-      "id": "花蓮縣_31c78da05988b99c",
+      "id": "花蓮縣_119e81545bac4e34",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": "民權里",
       "venue_category": "圖書館",
-      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 5112",
+      "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾 索票 5118",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-11-05 5112 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-11-05 5118 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-11-05",
       "end_date": "2026-12-19",
       "time_desc": "14:00",
@@ -274,18 +296,18 @@
       "category": "圖書館"
     },
     {
-      "id": "花蓮縣_ec68de9811fc988c",
+      "id": "花蓮縣_eaf91f3395678dd6",
       "city": "花蓮縣",
       "township": "花蓮市",
       "village": null,
       "venue_category": "圖書館",
-      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 846",
+      "title": "2026花蓮國際石雕藝術季主題展《化生》｜專場導覽 免費 858",
       "tags": [
         "親子",
         "展覽",
         "節慶"
       ],
-      "summary": "公告日期：2026-12-11 846 分享到Facebook 分享到X 分享到微博 分享...",
+      "summary": "公告日期：2026-12-11 858 分享到Facebook 分享到X 分享到微博 分享...",
       "start_date": "2026-12-11",
       "end_date": "2026-12-19",
       "time_desc": "02:00",
@@ -388,6 +410,50 @@
       "category": "百貨文創"
     },
     {
+      "id": "新竹縣_61db63e91b539607",
+      "city": "新竹縣",
+      "township": "竹北市",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【新竹縣政府文化局】 2026新竹縣新響藝術季",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-07-11",
+      "end_date": "2026-12-24",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣竹北市縣政九路146號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "新竹縣政府文化局（縣市官方觀光）",
+      "source_url": "https://www.hchcc.gov.tw/Tw/News/ActDetail?filter=58dd03be-c37d-40af-a540-6d34b3790b4c&id=0e935906-d6a4-4667-85e1-e26083c51642",
+      "category": "縣市官方觀光"
+    },
+    {
+      "id": "新竹縣_13b31e8aa0c8ced3",
+      "city": "新竹縣",
+      "township": "竹北市",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【新竹縣政府文化局】 2026新竹縣新響藝術季成長的「風」狂冒險",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣竹北市縣政九路146號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "新竹縣政府文化局（縣市官方觀光）",
+      "source_url": "https://www.hchcc.gov.tw/Tw/News/ActDetail?filter=58dd03be-c37d-40af-a540-6d34b3790b4c&id=4e48d056-7109-46e0-9603-340ab7c681c2",
+      "category": "縣市官方觀光"
+    },
+    {
       "id": "台北市_1ced06a6d2c71062",
       "city": "台北市",
       "township": null,
@@ -476,9 +542,9 @@
       "category": "特展"
     },
     {
-      "id": "新北市_28a1f510743eda06",
+      "id": "新北市_a2b2e02e47914dbb",
       "city": "新北市",
-      "township": "主題燈區",
+      "township": "社區",
       "village": null,
       "venue_category": "縣市官方觀光",
       "title": "2026新北歡樂耶誕城：卡娜赫拉的小動物陪你展開萌幻旅行",
@@ -589,12 +655,12 @@
       "category": "百貨文創"
     },
     {
-      "id": "花蓮縣_00d9165816301127",
+      "id": "花蓮縣_4d4f2c9bfd85881f",
       "city": "花蓮縣",
       "township": "十三鄉鎮",
       "village": null,
       "venue_category": "圖書館",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12552",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 12554",
       "tags": [
         "親子",
         "展覽"
@@ -612,18 +678,18 @@
       "category": "圖書館"
     },
     {
-      "id": "花蓮縣_328c1bbdff508843",
+      "id": "花蓮縣_c30188fde8634170",
       "city": "花蓮縣",
       "township": "壽豐鄉",
       "village": "豐山村",
       "venue_category": "圖書館",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 4634",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 4636",
       "tags": [
         "親子",
         "藝文",
         "節慶"
       ],
-      "summary": "公告日期：2026-09-13 4634 分享到Facebook 分享到X 分享到微博 分...",
+      "summary": "公告日期：2026-09-13 4636 分享到Facebook 分享到X 分享到微博 分...",
       "start_date": "2026-09-13",
       "end_date": "2026-12-31",
       "time_desc": "13:50",
@@ -726,7 +792,7 @@
       "category": "縣市官方觀光"
     },
     {
-      "id": "嘉義市_36ab5e3e93c6ac3c",
+      "id": "嘉義市_586ead1e6043383c",
       "city": "嘉義市",
       "township": null,
       "village": null,
@@ -859,6 +925,50 @@
       "source_name": "埔心牧場（休閒農場）",
       "source_url": "https://www.pushin-ranch.com/news-detail/166/",
       "category": "休閒農場"
+    },
+    {
+      "id": "新竹縣_564634718cc99d23",
+      "city": "新竹縣",
+      "township": "竹北市",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【新竹縣政府文化局】 雙語詞彙表",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "新竹縣",
+      "address": "新竹縣竹北市縣政九路146號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF146%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "新竹縣政府文化局（縣市官方觀光）",
+      "source_url": "https://www.hchcc.gov.tw/Tw/Home/Bilingual?filter=3c30a25c-8452-4328-80c6-66711e577447",
+      "category": "縣市官方觀光"
+    },
+    {
+      "id": "高雄市_9584a53083299d20",
+      "city": "高雄市",
+      "township": "鳳山區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【衛武營國家藝術文化中心】 移動式劇場",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "高雄市",
+      "address": "高雄市鳳山區三多一路1號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "衛武營國家藝術文化中心（百貨文創）",
+      "source_url": "https://www.npac-weiwuying.org/programs/?lang=zh&site=5b134753c065d80005adcec9",
+      "category": "百貨文創"
     },
     {
       "id": "台北市_bad2a4b4351f0932",
@@ -1059,12 +1169,211 @@
       "category": "特展"
     },
     {
-      "id": "台北市_a328fd287e61ef76",
+      "id": "台北市_26181be523bba3a6",
       "city": "台北市",
       "township": null,
       "village": null,
       "venue_category": "縣市官方觀光",
-      "title": "【文化部全國藝文活動網】 2026駐館研究員專題活動【12月場次】封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起",
+      "title": "【如果兒童劇團】 如果的戲 - 歡樂派對演出 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95YmJ3MGQtbHpxOFBHRjZ0RzQ3RTZXNXozSUxQR0JpczVzbUZQRk5aYi12VWlqV0psZElTa25BSFMwWkJHTG5FYjVDaTFtYzA?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_b87f703924f2f5f3",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 豬探長小劇場《松鼠大亨驚魂記》",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OM2J1RVRpMjhvRWVYdVlvcHRic1phajd2clpoamVSUWJjaGtRWk81QzVTVWp5UVp1cVIxV2cyTklqVW0yOGJwV1dn?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_c882070b705280e0",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 2026臺灣國際兒童及青少年嘉年華",
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SVVM3SHpyZ0R2aEZtbDlyd1d2bDdOdkQ2RE9kZUNpNFdoN0ExWWtXTjdQRnFzYkpjam9laG1TQWY2T1FtN2Z3Xw?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_4d1449b21a964353",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 如果的戲 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpZVRYa1dtYThuT3hmQXFXT2dJbnFZVVRIenJIZHBjNE90dVJaQnVKTzJCcDVJNGcwSWZXTkcxSS1LYWRFS0E?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_9150817b7e6b673d",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 豬探長小劇場《消失的黃金海貝》",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80bGJrMm51WXZvaEY3a3h3bmdleWZQM3VQWEE2dWpWSEF6SS0wY1FyZ2lHMGVWYURNWi1RcWFuQTlHOWNvYWowRGR3?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_109660c247573fda",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 如果的戲 - 精緻成長劇場 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5eXJwb3ZpZExKbmRfdW90U1phUXJLc2lhdDhETkdxZHphdHJwSVlZTFRiUWpZT3gzRGF3dG04WkhMbVVaRjc4MTE2aUUyWDA?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_92142f6f3321b127",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 115年度統一發票推行暨「小豬探x AI：來場稅務大冒險！」",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIZTV4MlJpVE5GbzRXZjJKUnZlbHJ4OS1MRWhsaXdDX3BJSGwyMlN1bWFPaGFJTWNwUjc3UEVNVmt1QU94emIwNg?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_b9edeef1a47c9870",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 全新救援小英雄舞台劇要來啦！ - 演出資訊 - 最新消息 - 如果劇團",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FRmxOa3MwUGZ2QjZaRUJHWEVKTUVwc0FidUZGM2V5ci03Y2E3QllKOFNudjd5bFRFLUUwd0R2cldyVVVGS19Z?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_4e92ba93bbb93929",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【如果兒童劇團】 豬探長小劇場《馬戲團謎奇事件》",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBWF9zX05xdkZuNWx1UjRrM3pfQmhaX29EVU81RG1ZQzNkSGo3Z0hxUTFOdFpYNkpTaDJJd1E2bC1WRWFNUTVGc2x3?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_33db83292614b0c4",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 《神隱少女》舞台劇",
       "tags": [
         "戶外"
       ],
@@ -1076,9 +1385,427 @@
       "address": null,
       "map_url": null,
       "recommended_age": null,
-      "source_name": "文化部全國藝文活動網",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XU1lwa3NGN25CWUszOWZIcnVWTnlBR3hJdHlmcUxqWnlfYXdpLUIyY3YwOExLZmt1YVEwMGFTelJwVWhKSDhtWUdrVG52a3A1aFlOczhtMHZoUk5sVVJTTVVlOTRyaWNuQ2RkRElIYWhibjZsWFdN?oc=5",
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jN0tCQzR6WEU3WXBka01UajVTaUJ3MVJ4aXNDdV9CM2dqQW5qemdsSUxOWmg5aXFpSzA3eXBtd1hWT3BnWHJoa1NLMHo1RURlVjlZWFlZaExpUldVdDJj?oc=5",
       "category": "特展"
+    },
+    {
+      "id": "台北市_b5039e6ef5ddee38",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82T3pVbXRLX2xya0sxU0RJTlRzLUpyR043aGNFeTZYOHhZa0ZkN3BVS3VFSlZVZ2lQNjVteXMtT19VT2l5RG5wNHQySUhSODA3aGhDRnFkNFdJdnhDYmZn?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_c263a3f6200f7b7f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpVEY0azdHbFFVSGVnMmFlOG5oa0hiN0lqWk55bTdXZWdpWGFoQWs5M2tpVGxCdFJMckJsNHEtdkc4VDBlS05XTUJjQVM1U2ktRkN1MmZXTG15RjFQYk9J?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_b691adb9c09490f6",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 2026 NTT遇見巨人—明華園戲劇總團《烏龍天下》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4T3JnS3pXX1pUUUQycjRWLWtpQVN0am9iOUpGZ3E2OVEtMk5TRU9YelN3SnpEVkZySHZkbWhOamJIT0g0SDkwSmFCX2oyam91MEZHbW9aV01kUzhtUi1F?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_1104fd453e4b6ead",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 坂本龍一｜觀音・聽時",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OUHZGcXNMZDZqMFVtRkJ3b1lqZlpTb1Y4c1hkMFpnTUh2bkwzaFJhQzNsajhMc05CcUtXa19lNlRaajNIWUdBdGdIX1RBbnVpMldsa3hzSEI5SlM3TUM4?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_954fe6b22e866d25",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 2026辜公亮文教基金會 精演好老戲《孫悟空智鬥白骨精》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMFNmdUlGMFN3bjYtSnZvcG05bkFhemZtaDQ2MnN2NWtsM1RiY0lHc0trLVdqYXUxUTJYRW1XVHM4eFVzUEljakpDcDZCaDhIaXdEV1lUckdEZF9UR0dv?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_0a983678d4418dbf",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzNUZZVEw2MXBqcE9XekhtNVJvNHRXaFYxMk9yOWJvcFc2R3hHZ2JJdmlfOURmTzI2NDdlYTd1ZDRoS1FxLXUzdExjNkJyQl9jaDJXNzExUy0tczE5bElz?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_21bd1df53162f518",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 當我們一起走過",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYmlSWlhGckhEdm5FWUo3WlNNVkt5TURTeEpwckZYYWgwSXNuNHBVbG5faVR3VlpRQzNBUkRwRnhyQ0FYZlFPQmhUWVJGZTl1OHg5d05XemxpZ3laNUZr?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_712f5011d18bd4cc",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpdEN0dUo1Wi1iNGxSd1FSNV9fc25FcGpuMThtLXZHb18wSEVYTmRqUFN4S1VwM3NsOHBYTjBHcHJPMkRoQjR1NkNqZjlnaFQxc2NNek9CaGNfQVk4Mjhr?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_fa977c5ac90a4546",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【OPENTIX 兩廳院文化生活】 果陀劇場《人生清理員》暖心舞台劇",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OWjZDY043V0w2eW41dUhtNWhLcFI3ekV2eWpYekxfMUY4ZVVQRFU3T3NudzBLZl95VGdpaENwcElGZ0VMdHFNRzNoTjhRN2NkLVFac2hNSHd1eEFkSnBV?oc=5",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_bf63991500f3959a",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 台北 i-Ride TAIPEI 飛行劇院體驗：門票・套票・《哥吉拉·極限之乘：巨獸爭鋒》",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGVia3dGMjRmd0E1TFZPU1h4bnNYaXRMdkhYemYtV3VVSXhsbXhRT2NKNEIwbm5tbHlXNzFHVjBEUGx2VkRsZElYZlR2ZEd1aXBHNlJrSkRWSEtFbUdkQkYxODRTQlhPMDRGWjlZZC1OdVZFWm0tUG4tQkgxd3FlenZuNFlxUDhLTElqMXhPaS1vM2c?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_37e010379393981a",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LakY3Zjl6b0dNLXM5QTk0VUFGcDBucjE0MzUzMW5qNDJPY0sySzVzSVo2VlZCOGx4enNpdWtGZVFYR0VKOUNGTGZNM0w3dGxXN0hCanctOU92Z2tNUWVIYzJFZjJVSURZaVFCd2Y2aWk3MVczTGc?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_624524808bf0701d",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 《 命運情報局 FIA 》全台最大算命市集",
+      "tags": [
+        "市集"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkJYcy13VmtzQmI5R01ON1N4NHhuTW1pN1I2eHljaGZUOEdHUEk5NjQ2LUluc2JEQjFwM1hpS3o5Sjl3ZHVTWW1Udm8xZHBLaUt5SkdES3gzR3FDWkhqR3pRZmhVQ2pGMGFXT3AzNUVfX0JhOE4tZC1YMXVNZ0RSZXRKRUZIYWhrc3dlLWhvWGt1eTFsVS16NWF5elJBdGJNMTVXelhiT0hPNUFZTmNzeVFka1o2YmM?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_79e9e288a14331e6",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 藥師少女的獨語《宮廷的試煉》沉浸體驗展",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZEJDTTF3REVHNlFHek9JRENocXJ0bmhxbmUzMEt2aUZYUDRxV0xjbWdKM1c0Q2JfRTViMnRpeHBwdmE4bnh2ejJVT1A3Z3cwODZxQkg0dzBPLXJqcXpYTXFMS3VZaEFUa2gyNzNyTG9PMDZ5N2c?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "宜蘭縣_9b313c724ff6b13e",
+      "city": "宜蘭縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 宜蘭 | 噶馬蘭馬術運動場 | 騎馬體驗 | 戶外・河畔騎乘",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "宜蘭縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1plakxPRHpVOHNZMi02ejZFWkhJYWZRSXZYSmF6OXVtRUUyaERYWW1RSzZNR0l6OXk5QW01a01RWS1vVjV5VmJEVXRIakZPbzhZRW56Si1heGRRSHlZY2JoRzJvbG1Cd1RocFEwOEtCdW9vN0ZYSkp3NkJERTJTT2MyRQ?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "南投縣_2c17e272b97cff2f",
+      "city": "南投縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 南投:滑翔傘體驗中心 虎頭山飛行傘體驗",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "南投縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLVjNjbmd6cTB3RGZ0RzV6ekY1a1FuRXZFVDVzaWI0TDlIVGRXd2xaUzkxdFhsTzhSSVNnNHl5eFFmWktZaDFKOE43Z3Z0TUk4X1hkYTZicDlCbU42MlA0OGhsbTJLRHd5UjJXaUxTZTk4b3UtWHd2bA?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_65a8aa13e6e307ab",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 【86折起】超人力霸王氣墊遊樂園｜新店裕隆城誠品生活3F實驗場",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WWUlHa1l4WlF5N2FzdmRETU05SHV4R3NHa09rY01iZGduNnBISERaZS1sLTFEUnp5ODhUSmFNMU03Z2w5cjNrQzRqNnVDMWVEdXM3R3Fibml1TlBSUVhfVFk5SWJldk5lNTg1aE41V2dHQQ?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "彰化縣_256ee9d67ed073cf",
+      "city": "彰化縣",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 彰化｜魔菇部落休閒農場｜門票＋DIY體驗",
+      "tags": [
+        "親子"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "彰化縣",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHcxRUpxZHBiQzNITE1aZlFHM3p2RVZLYllsY0tKNjhwcXl6bnp2MTF0bnVEcEh6RGpLc3N3bWFtTVNtaXNacmM0SzFqcHhJWUVIc1FYTjVrMHdHM2NTN3VCdVJkcGtBQTZGMVQzV29iSkxib2dtS3dhZFh1UnlTakV3?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_352aa783bff5ff2f",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 麗寶樂園門票：探索世界・馬拉灣・天空之夢摩天輪",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": "台中市后里區福容路8號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF8%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjMtRDZDN0tOckpkWVdTdmVpaFAxbUFQcnNDdGZWNjNnYmNaUjJIVy1hOWRxWjBvTUxLbFNOMHNqTUlmeDV5VldUSE9GeWpsMEY2enQwaXdRSXlQZ0F0VnB2VmRUUXhFX193ZjUyaWlRdzd0SjhkMm9fRUhkdnRNUVROSE93YlhDRkRqR3M5c2ZUUQ?oc=5",
+      "category": "樂園動物園"
+    },
+    {
+      "id": "台北市_e0690cd2e60fd767",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【Klook 台灣精選活動】 厲陰宅之旅 沉浸式體驗展",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-12",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ00tdWtxWGdwcHFBNkxfU200cEJ2ZV95SHZqb3NoSDVGeHY4VElIRFhKQkVyQ1dqZXVuam1MUkZydTAyOFZQVHBrZkd1QVJEaUJta1BBQ0NrdEp6TmlTZHV0Z25fSWgwTmM1SXRkS2tkbkFDd2x0UGJiWWM5aDJuVjFINlUxUQ?oc=5",
+      "category": "樂園動物園"
     },
     {
       "id": "台北市_72a256bc018d06d1",
@@ -1289,226 +2016,6 @@
       "category": "親子飯店"
     },
     {
-      "id": "台北市_33db83292614b0c4",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 《神隱少女》舞台劇",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jN0tCQzR6WEU3WXBka01UajVTaUJ3MVJ4aXNDdV9CM2dqQW5qemdsSUxOWmg5aXFpSzA3eXBtd1hWT3BnWHJoa1NLMHo1RURlVjlZWFlZaExpUldVdDJj?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_b5039e6ef5ddee38",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82T3pVbXRLX2xya0sxU0RJTlRzLUpyR043aGNFeTZYOHhZa0ZkN3BVS3VFSlZVZ2lQNjVteXMtT19VT2l5RG5wNHQySUhSODA3aGhDRnFkNFdJdnhDYmZn?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_c263a3f6200f7b7f",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpVEY0azdHbFFVSGVnMmFlOG5oa0hiN0lqWk55bTdXZWdpWGFoQWs5M2tpVGxCdFJMckJsNHEtdkc4VDBlS05XTUJjQVM1U2ktRkN1MmZXTG15RjFQYk9J?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_b691adb9c09490f6",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 2026 NTT遇見巨人—明華園戲劇總團《烏龍天下》",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4T3JnS3pXX1pUUUQycjRWLWtpQVN0am9iOUpGZ3E2OVEtMk5TRU9YelN3SnpEVkZySHZkbWhOamJIT0g0SDkwSmFCX2oyam91MEZHbW9aV01kUzhtUi1F?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_1104fd453e4b6ead",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 坂本龍一｜觀音・聽時",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OUHZGcXNMZDZqMFVtRkJ3b1lqZlpTb1Y4c1hkMFpnTUh2bkwzaFJhQzNsajhMc05CcUtXa19lNlRaajNIWUdBdGdIX1RBbnVpMldsa3hzSEI5SlM3TUM4?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_0a983678d4418dbf",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzNUZZVEw2MXBqcE9XekhtNVJvNHRXaFYxMk9yOWJvcFc2R3hHZ2JJdmlfOURmTzI2NDdlYTd1ZDRoS1FxLXUzdExjNkJyQl9jaDJXNzExUy0tczE5bElz?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_954fe6b22e866d25",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 2026辜公亮文教基金會 精演好老戲《孫悟空智鬥白骨精》",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMFNmdUlGMFN3bjYtSnZvcG05bkFhemZtaDQ2MnN2NWtsM1RiY0lHc0trLVdqYXUxUTJYRW1XVHM4eFVzUEljakpDcDZCaDhIaXdEV1lUckdEZF9UR0dv?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_21bd1df53162f518",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 當我們一起走過",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYmlSWlhGckhEdm5FWUo3WlNNVkt5TURTeEpwckZYYWgwSXNuNHBVbG5faVR3VlpRQzNBUkRwRnhyQ0FYZlFPQmhUWVJGZTl1OHg5d05XemxpZ3laNUZr?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_712f5011d18bd4cc",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpdEN0dUo1Wi1iNGxSd1FSNV9fc25FcGpuMThtLXZHb18wSEVYTmRqUFN4S1VwM3NsOHBYTjBHcHJPMkRoQjR1NkNqZjlnaFQxc2NNek9CaGNfQVk4Mjhr?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_fa977c5ac90a4546",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【OPENTIX 兩廳院文化生活】 果陀劇場《人生清理員》暖心舞台劇",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "OPENTIX 兩廳院文化生活",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OWjZDY043V0w2eW41dUhtNWhLcFI3ekV2eWpYekxfMUY4ZVVQRFU3T3NudzBLZl95VGdpaENwcElGZ0VMdHFNRzNoTjhRN2NkLVFac2hNSHd1eEFkSnBV?oc=5",
-      "category": "特展"
-    },
-    {
       "id": "台北市_b0d4ea02b31ea068",
       "city": "台北市",
       "township": null,
@@ -1601,211 +2108,12 @@
       "category": "親子飯店"
     },
     {
-      "id": "台北市_3bd6ae57926b3572",
+      "id": "台北市_a328fd287e61ef76",
       "city": "台北市",
       "township": null,
       "village": null,
       "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 《灰姑娘：魔法變奏曲》改編自百老匯經典音樂劇 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zanhobWFHU19ubDY0M29wRzRfUkNjY1ViTWQxZGVaSDN4VlFSMU94Y3dLMXQ1M3dJMmNkVmI1eXpxMm95V1VCNg?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_c7277b42c47aadef",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 2027年台北以外演出場次 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9IM24zeFRrWi1qYXE3SWJ3WGtRT2tXaG1WRS16ODg5OFpDVzBVbWNBZmdpSlRrSTE5dmxRdXQ1WE84ZVJpZU5BNQ?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_3f68403219b1d80a",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 豬探長小劇場《消失的黃金海貝》 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96VmZVdHpZb0VoZW1PTmZCRF9RQU82VVRtUnNXai1XSG14UXpUZU5Fc0xJX2ZIQ1RLUy02Mm5SZWI4RFZJSk82eQ?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_ba8b32120b500b06",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 波力劇場《玩具王國大冒險》",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMmN4RzRpR3NzOTFzUW9JSU1JcC1GcGhjLUJHZlZtWi1UYVhpdTNHcEp3b0o4TVRDd2s5QmNTR0Z0aUNXZDNYZFpUZ0E?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_9c7c8f381f327d51",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 2027年度套票 六齣好戲一次看 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkMjRLQ3dRMXBqc2xzZ2swSnZkMlNHUG96Y2dxR0U1RHhDcmtHcmJ1UVFibHFzcXdHenMxek1aZHM1dTZBdzcyQg?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_e674b6d9fe873310",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 田中藝術節《波力的安心假期》 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50NmdSczV1T1JjbWc1RVpqVWxFdFFGN0pncFE2YzRmcFE4bFNlcUVRVEVINENWTTF2YjhWRC1kWV9rRDUxaFhVSA?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_f5933240c871599f",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 2027 隆重推出｜豬探長秘密檔案IX《AI 警探的挑戰》 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04d2ZPS1NwNElIb2hjbFZkQ256ZElqSTMyTHIzZXVtRWtSN2VTaTFiNjhPck1pd0FtRjViMlRNVWsyd0huc3ZJbA?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_3404d44012fe354e",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 小豬探系列全新製作 小豬探4《旅館嚇一跳》 - 演出資訊 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VV3ctWVpLajJfNE5nTEMzWHE2eTliWHg0MlRhUzVtcHdXM01TZGw0RzhGNk5BNm45cF9JRlpsMlNmWTRRSWVrdA?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_b14fd585b54ec2eb",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 2027如果戲劇套票 開賣日期調整公告 - 如果公告 - 最新消息 - 如果劇團",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54R2pRNDBwUE03eEFETV9vOGtDb0RHcUJUMTRDV0g2bEVENFk2MGZYU1p1dDBWdGszekZIZWZIY3NzOVFqTkhPWQ?oc=5",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_bf63991500f3959a",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 台北 i-Ride TAIPEI 飛行劇院體驗：門票・套票・《哥吉拉·極限之乘：巨獸爭鋒》",
+      "title": "【文化部全國藝文活動網】 2026駐館研究員專題活動【12月場次】封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起",
       "tags": [
         "戶外"
       ],
@@ -1817,207 +2125,9 @@
       "address": null,
       "map_url": null,
       "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGVia3dGMjRmd0E1TFZPU1h4bnNYaXRMdkhYemYtV3VVSXhsbXhRT2NKNEIwbm5tbHlXNzFHVjBEUGx2VkRsZElYZlR2ZEd1aXBHNlJrSkRWSEtFbUdkQkYxODRTQlhPMDRGWjlZZC1OdVZFWm0tUG4tQkgxd3FlenZuNFlxUDhLTElqMXhPaS1vM2c?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "台北市_37e010379393981a",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LakY3Zjl6b0dNLXM5QTk0VUFGcDBucjE0MzUzMW5qNDJPY0sySzVzSVo2VlZCOGx4enNpdWtGZVFYR0VKOUNGTGZNM0w3dGxXN0hCanctOU92Z2tNUWVIYzJFZjJVSURZaVFCd2Y2aWk3MVczTGc?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "台北市_f05dfd7b211f6b6a",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 NCT 10TH ANNIVERSARY 《NCT 2026》 EXHIBITION : NEO DIMENSION IN TAIPEI",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FUVl6SHVxYmdfS0puX2VCNUpIVGlaWkhucGlvdXpURnY3WHRSSkQ2VHdHTjU1MFNGcVphYWxsSVA4TlBWSDNyTzg5TE5pR0NJaUQtQ0xlRW1tZi1HUV91Sg?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "台北市_624524808bf0701d",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 《 命運情報局 FIA 》全台最大算命市集",
-      "tags": [
-        "市集"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkJYcy13VmtzQmI5R01ON1N4NHhuTW1pN1I2eHljaGZUOEdHUEk5NjQ2LUluc2JEQjFwM1hpS3o5Sjl3ZHVTWW1Udm8xZHBLaUt5SkdES3gzR3FDWkhqR3pRZmhVQ2pGMGFXT3AzNUVfX0JhOE4tZC1YMXVNZ0RSZXRKRUZIYWhrc3dlLWhvWGt1eTFsVS16NWF5elJBdGJNMTVXelhiT0hPNUFZTmNzeVFka1o2YmM?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "台北市_79e9e288a14331e6",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 藥師少女的獨語《宮廷的試煉》沉浸體驗展",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZEJDTTF3REVHNlFHek9JRENocXJ0bmhxbmUzMEt2aUZYUDRxV0xjbWdKM1c0Q2JfRTViMnRpeHBwdmE4bnh2ejJVT1A3Z3cwODZxQkg0dzBPLXJqcXpYTXFMS3VZaEFUa2gyNzNyTG9PMDZ5N2c?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "宜蘭縣_9b313c724ff6b13e",
-      "city": "宜蘭縣",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 宜蘭 | 噶馬蘭馬術運動場 | 騎馬體驗 | 戶外・河畔騎乘",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "宜蘭縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1plakxPRHpVOHNZMi02ejZFWkhJYWZRSXZYSmF6OXVtRUUyaERYWW1RSzZNR0l6OXk5QW01a01RWS1vVjV5VmJEVXRIakZPbzhZRW56Si1heGRRSHlZY2JoRzJvbG1Cd1RocFEwOEtCdW9vN0ZYSkp3NkJERTJTT2MyRQ?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "南投縣_2c17e272b97cff2f",
-      "city": "南投縣",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 南投:滑翔傘體驗中心 虎頭山飛行傘體驗",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "南投縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLVjNjbmd6cTB3RGZ0RzV6ekY1a1FuRXZFVDVzaWI0TDlIVGRXd2xaUzkxdFhsTzhSSVNnNHl5eFFmWktZaDFKOE43Z3Z0TUk4X1hkYTZicDlCbU42MlA0OGhsbTJLRHd5UjJXaUxTZTk4b3UtWHd2bA?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "台北市_65a8aa13e6e307ab",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 【86折起】超人力霸王氣墊遊樂園｜新店裕隆城誠品生活3F實驗場",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WWUlHa1l4WlF5N2FzdmRETU05SHV4R3NHa09rY01iZGduNnBISERaZS1sLTFEUnp5ODhUSmFNMU03Z2w5cjNrQzRqNnVDMWVEdXM3R3Fibml1TlBSUVhfVFk5SWJldk5lNTg1aE41V2dHQQ?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "彰化縣_256ee9d67ed073cf",
-      "city": "彰化縣",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 彰化｜魔菇部落休閒農場｜門票＋DIY體驗",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "彰化縣",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHcxRUpxZHBiQzNITE1aZlFHM3p2RVZLYllsY0tKNjhwcXl6bnp2MTF0bnVEcEh6RGpLc3N3bWFtTVNtaXNacmM0SzFqcHhJWUVIc1FYTjVrMHdHM2NTN3VCdVJkcGtBQTZGMVQzV29iSkxib2dtS3dhZFh1UnlTakV3?oc=5",
-      "category": "樂園動物園"
-    },
-    {
-      "id": "台北市_352aa783bff5ff2f",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【Klook 台灣精選活動】 麗寶樂園門票：探索世界・馬拉灣・天空之夢摩天輪",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": "台中市后里區福容路8號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%90%8E%E9%87%8C%E5%8D%80%E7%A6%8F%E5%AE%B9%E8%B7%AF8%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjMtRDZDN0tOckpkWVdTdmVpaFAxbUFQcnNDdGZWNjNnYmNaUjJIVy1hOWRxWjBvTUxLbFNOMHNqTUlmeDV5VldUSE9GeWpsMEY2enQwaXdRSXlQZ0F0VnB2VmRUUXhFX193ZjUyaWlRdzd0SjhkMm9fRUhkdnRNUVROSE93YlhDRkRqR3M5c2ZUUQ?oc=5",
-      "category": "樂園動物園"
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XU1lwa3NGN25CWUszOWZIcnVWTnlBR3hJdHlmcUxqWnlfYXdpLUIyY3YwOExLZmt1YVEwMGFTelJwVWhKSDhtWUdrVG52a3A1aFlOczhtMHZoUk5sVVJTTVVlOTRyaWNuQ2RkRElIYWhibjZsWFdN?oc=5",
+      "category": "特展"
     },
     {
       "id": "屏東縣_586f32c976c81817",
@@ -2113,12 +2223,12 @@
       "category": "親子飯店"
     },
     {
-      "id": "屏東縣_db7c01f2109986b2",
-      "city": "屏東縣",
+      "id": "台南市_5feb785c96211de9",
+      "city": "台南市",
       "township": null,
       "village": null,
       "venue_category": "縣市官方觀光",
-      "title": "【和逸・凱撒・悅來住宿專案】 墾丁凱撒攜手高大牧場推住房專案入住贈夜牛奶、初乳皂再抽一個月份鮮乳- 生活",
+      "title": "【和逸・凱撒・悅來住宿專案】 臺南藝術雙年展帶動觀光 和逸飯店推住房專案邀旅客藝遊府城",
       "tags": [
         "戶外",
         "住宿"
@@ -2127,35 +2237,13 @@
       "start_date": "2026-12-13",
       "end_date": "2027-01-12",
       "time_desc": "",
-      "location_name": "屏東縣",
-      "address": "屏東縣恆春鎮墾丁路6號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF6%E8%99%9F",
+      "location_name": "台南市",
+      "address": null,
+      "map_url": null,
       "recommended_age": null,
       "source_name": "和逸・凱撒・悅來住宿專案",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KajBhMkhaMDNWcHc1d3UyMTZkVTB3OFBpYWNlZnE5aURmbWJsU0FVelBDdTlsVlIwaTA5bmJuVkNnVFNPeTFaakRUbHNVZ2FMVlpNQmRYdGNGN2R5RU13?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Da091aGxGTjlvTl9Gam96aWRhSU94UzBkdk4yVk8yUGJabDNIcThVZjhRN1NfdERvZS1fSjZ2alpOTzcwMUZ2RTJpd2dKSHpoUXdaaUdMcWl1S1NtVzB6QWlLNXRtYnFOdlFTY0FPQQ?oc=5",
       "category": "親子飯店"
-    },
-    {
-      "id": "高雄市_9584a53083299d20",
-      "city": "高雄市",
-      "township": "鳳山區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【衛武營國家藝術文化中心】 移動式劇場",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-12",
-      "time_desc": "",
-      "location_name": "高雄市",
-      "address": "高雄市鳳山區三多一路1號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "衛武營國家藝術文化中心（百貨文創）",
-      "source_url": "https://www.npac-weiwuying.org/programs/?lang=zh&site=5b134753c065d80005adcec9",
-      "category": "百貨文創"
     },
     {
       "id": "桃園市_cf1b45d6a69bf686",
@@ -2431,29 +2519,6 @@
       "time": "11:00"
     },
     {
-      "id": "台北市_b80e4eaa995d5d4e",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 2026年高雄限定的《玩具王國大冒險》明年就要來台北啦！",
-      "tags": [
-        "親子",
-        "快閃"
-      ],
-      "summary": "（全檔期共 2 場次）",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-27",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WNmg1eDBxLTBKTW5MZVcxbmZxaG9WMHp0bEpJTzc1SUh5cUdSQ2dJSWJHck9icUpneHZ0VVVkWDdFLWl0c3RBeQ?oc=5",
-      "category": "特展"
-    },
-    {
       "id": "屏東縣_939b279dad1c1bb8",
       "city": "屏東縣",
       "township": null,
@@ -2473,6 +2538,28 @@
       "recommended_age": null,
       "source_name": "年代售票 ERA Ticket（動態採集）",
       "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
+      "category": "特展"
+    },
+    {
+      "id": "台北市_46f520e62f9b5635",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "【寬宏售票 KHAM】 ╳ 寬宏藝術售票提醒公告",
+      "tags": [
+        "戶外"
+      ],
+      "summary": "",
+      "start_date": "2026-12-13",
+      "end_date": "2027-01-27",
+      "time_desc": "",
+      "location_name": "台北市",
+      "address": null,
+      "map_url": null,
+      "recommended_age": null,
+      "source_name": "寬宏售票 KHAM（動態採集）",
+      "source_url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JDS1Y3",
       "category": "特展"
     },
     {
@@ -2718,36 +2805,15 @@
       "category": "特展"
     },
     {
-      "id": "高雄市_5d76e2b23164bcba",
-      "city": "高雄市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【寬宏售票 KHAM】 商品-威利在哪裡 全球獨賣商品",
-      "tags": [
-        "戶外"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-27",
-      "time_desc": "",
-      "location_name": "高雄市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "寬宏售票 KHAM（動態採集）",
-      "source_url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=M02KCO1L",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_822215828b09c6c7",
+      "id": "台北市_b80e4eaa995d5d4e",
       "city": "台北市",
       "township": null,
       "village": null,
       "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 2027年度套票 相挺會員資格確認",
+      "title": "【如果兒童劇團】 2026年高雄限定的《玩具王國大冒險》明年就要來台北啦！",
       "tags": [
-        "親子"
+        "親子",
+        "快閃"
       ],
       "summary": "",
       "start_date": "2026-12-13",
@@ -2758,29 +2824,7 @@
       "map_url": null,
       "recommended_age": null,
       "source_name": "如果兒童劇團（動態採集）",
-      "source_url": "https://www.ifkids.com.tw/news/35",
-      "category": "特展"
-    },
-    {
-      "id": "台北市_a745089e1fb9bf52",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "【如果兒童劇團】 【2027如果戲劇套票】專屬網頁",
-      "tags": [
-        "親子"
-      ],
-      "summary": "",
-      "start_date": "2026-12-13",
-      "end_date": "2027-01-27",
-      "time_desc": "",
-      "location_name": "台北市",
-      "address": null,
-      "map_url": null,
-      "recommended_age": null,
-      "source_name": "如果兒童劇團（動態採集）",
-      "source_url": "https://www.ifkids.com.tw/news/36",
+      "source_url": "https://www.ifkids.com.tw/news/34",
       "category": "特展"
     },
     {
@@ -2833,7 +2877,7 @@
       "township": "八德區",
       "village": null,
       "venue_category": "圖書館",
-      "title": "文化部第48次中小學生讀物選介 其他活動 總館",
+      "title": "文化部第48次中小學生讀物選介",
       "tags": [
         "親子",
         "藝文"
@@ -2853,10 +2897,10 @@
     {
       "id": "桃園市_93b7bcd2d74a8151",
       "city": "桃園市",
-      "township": "或桃園市",
+      "township": null,
       "village": null,
       "venue_category": "圖書館",
-      "title": "【總館活動】emmaAparty童趣牆 開幕派對活動-第3波 其他活動 總館",
+      "title": "【總館活動】emmaAparty童趣牆 開幕派對活動-第3波",
       "tags": [
         "親子",
         "藝文"
@@ -2865,9 +2909,9 @@
       "start_date": "2026-11-25",
       "end_date": "2027-01-30",
       "time_desc": "09:00",
-      "location_name": "或桃園市立圖書館",
+      "location_name": "桃園市立圖書館",
       "address": null,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%20%E6%88%96%E6%A1%83%E5%9C%92%E5%B8%82%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%20%E6%A1%83%E5%9C%92%E5%B8%82%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8",
       "recommended_age": "嬰幼兒",
       "source_name": "桃園市立圖書館（總館及13區分館）",
       "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10324",
@@ -2876,7 +2920,7 @@
     {
       "id": "桃園市_650deb8df0dd30d1",
       "city": "桃園市",
-      "township": "桃園市",
+      "township": null,
       "village": null,
       "venue_category": "圖書館",
       "title": "《燈塔的故事-白沙岬燈塔》施政廷原畫展 x 新書發表會暨親子藝術工作坊 藝文展演 總館",
@@ -2924,7 +2968,7 @@
     {
       "id": "桃園市_334692ad550c1c41",
       "city": "桃園市",
-      "township": "桃園市",
+      "township": null,
       "village": null,
       "venue_category": "圖書館",
       "title": "【寒假營隊】OMNI-ROBOT足球機器人創客營 演講研習 總館",
@@ -3106,7 +3150,7 @@
       "category": "特展"
     },
     {
-      "id": "嘉義市_5b2460bcd774ea35",
+      "id": "嘉義市_f9ae8ec04a1d55f5",
       "city": "嘉義市",
       "township": null,
       "village": null,
@@ -3151,7 +3195,7 @@
       "category": "親子飯店"
     },
     {
-      "id": "彰化縣_2153ae97d71d1f2c",
+      "id": "彰化縣_71526090c2fd2e18",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -3173,7 +3217,7 @@
       "category": "縣市官方觀光"
     },
     {
-      "id": "彰化縣_4c4cf962662dc4ed",
+      "id": "彰化縣_b913e4df553370f6",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -3196,7 +3240,7 @@
       "category": "縣市官方觀光"
     },
     {
-      "id": "彰化縣_8e25bf581621f880",
+      "id": "彰化縣_e895cfd73a46221f",
       "city": "彰化縣",
       "township": null,
       "village": null,
@@ -3375,28 +3419,6 @@
       "category": "樂園動物園"
     },
     {
-      "id": "新北市_097557620be3a3a9",
-      "city": "新北市",
-      "township": "八里區",
-      "village": null,
-      "venue_category": "縣市官方觀光",
-      "title": "阮ê海海人生-臺韓海洋文化交流特展",
-      "tags": [
-        "展覽"
-      ],
-      "summary": "阮ê海海人生-臺韓海洋文化交流特展 定位點 分享到Facebook 推一下! LINE 給...",
-      "start_date": "2025-11-08",
-      "end_date": "2027-04-18",
-      "time_desc": "",
-      "location_name": "新北市",
-      "address": "新北市八里區博物館路200號",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80%E5%8D%9A%E7%89%A9%E9%A4%A8%E8%B7%AF200%E8%99%9F",
-      "recommended_age": null,
-      "source_name": "新北市觀光旅遊網",
-      "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3760",
-      "category": "縣市官方觀光"
-    },
-    {
       "id": "新北市_1c3828109abf2001",
       "city": "新北市",
       "township": "新莊區",
@@ -3419,7 +3441,29 @@
       "category": "縣市官方觀光"
     },
     {
-      "id": "新北市_201184a9549f49b5",
+      "id": "新北市_097557620be3a3a9",
+      "city": "新北市",
+      "township": "八里區",
+      "village": null,
+      "venue_category": "縣市官方觀光",
+      "title": "阮ê海海人生-臺韓海洋文化交流特展",
+      "tags": [
+        "展覽"
+      ],
+      "summary": "阮ê海海人生-臺韓海洋文化交流特展 定位點 分享到Facebook 推一下! LINE 給...",
+      "start_date": "2025-11-08",
+      "end_date": "2027-04-18",
+      "time_desc": "",
+      "location_name": "新北市",
+      "address": "新北市八里區博物館路200號",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80%E5%8D%9A%E7%89%A9%E9%A4%A8%E8%B7%AF200%E8%99%9F",
+      "recommended_age": null,
+      "source_name": "新北市觀光旅遊網",
+      "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3760",
+      "category": "縣市官方觀光"
+    },
+    {
+      "id": "新北市_9d0424b45a8eec2f",
       "city": "新北市",
       "township": "八里區",
       "village": null,
