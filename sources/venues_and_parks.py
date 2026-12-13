@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-1B 固定場館與多元平台來源（多執行緒平行採集版：樂園動物園、休閒農場、百貨文創、Outlet、20間親子飯店、售票平台全活動、如果兒童劇團、Klook、文化部藝文網）
+1B 固定場館與多元平台來源（多執行緒平行採集版：所有飯店統一抓優惠專案頁＋所有樂園統一抓期間限定活動/最新消息頁＋售票平台全活動）
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime
@@ -24,14 +24,13 @@ HEADERS = {
 }
 
 VENUES_CATALOG = [
-    # === 1. 全台遊樂園、動物園、水族館 ===
+    # === 1. 全台遊樂園、動物園、水族館（僅抓最新消息／期間限定檔期，排除常態設施介紹） ===
     ("臺北市立動物園", "樂園動物園", "台北市", "文山區", "台北市文山區新光路二段30號", ["親子", "戶外"], "https://www.zoo.gov.taipei/News.aspx?n=27AD5961273A080C&sms=72544237BBE4C5F6", True, "News_Content"),
     ("兒童新樂園", "樂園動物園", "台北市", "士林區", "台北市士林區承德路五段55號", ["親子", "戶外"], "https://www.tcap.taipei/News.aspx?n=1554368A6E7E3A85&sms=72544237BBE4C5F6", True, "News_Content"),
     ("Xpark 都會型水生公園", "樂園動物園", "桃園市", "中壢區", "桃園市中壢區春德路105號", ["親子", "展覽"], "https://www.xpark.com.tw/news.php", True, "news"),
     ("小人國主題樂園", "樂園動物園", "桃園市", "龍潭區", "桃園市龍潭區高原路891號", ["親子", "戶外"], "https://www.wow.com.tw/news/", True, "/news/"),
     ("新竹市立動物園", "樂園動物園", "新竹市", "東區", "新竹市東區食品路66號", ["親子", "戶外"], "https://zoo-info.hccg.gov.tw/news", True, "news"),
     ("小叮噹科學主題樂園", "樂園動物園", "新竹縣", "新豐鄉", "新竹縣新豐鄉康和路199號", ["親子", "戶外"], "https://www.ding-dong.com.tw/news", True, "news"),
-    ("六福村主題遊樂園", "樂園動物園", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "戶外", "節慶"], "https://www.leofoovillage.com.tw/Events/", True, "/Events/"),
     ("六福村主題遊樂園", "樂園動物園", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "戶外", "節慶"], "https://www.leofoovillage.com.tw/Infos/News/", True, "/Infos/News/"),
     ("尚順育樂世界", "樂園動物園", "苗栗縣", "頭份市", "苗栗縣頭份市育樂街6-6號", ["親子", "室內"], "https://www.ss-plaza.com.tw/news.php", True, "news"),
     ("麗寶樂園渡假區", "樂園動物園", "台中市", "后里區", "台中市后里區福容路8號", ["親子", "戶外"], "https://www.lihpaoresort.com/LihpaolandApp/News/List", True, "News"),
@@ -44,10 +43,10 @@ VENUES_CATALOG = [
     ("國立海洋生物博物館", "樂園動物園", "屏東縣", "車城鄉", "屏東縣車城鄉後灣路2號", ["親子", "展覽"], "https://www.nmmba.gov.tw/News.aspx?n=71C236C12D0E675C&sms=9127160511622354", True, "News_Content"),
     ("遠雄海洋公園", "樂園動物園", "花蓮縣", "壽豐鄉", "花蓮縣壽豐鄉鹽寮村福德189號", ["親子", "戶外"], "https://www.farglory-oceanpark.com.tw/news/", True, "/news/"),
 
-    # === 2. 農場類型 ===
+    # === 2. 農場類型（僅抓最新消息／期間限定檔期） ===
     ("埔心牧場", "休閒農場", "桃園市", "楊梅區", "桃園市楊梅區幼獅路一段439號", ["親子", "戶外"], "https://www.pushin-ranch.com/news", True, "news"),
     ("綠世界生態農場", "休閒農場", "新竹縣", "北埔鄉", "新竹縣北埔鄉大湖村7鄰20號", ["親子", "戶外"], "https://www.green-world.com.tw/news.php", True, "news"),
-    ("飛牛牧場", "休閒農場", "苗栗縣", "通霄鎮", "苗栗縣通霄鎮南和里166號", ["親子", "戶外"], "https://www.flyingcow.com.tw/news", False, ""),
+    ("飛牛牧場", "休閒農場", "苗栗縣", "通霄鎮", "苗栗縣通霄鎮南和里166號", ["親子", "戶外"], "https://www.flyingcow.com.tw/news", True, "/news/"),
     ("武陵農場", "休閒農場", "台中市", "和平區", "台中市和平區武陵路3-1號", ["戶外", "節慶"], "https://www.wuling-farm.com.tw/news/index.php", True, "news"),
     ("福壽山農場", "休閒農場", "台中市", "和平區", "台中市和平區福壽路29號", ["戶外", "節慶"], "https://www.fushoushan.com.tw/news/index.php", True, "news"),
     ("清境農場", "休閒農場", "南投縣", "仁愛鄉", "南投縣仁愛鄉仁和路170號", ["親子", "戶外"], "https://www.cingjing.gov.tw/news/index.php", True, "news"),
@@ -69,7 +68,7 @@ VENUES_CATALOG = [
     ("審計新村文創聚落", "百貨文創", "台中市", "西區", "台中市西區民生路368巷", ["市集", "藝文"], "https://www.shenji368.com.tw/news/", True, "news"),
     ("藍晒圖文創園區", "百貨文創", "台南市", "南區", "台南市南區西門路一段689巷12號", ["市集", "藝文"], "https://bcp.culture.tainan.gov.tw/news", True, "news"),
     ("駁二藝術特區", "百貨文創", "高雄市", "鹽埕區", "高雄市鹽埕區大勇路1號", ["展覽", "市集", "藝文"], "https://pier2.org/exhibition/", True, "exhibition"),
-    ("衛武營國家藝術文化中心", "百貨文創", "高雄市", "鳳山區", "高雄市鳳山區三多一路1號", ["藝文", "親子", "市集"], "https://www.npac-weiwuying.org/programs", True, "programs"),
+    ("衛武營國家藝術文化中心", "百貨文創", "高雄市", "鳳山區", "高雄市鳳山區三多一路1號", ["藝文", "親子", "市集"], "https://www.npac-weiwuying.org/programs/", True, "programs/"),
     ("花蓮文化創意產業園區", "百貨文創", "花蓮縣", "花蓮市", "花蓮縣花蓮市中華路144號", ["展覽", "市集"], "https://www.hualien1913.com.tw/events", True, "events"),
 
     # === 4. 全台 8 大 Outlet ===
@@ -82,36 +81,36 @@ VENUES_CATALOG = [
     ("SKM Park Outlets 高雄草衙", "Outlet", "高雄市", "前鎮區", "高雄市前鎮區中安路1-1號", ["購物", "親子", "快閃"], "https://www.skmpark.com/news", True, "news"),
     ("義大世界購物廣場", "Outlet", "高雄市", "大樹區", "高雄市大樹區學城路一段12號", ["購物", "親子"], "https://www.edamall.com.tw/EventList.aspx", True, "Event"),
 
-    # === 5. 全台指標親子飯店與度假村（官網直抓） ===
-    ("關西六福莊生態度假旅館", "親子飯店", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["親子", "住宿", "戶外"], "https://www.leofooresort.com.tw/zh-TW/News", True, "leofooresort.com.tw"),
-    ("煙波大飯店新竹湖濱館", "親子飯店", "新竹市", "東區", "新竹市東區明湖路773號", ["親子", "住宿", "室內"], "https://hsinchu.lakeshore.com.tw/latest-news/offer-room/", True, "lakeshore.com.tw"),
-    ("桃園名人堂花園大飯店", "親子飯店", "桃園市", "龍潭區", "桃園市龍潭區民生路141巷150號", ["親子", "住宿", "戶外"], "https://hotel.fhgh.com.tw/news", True, "fhgh.com.tw"),
-    ("桃園大溪笠復威斯汀度假酒店", "親子飯店", "桃園市", "大溪區", "桃園市大溪區日新路166號", ["親子", "住宿", "戶外"], "https://www.lifutashee.com.tw/news", True, "lifutashee.com.tw"),
-    ("尚順君樂飯店", "親子飯店", "苗栗縣", "頭份市", "苗栗縣頭份市中央路103號", ["親子", "住宿", "室內"], "https://www.groyalhotel.com.tw/news.php", True, "groyalhotel.com.tw"),
-    ("享沐時光莊園渡假酒店", "親子飯店", "苗栗縣", "苑裡鎮", "苗栗縣苑裡鎮錦山八鄰8-1號", ["親子", "住宿", "戶外"], "https://www.shine-mood.com.tw/news/", True, "shine-mood.com.tw"),
-    ("淡水福容大飯店", "親子飯店", "新北市", "淡水區", "新北市淡水區觀海路83號", ["親子", "住宿", "戶外"], "https://www.fullon-hotels.com.tw/fw/tw/offer/", True, "fullon-hotels.com.tw"),
-    ("板橋凱撒大飯店", "親子飯店", "新北市", "板橋區", "新北市板橋區縣民大道二段8號", ["親子", "住宿"], "https://banqiao.caesarpark.com.tw/offer", True, "caesarpark.com.tw"),
-    ("麗寶福容大飯店", "親子飯店", "台中市", "后里區", "台中市后里區福容路88號", ["親子", "住宿", "戶外"], "https://www.fullon-hotels.com.tw/ym/tw/offer/", True, "fullon-hotels.com.tw"),
-    ("台中鳳凰酒店", "親子飯店", "台中市", "中區", "台中市中區民權路162號", ["親子", "住宿", "室內"], "https://www.hotelphoenix.com.tw/news/", True, "hotelphoenix.com.tw"),
-    ("雲品溫泉酒店日月潭", "親子飯店", "南投縣", "魚池鄉", "南投縣魚池鄉中正路23號", ["親子", "住宿", "戶外"], "https://www.fleurdechinehotel.com/tw/offer.php", True, "fleurdechinehotel.com"),
-    ("嘉義新悦花園酒店", "親子飯店", "嘉義市", "東區", "嘉義市東區保順路69號", ["親子", "住宿"], "https://www.hsinhotel.com.tw/news/", True, "hsinhotel.com.tw"),
-    ("和逸飯店台南西門館", "親子飯店", "台南市", "中西區", "台南市中西區西門路一段658之2號", ["親子", "住宿", "室內"], "https://hotelcozzi.com/台南西門館/優惠專案/", True, "hotelcozzi.com"),
-    ("台南晶英酒店", "親子飯店", "台南市", "中西區", "台南市中西區和意路1號", ["親子", "住宿"], "https://tainan.silksplace.com/tw/offer", True, "silksplace.com"),
-    ("高雄義大皇家酒店", "親子飯店", "高雄市", "大樹區", "高雄市大樹區學城路一段153號", ["親子", "住宿", "戶外"], "https://www.edaroyal.com.tw/offer/", True, "edaroyal.com.tw"),
-    ("墾丁凱撒大飯店", "親子飯店", "屏東縣", "恆春鎮", "屏東縣恆春鎮墾丁路6號", ["親子", "住宿", "戶外"], "https://kenting.caesarpark.com.tw/offer", True, "caesarpark.com.tw"),
-    ("蘭城晶英酒店", "親子飯店", "宜蘭縣", "宜蘭市", "宜蘭縣宜蘭市民權路二段36號", ["親子", "住宿", "室內"], "https://www.silksplace-yilan.com.tw/n/offer.html", True, "silksplace-yilan.com.tw"),
-    ("礁溪長榮鳳凰酒店", "親子飯店", "宜蘭縣", "礁溪鄉", "宜蘭縣礁溪鄉健康路77號", ["親子", "住宿", "戶外"], "https://jiaosi.evergreen-hotels.com/offer.jsp", True, "evergreen-hotels.com"),
-    ("花蓮遠雄悅來大飯店", "親子飯店", "花蓮縣", "壽豐鄉", "花蓮縣壽豐鄉山嶺18號", ["親子", "住宿", "戶外"], "https://www.farglory-hotel.com.tw/offer/", True, "farglory-hotel.com.tw"),
-    ("瑞穗天合國際觀光酒店", "親子飯店", "花蓮縣", "瑞穗鄉", "花蓮縣瑞穗鄉溫泉路二段368號", ["親子", "住宿", "戶外"], "https://www.grandcosmos.com.tw/offer/", True, "grandcosmos.com.tw"),
+    # === 5. 全台指標親子飯店與度假村（統一抓優惠專案頁 offer/news，不抓房型一覽頁） ===
+    ("關西六福莊生態度假旅館", "親子飯店", "新竹縣", "關西鎮", "新竹縣關西鎮仁安里拱子溝60號", ["住宿", "戶外"], "https://www.leofooresort.com.tw/zh-TW/News", True, "/News/"),
+    ("煙波大飯店新竹湖濱館", "親子飯店", "新竹市", "東區", "新竹市東區明湖路773號", ["住宿", "室內"], "https://hsinchu.lakeshore.com.tw/latest-news/offer-room/", True, "offer-room/"),
+    ("桃園名人堂花園大飯店", "親子飯店", "桃園市", "龍潭區", "桃園市龍潭區民生路141巷150號", ["住宿", "戶外"], "https://hotel.fhgh.com.tw/offer", True, "offer"),
+    ("桃園大溪笠復威斯汀度假酒店", "親子飯店", "桃園市", "大溪區", "桃園市大溪區日新路166號", ["住宿", "戶外"], "https://www.lifutashee.com.tw/offer", True, "offer"),
+    ("尚順君樂飯店", "親子飯店", "苗栗縣", "頭份市", "苗栗縣頭份市中央路103號", ["住宿", "室內"], "https://www.groyalhotel.com.tw/news.php", True, "news"),
+    ("享沐時光莊園渡假酒店", "親子飯店", "苗栗縣", "苑裡鎮", "苗栗縣苑裡鎮錦山八鄰8-1號", ["住宿", "戶外"], "https://www.shine-mood.com.tw/news/", True, "/news/"),
+    ("淡水福容大飯店", "親子飯店", "新北市", "淡水區", "新北市淡水區觀海路83號", ["住宿", "戶外"], "https://www.fullon-hotels.com.tw/fw/tw/offer/", True, "offer"),
+    ("板橋凱撒大飯店", "親子飯店", "新北市", "板橋區", "新北市板橋區縣民大道二段8號", ["住宿"], "https://banqiao.caesarpark.com.tw/offer", True, "offer"),
+    ("麗寶福容大飯店", "親子飯店", "台中市", "后里區", "台中市后里區福容路88號", ["住宿", "戶外"], "https://www.fullon-hotels.com.tw/ym/tw/offer/", True, "offer"),
+    ("台中鳳凰酒店", "親子飯店", "台中市", "中區", "台中市中區民權路162號", ["住宿", "室內"], "https://www.hotelphoenix.com.tw/news/", True, "/news/"),
+    ("雲品溫泉酒店日月潭", "親子飯店", "南投縣", "魚池鄉", "南投縣魚池鄉中正路23號", ["住宿", "戶外"], "https://www.fleurdechinehotel.com/tw/offer.php", True, "offer"),
+    ("嘉義新悦花園酒店", "親子飯店", "嘉義市", "東區", "嘉義市東區保順路69號", ["住宿"], "https://www.hsinhotel.com.tw/news/", True, "/news/"),
+    ("和逸飯店台南西門館", "親子飯店", "台南市", "中西區", "台南市中西區西門路一段658之2號", ["住宿", "室內"], "https://hotelcozzi.com/台南西門館/優惠專案/", True, "優惠專案"),
+    ("台南晶英酒店", "親子飯店", "台南市", "中西區", "台南市中西區和意路1號", ["住宿"], "https://tainan.silksplace.com/tw/offer", True, "offer"),
+    ("高雄義大皇家酒店", "親子飯店", "高雄市", "大樹區", "高雄市大樹區學城路一段153號", ["住宿", "戶外"], "https://www.edaroyal.com.tw/offer/", True, "offer"),
+    ("墾丁凱撒大飯店", "親子飯店", "屏東縣", "恆春鎮", "屏東縣恆春鎮墾丁路6號", ["住宿", "戶外"], "https://kenting.caesarpark.com.tw/offer", True, "offer"),
+    ("蘭城晶英酒店", "親子飯店", "宜蘭縣", "宜蘭市", "宜蘭縣宜蘭市民權路二段36號", ["住宿", "室內"], "https://www.silksplace-yilan.com.tw/n/offer.html", True, "offer"),
+    ("礁溪長榮鳳凰酒店", "親子飯店", "宜蘭縣", "礁溪鄉", "宜蘭縣礁溪鄉健康路77號", ["住宿", "戶外"], "https://jiaosi.evergreen-hotels.com/offer.jsp", True, "offer"),
+    ("花蓮遠雄悅來大飯店", "親子飯店", "花蓮縣", "壽豐鄉", "花蓮縣壽豐鄉山嶺18號", ["住宿", "戶外"], "https://www.farglory-hotel.com.tw/offer/", True, "offer"),
+    ("瑞穗天合國際觀光酒店", "親子飯店", "花蓮縣", "瑞穗鄉", "花蓮縣瑞穗鄉溫泉路二段368號", ["住宿", "戶外"], "https://www.grandcosmos.com.tw/offer/", True, "offer"),
 ]
 
-# 聚合補給查詢（涵蓋售票平台全類型演出/展覽/演唱會/親子劇、文化部藝文網、如果兒童劇團、Klook、飯店專案）
+# 聚合補給查詢（限定具體節目頁網址，避免撈到購票平台首頁與條款頁）
 RSS_AGGREGATOR_FEEDS = [
-    ("年代售票 ERA Ticket", "特展", ["藝文"], "site:ticket.com.tw/application/UTK02 演唱會 OR 舞台劇 OR 親子 OR 展覽"),
+    ("年代售票 ERA Ticket", "特展", ["藝文"], "site:ticket.com.tw/application/UTK02/UTK0201_ 演唱會 OR 舞台劇 OR 親子 OR 展覽"),
     ("OPENTIX 兩廳院文化生活", "特展", ["藝文"], "site:opentix.life/event 戲劇 OR 音樂會 OR 親子 OR 舞蹈"),
-    ("寬宏售票 KHAM", "特展", ["藝文", "展覽"], "site:kham.com.tw/application/UTK02 展覽 OR 演唱會 OR 舞台劇 OR 親子"),
-    ("文化部全國藝文活動網", "特展", ["藝文", "展覽"], "site:event.culture.tw 展覽 OR 戲劇 OR 音樂會 OR 親子 OR 市集"),
-    ("如果兒童劇團", "特展", ["親子", "藝文"], "site:ifkids.com.tw 演出 OR 購票 OR 劇場"),
+    ("寬宏售票 KHAM", "特展", ["藝文", "展覽"], "site:kham.com.tw/application/UTK02/UTK0201_ 展覽 OR 演唱會 OR 舞台劇 OR 親子"),
+    ("文化部全國藝文活動網", "特展", ["藝文", "展覽"], "site:event.culture.tw/mocweb/reg 展覽 OR 戲劇 OR 音樂會 OR 親子 OR 市集"),
+    ("如果兒童劇團", "特展", ["親子", "藝文"], "site:ifkids.com.tw 演出 OR 劇場 -教學影片"),
     ("Klook 台灣精選活動", "樂園動物園", ["戶外"], "site:klook.com/zh-TW/activity 台灣 樂園 OR 展覽 OR 農場 OR 體驗"),
     ("全台飯店住宿專案", "親子飯店", ["住宿"], "飯店 住宿專案 一泊二食 2026 OR 2027 台灣"),
     ("煙波・晶英・福容住宿專案", "親子飯店", ["住宿"], "(煙波大飯店 OR 蘭城晶英 OR 福容大飯店 OR 雲品溫泉酒店) 住房專案"),
@@ -274,6 +273,9 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
         return []
 
     soup = BeautifulSoup(html, "html.parser")
+    for bad in soup(["script", "style", "nav", "header", "footer"]):
+        bad.decompose()
+
     candidates: List[Tuple[str, str]] = []
     seen_urls = set()
 
@@ -290,7 +292,7 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
             continue
 
         parsed = urllib.parse.urlparse(full_url)
-        if parsed.path.rstrip("/").endswith(("/news", "/offer", "/events", "/event", "/programs", "/exhibition")):
+        if parsed.path.rstrip("/").endswith(("/news", "/offer", "/events", "/event", "/programs", "/exhibition", "/offer-room")):
             if not parsed.query:
                 continue
 
@@ -319,6 +321,10 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
 
         s_date, e_date = _extract_dates(detail_text, today)
         age_range = _extract_age(detail_text)
+        item_tags = list(tags)
+        if _KIDS_KEYWORD_RE.search(detail_text) and "親子" not in item_tags:
+            item_tags.insert(0, "親子")
+
         items.append(
             _build_item(
                 uid_prefix="venue",
@@ -330,7 +336,7 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
                 city=city,
                 township=township,
                 address=address,
-                tags=tags,
+                tags=item_tags,
                 s_date=s_date,
                 e_date=e_date,
                 age_range=age_range,
@@ -342,13 +348,15 @@ def _scrape_single_venue(venue_tuple, today: datetime.date) -> List[Dict]:
 
 
 def _scrape_era_ticket(today: datetime.date) -> List[Dict]:
-    """直連年代售票（ticket.com.tw）全類型活動列表"""
     url = "https://ticket.com.tw/application/UTK01/UTK0101_.aspx"
     html = _fetch_html(url, timeout=8)
     if not html:
         return []
 
     soup = BeautifulSoup(html, "html.parser")
+    for bad in soup(["script", "style", "nav", "header", "footer"]):
+        bad.decompose()
+
     items: List[Dict] = []
     seen = set()
 
@@ -394,13 +402,15 @@ def _scrape_era_ticket(today: datetime.date) -> List[Dict]:
 
 
 def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
-    """直連文化部全國藝文活動資訊網（event.culture.tw）活動查詢"""
     url = "https://event.culture.tw/mocweb/reg/XCT/Query.init.ctr"
     html = _fetch_html(url, timeout=8)
     if not html:
         return []
 
     soup = BeautifulSoup(html, "html.parser")
+    for bad in soup(["script", "style", "nav", "header", "footer"]):
+        bad.decompose()
+
     items: List[Dict] = []
     seen = set()
 
@@ -448,7 +458,6 @@ def _scrape_moc_culture(today: datetime.date) -> List[Dict]:
 
 
 def _scrape_rss_feed(feed_tuple, today: datetime.date) -> List[Dict]:
-    """透過聚合新聞與搜尋 RSS 補給 JS 動態網站（年代售票、OPENTIX、寬宏、文化部、如果兒童劇團、Klook、飯店專案）"""
     source_label, default_cat, base_tags, query = feed_tuple
     rss_url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     xml_txt = _fetch_html(rss_url, timeout=8)
