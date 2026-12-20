@@ -1,126 +1,10 @@
 {
-  "updated_at": "2026-12-20 06:01",
-  "total_count": 138,
+  "updated_at": "2026-12-21 06:03",
+  "total_count": 150,
   "events": [
     {
-      "id": "venue_ff451c85fb00",
-      "title": "【華山1914文化創意產業園區】幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場 東3A館 / 藝術西街",
-      "category": "百貨文創",
-      "city": "台北市",
-      "township": "中正區",
-      "village": null,
-      "location_name": "華山1914文化創意產業園區",
-      "address": "台北市中正區八德路一段1號",
-      "tags": [
-        "親子",
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "start_date": "2026-10-09",
-      "end_date": "2026-12-20",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "華山1914文化創意產業園區（百貨文創）",
-      "source_url": "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F"
-    },
-    {
-      "id": "venue_0ddaa7837f6f",
-      "title": "【松山文創園區】毛孩藝術生活節 FURever Art Festival : IM”PAW”SIBLE",
-      "category": "百貨文創",
-      "city": "台北市",
-      "township": "信義區",
-      "village": null,
-      "location_name": "松山文創園區",
-      "address": "台北市信義區光復南路133號",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "松山文創園區（百貨文創）",
-      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF133%E8%99%9F"
-    },
-    {
-      "id": "venue_922be6c3f490",
-      "title": "【華山1914文化創意產業園區】Jo Malone London Gift man 聖誕快閃 金八廣場",
-      "category": "百貨文創",
-      "city": "台北市",
-      "township": "中正區",
-      "village": null,
-      "location_name": "華山1914文化創意產業園區",
-      "address": "台北市中正區八德路一段1號",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "華山1914文化創意產業園區（百貨文創）",
-      "source_url": "https://www.huashan1914.com/exhibition/ Jo Malone London Gift man 聖誕快閃",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F"
-    },
-    {
-      "id": "venue_5e32ea771eff",
-      "title": "【華山1914文化創意產業園區】散步遊者市集 新歲與歡慶 中三前廣場 / 忠孝三角",
-      "category": "百貨文創",
-      "city": "台北市",
-      "township": "中正區",
-      "village": null,
-      "location_name": "華山1914文化創意產業園區",
-      "address": "台北市中正區八德路一段1號",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "華山1914文化創意產業園區（百貨文創）",
-      "source_url": "https://www.huashan1914.com/exhibition/散步遊者市集 新歲與歡慶",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F"
-    },
-    {
-      "id": "venue_272d1afa660e",
-      "title": "【華山1914文化創意產業園區】LINE Rangers 銀河特派任務－多慧應援作戰 華山劇場",
-      "category": "百貨文創",
-      "city": "台北市",
-      "township": "中正區",
-      "village": null,
-      "location_name": "華山1914文化創意產業園區",
-      "address": "台北市中正區八德路一段1號",
-      "tags": [
-        "展覽",
-        "市集",
-        "快閃"
-      ],
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "華山1914文化創意產業園區（百貨文創）",
-      "source_url": "https://www.huashan1914.com/exhibition/LINE Rangers",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F"
-    },
-    {
-      "id": "venue_6cd3fd7fae0c",
-      "title": "【衛武營國家藝術文化中心】2026 明華園總團旗艦製作《烏龍天下》 從烏龍茶之父李春生的崛起，見證大稻埕的興起與繁華。明華園總... 衛武營主合辦節目 / 戲劇 / 文化禮金節目專區",
+      "id": "venue_a4bfc43a3927",
+      "title": "【衛武營國家藝術文化中心】《意識與表象的遊樂園》薩克斯風、笙與電聲的聲響幻域 《意識與表象的遊樂園》融合當代音樂、科技藝術與劇場敘事，打破... 音樂 / 文化禮金節目專區",
       "category": "百貨文創",
       "city": "高雄市",
       "township": "鳳山區",
@@ -132,18 +16,18 @@
         "親子",
         "市集"
       ],
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
       "time": null,
       "age_range": "7歲以上",
-      "summary": "",
+      "summary": "《意識與表象的遊樂園》薩克斯風、笙與電聲的聲響幻域 2026.12.22 《意識與表象的遊樂園》融合當代音樂、科技藝術與劇場敘事，打破... 音樂 / 文化禮金節目專區 《意識與表象的遊樂園》薩克斯風、笙與電聲的聲響幻域 - 最新節目",
       "source_name": "衛武營國家藝術文化中心（百貨文創）",
-      "source_url": "https://www.npac-weiwuying.org/programs/69b9fe66f0402e0007963cd1?lang=zh",
+      "source_url": "https://www.npac-weiwuying.org/programs/6a86ae029199ab00089d9ac6?lang=zh",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F"
     },
     {
-      "id": "venue_88ce8c4175fd",
-      "title": "【衛武營國家藝術文化中心】《彼方：春聲回流》梁喬信與高雄市交響樂團 乘著琴聲越過寒冬，聽見萬物復甦的磅礡迴響 音樂 / 文化禮金節目專區",
+      "id": "venue_dbe8386ba406",
+      "title": "【衛武營國家藝術文化中心】「節目異動」《潘昱同鋼琴獨奏會》 音樂人生中場的回顧、省思與展望 音樂",
       "category": "百貨文創",
       "city": "高雄市",
       "township": "鳳山區",
@@ -155,13 +39,13 @@
         "親子",
         "市集"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
       "time": null,
       "age_range": "7歲以上",
-      "summary": "《彼方：春聲回流》梁喬信與高雄市交響樂團 2026.12.20 乘著琴聲越過寒冬，聽見萬物復甦的磅礡迴響 音樂 / 文化禮金節目專區 《彼方：春聲回流》梁喬信與高雄市交響樂團 - 最新節目 | 衛武營國家藝術文化中心 National Ka",
+      "summary": "「節目異動」《潘昱同鋼琴獨奏會》 2026.12.23 音樂人生中場的回顧、省思與展望 音樂 「節目異動」《潘昱同鋼琴獨奏會》 - 最新節目 | 衛武營國家藝術文化中心 National Kaohsiung Center for the A",
       "source_name": "衛武營國家藝術文化中心（百貨文創）",
-      "source_url": "https://www.npac-weiwuying.org/programs/6a8d430736422a0008335c6a?lang=zh",
+      "source_url": "https://www.npac-weiwuying.org/programs/6aa0d5ec8979e70007ead1ab?lang=zh",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F"
     },
     {
@@ -393,6 +277,52 @@
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5176%E8%99%9F"
     },
     {
+      "id": "venue_11969afec036",
+      "title": "【華山1914文化創意產業園區】大春煉皂 華山限定特展 芳釀所",
+      "category": "百貨文創",
+      "city": "台北市",
+      "township": "中正區",
+      "village": null,
+      "location_name": "華山1914文化創意產業園區",
+      "address": "台北市中正區八德路一段1號",
+      "tags": [
+        "展覽",
+        "市集",
+        "快閃"
+      ],
+      "start_date": "2026-09-07",
+      "end_date": "2027-01-04",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "華山1914文化創意產業園區（百貨文創）",
+      "source_url": "https://www.huashan1914.com/exhibition/event-大春煉皂華山限定特展",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F"
+    },
+    {
+      "id": "venue_fcbf045a7c80",
+      "title": "【華山1914文化創意產業園區】雪系町期間限定快閃店 小確幸前廣場",
+      "category": "百貨文創",
+      "city": "台北市",
+      "township": "中正區",
+      "village": null,
+      "location_name": "華山1914文化創意產業園區",
+      "address": "台北市中正區八德路一段1號",
+      "tags": [
+        "展覽",
+        "市集",
+        "快閃"
+      ],
+      "start_date": "2026-10-30",
+      "end_date": "2027-01-04",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "華山1914文化創意產業園區（百貨文創）",
+      "source_url": "https://www.huashan1914.com/exhibition/雪系町期間限定快閃店",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F"
+    },
+    {
       "id": "新竹市_06d1373abcfe6c4c",
       "city": "新竹市",
       "township": null,
@@ -449,8 +379,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -471,8 +401,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -493,8 +423,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -515,8 +445,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -537,8 +467,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -559,8 +489,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -581,35 +511,13 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/news/detail/3931",
-      "map_url": null
-    },
-    {
-      "id": "58f3bfdee7d6",
-      "title": "2026屏東風域祭–定向越野活動",
-      "category": "縣市官方觀光",
-      "city": "新北市",
-      "township": null,
-      "village": null,
-      "location_name": "新北市",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "新北市觀光旅遊網",
-      "source_url": "https://newtaipei.travel/zh-tw/news/detail/4158",
       "map_url": null
     },
     {
@@ -625,13 +533,35 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "新北市觀光旅遊網",
       "source_url": "https://newtaipei.travel/zh-tw/news/detail/4154",
+      "map_url": null
+    },
+    {
+      "id": "58f3bfdee7d6",
+      "title": "2026屏東風域祭–定向越野活動",
+      "category": "縣市官方觀光",
+      "city": "新北市",
+      "township": null,
+      "village": null,
+      "location_name": "新北市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "新北市觀光旅遊網",
+      "source_url": "https://newtaipei.travel/zh-tw/news/detail/4158",
       "map_url": null
     },
     {
@@ -647,8 +577,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -669,8 +599,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -691,8 +621,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -713,8 +643,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -735,8 +665,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -757,8 +687,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -779,8 +709,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -801,8 +731,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -823,8 +753,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -845,8 +775,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -867,8 +797,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -889,8 +819,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -911,123 +841,13 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "屏東旅遊網",
       "source_url": "https://www.i-pingtung.com/ptfestival",
-      "map_url": null
-    },
-    {
-      "id": "e89156f44a2f",
-      "title": "阿里山跨年送嘉義君提燈 陪遊客迎接2027年第一道曙光 115-12-16 為迎接2027年到來，嘉義縣文化觀光局結合阿里山日出印象音樂會，推出限定「嘉義君」提燈免費發送活動，12",
-      "category": "縣市官方觀光",
-      "city": "嘉義縣",
-      "township": null,
-      "village": null,
-      "location_name": "嘉義縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100107&s=1331651",
-      "map_url": null
-    },
-    {
-      "id": "c0fe9e495464",
-      "title": "限定採草莓！嘉義鹿草冬日旅行趣 老屋咖啡、糕餅DIY、特色美食一次玩遍 115-12-15 嘉義縣文化觀光局推薦，冬季不妨到嘉義鹿草走走，除了體驗季節限定的草莓採果樂趣，還能品嚐在",
-      "category": "縣市官方觀光",
-      "city": "嘉義縣",
-      "township": null,
-      "village": null,
-      "location_name": "嘉義縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100107&s=1331383",
-      "map_url": null
-    },
-    {
-      "id": "47686fa7481b",
-      "title": "「第2屆全國景區發展技術研討會」 114-03-24",
-      "category": "縣市官方觀光",
-      "city": "嘉義縣",
-      "township": null,
-      "village": null,
-      "location_name": "嘉義縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100109&s=1231877",
-      "map_url": null
-    },
-    {
-      "id": "74742909f8bd",
-      "title": "【緊急公告】藝廳及實驗劇場即日起休館 進行消防檢修 115-06-02 嘉義縣表演藝術中心演藝廳及實驗劇場之消防設備檢測異常，即日起有關二廳活動全面暫停進行檢修，以保障民眾及表演",
-      "category": "縣市官方觀光",
-      "city": "嘉義縣",
-      "township": null,
-      "village": null,
-      "location_name": "嘉義縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100110&s=1302443",
-      "map_url": null
-    },
-    {
-      "id": "b3bc5c9d9e6b",
-      "title": "轉知：「2027年阿里山日出印象音樂會」116年1月1日上午8時至下午2時台18線交通管制公告 115-12-17",
-      "category": "縣市官方觀光",
-      "city": "嘉義縣",
-      "township": null,
-      "village": null,
-      "location_name": "嘉義縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "慢遊嘉義",
-      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100110&s=1331756",
       "map_url": null
     },
     {
@@ -1043,8 +863,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "全檔期共 2 場次",
@@ -1065,8 +885,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "全檔期共 2 場次",
@@ -1087,13 +907,123 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "慢遊雲林",
       "source_url": "https://tour.yunlin.gov.tw/mainssl/wdb2/go.php?xmlid=1053283&urlxmlid=1053284",
+      "map_url": null
+    },
+    {
+      "id": "e89156f44a2f",
+      "title": "阿里山跨年送嘉義君提燈 陪遊客迎接2027年第一道曙光 115-12-16 為迎接2027年到來，嘉義縣文化觀光局結合阿里山日出印象音樂會，推出限定「嘉義君」提燈免費發送活動，12",
+      "category": "縣市官方觀光",
+      "city": "嘉義縣",
+      "township": null,
+      "village": null,
+      "location_name": "嘉義縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "慢遊嘉義",
+      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100107&s=1331651",
+      "map_url": null
+    },
+    {
+      "id": "c0fe9e495464",
+      "title": "限定採草莓！嘉義鹿草冬日旅行趣 老屋咖啡、糕餅DIY、特色美食一次玩遍 115-12-15 嘉義縣文化觀光局推薦，冬季不妨到嘉義鹿草走走，除了體驗季節限定的草莓採果樂趣，還能品嚐在",
+      "category": "縣市官方觀光",
+      "city": "嘉義縣",
+      "township": null,
+      "village": null,
+      "location_name": "嘉義縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "慢遊嘉義",
+      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100107&s=1331383",
+      "map_url": null
+    },
+    {
+      "id": "47686fa7481b",
+      "title": "「第2屆全國景區發展技術研討會」 114-03-24",
+      "category": "縣市官方觀光",
+      "city": "嘉義縣",
+      "township": null,
+      "village": null,
+      "location_name": "嘉義縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "慢遊嘉義",
+      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100109&s=1231877",
+      "map_url": null
+    },
+    {
+      "id": "74742909f8bd",
+      "title": "【緊急公告】藝廳及實驗劇場即日起休館 進行消防檢修 115-06-02 嘉義縣表演藝術中心演藝廳及實驗劇場之消防設備檢測異常，即日起有關二廳活動全面暫停進行檢修，以保障民眾及表演",
+      "category": "縣市官方觀光",
+      "city": "嘉義縣",
+      "township": null,
+      "village": null,
+      "location_name": "嘉義縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "慢遊嘉義",
+      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100110&s=1302443",
+      "map_url": null
+    },
+    {
+      "id": "b3bc5c9d9e6b",
+      "title": "轉知：「2027年阿里山日出印象音樂會」116年1月1日上午8時至下午2時台18線交通管制公告 115-12-17",
+      "category": "縣市官方觀光",
+      "city": "嘉義縣",
+      "township": null,
+      "village": null,
+      "location_name": "嘉義縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "慢遊嘉義",
+      "source_url": "https://tbocc.cyhg.gov.tw/News_Content.aspx?n=100110&s=1331756",
       "map_url": null
     },
     {
@@ -1109,8 +1039,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1131,8 +1061,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1153,8 +1083,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1175,8 +1105,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1197,123 +1127,13 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "台東觀光旅遊網",
       "source_url": "https://tour.taitung.gov.tw/zh-tw/news/details/6554",
-      "map_url": null
-    },
-    {
-      "id": "9fab6e3bd8e5",
-      "title": "臺中會展旅遊",
-      "category": "縣市官方觀光",
-      "city": "台中市",
-      "township": null,
-      "village": null,
-      "location_name": "台中市",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/tag/search?region=%E8%87%BA%E4%B8%AD%E6%9C%83%E5%B1%95%E6%97%85%E9%81%8A",
-      "map_url": null
-    },
-    {
-      "id": "24698716e2b1",
-      "title": "親山健行再升級！中市府打造更安全、舒適的登山體驗 大肚山系步道煥然一新",
-      "category": "縣市官方觀光",
-      "city": "台中市",
-      "township": null,
-      "village": null,
-      "location_name": "台中市",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/newsdetail/10501",
-      "map_url": null
-    },
-    {
-      "id": "543c3b28a0a8",
-      "title": "國際花毯節",
-      "category": "縣市官方觀光",
-      "city": "台中市",
-      "township": null,
-      "village": null,
-      "location_name": "台中市",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/search?q=%E5%9C%8B%E9%9A%9B%E8%8A%B1%E6%AF%AF%E7%AF%80",
-      "map_url": null
-    },
-    {
-      "id": "6b6d7f0b9050",
-      "title": "舞鈴劇場《山海天光_光耀台中》",
-      "category": "縣市官方觀光",
-      "city": "台中市",
-      "township": null,
-      "village": null,
-      "location_name": "台中市",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10503",
-      "map_url": null
-    },
-    {
-      "id": "6448fb34252f",
-      "title": "一起旅行8！中臺灣集章趣｜台中優惠就在這",
-      "category": "縣市官方觀光",
-      "city": "台中市",
-      "township": null,
-      "village": null,
-      "location_name": "台中市",
-      "address": null,
-      "tags": [
-        "親子",
-        "節慶"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "大玩台中",
-      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10374",
       "map_url": null
     },
     {
@@ -1329,8 +1149,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1351,8 +1171,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1373,8 +1193,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1395,8 +1215,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1417,8 +1237,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1439,8 +1259,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1461,8 +1281,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "全檔期共 2 場次",
@@ -1483,8 +1303,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "全檔期共 3 場次",
@@ -1505,8 +1325,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1527,8 +1347,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1549,8 +1369,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1571,8 +1391,8 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1593,13 +1413,145 @@
         "親子",
         "節慶"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "南投旅遊網",
       "source_url": "https://travel.nantou.gov.tw/attractions/%e4%b9%9d%e4%b9%9d%e5%b3%b0%e6%b0%a6%e6%b0%a3%e7%90%83%e6%a8%82%e5%9c%92/",
+      "map_url": null
+    },
+    {
+      "id": "9fab6e3bd8e5",
+      "title": "臺中會展旅遊",
+      "category": "縣市官方觀光",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "location_name": "台中市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/tag/search?region=%E8%87%BA%E4%B8%AD%E6%9C%83%E5%B1%95%E6%97%85%E9%81%8A",
+      "map_url": null
+    },
+    {
+      "id": "24698716e2b1",
+      "title": "親山健行再升級！中市府打造更安全、舒適的登山體驗 大肚山系步道煥然一新",
+      "category": "縣市官方觀光",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "location_name": "台中市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/newsdetail/10501",
+      "map_url": null
+    },
+    {
+      "id": "543c3b28a0a8",
+      "title": "國際花毯節",
+      "category": "縣市官方觀光",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "location_name": "台中市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/search?q=%E5%9C%8B%E9%9A%9B%E8%8A%B1%E6%AF%AF%E7%AF%80",
+      "map_url": null
+    },
+    {
+      "id": "6b6d7f0b9050",
+      "title": "舞鈴劇場《山海天光_光耀台中》",
+      "category": "縣市官方觀光",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "location_name": "台中市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10503",
+      "map_url": null
+    },
+    {
+      "id": "3d513620a563",
+      "title": "2026臺中國際花毯節",
+      "category": "縣市官方觀光",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "location_name": "台中市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10387",
+      "map_url": null
+    },
+    {
+      "id": "6448fb34252f",
+      "title": "一起旅行8！中臺灣集章趣｜台中優惠就在這",
+      "category": "縣市官方觀光",
+      "city": "台中市",
+      "township": null,
+      "village": null,
+      "location_name": "台中市",
+      "address": null,
+      "tags": [
+        "親子",
+        "節慶"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "大玩台中",
+      "source_url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10374",
       "map_url": null
     },
     {
@@ -1615,8 +1567,8 @@
         "親子",
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1637,8 +1589,8 @@
         "親子",
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1658,8 +1610,8 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1679,8 +1631,8 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1700,8 +1652,8 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1721,8 +1673,8 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1742,34 +1694,13 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "年代售票 ERA Ticket",
       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51c2RPOWJsUjFtakdWVXhaQlF1eExsbzAyRkZQQ0lpaTZWVURTUkpmaU41azFMOHVIeGpvYjdkTlNkcmNTVDU1RDRaMmQ2dC1Ka2Q5eG4zRGwxWVBYcjJleXl2VTlIUmZQMXVEYTBuRklOeXRQVlB6Yzd6M2lXUQ?oc=5",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
-    },
-    {
-      "id": "agg_39acba988930",
-      "title": "【年代售票 ERA Ticket】1月高雄市電影館｜衝破黑暗谷 4K修復",
-      "category": "特展",
-      "city": "高雄市",
-      "township": null,
-      "village": null,
-      "location_name": "年代售票 ERA Ticket",
-      "address": null,
-      "tags": [
-        "藝文"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "年代售票 ERA Ticket",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1INlB5VGlzMEVWLVZhNWpEX0xfVWFpVU5qUTZxMWFHRG5nNEFKMmVxeEt2X3RmVzV0REhrWmEwbW81RnRHeElZWERRWUp0YnZYbW52Q3ZoZnp5Q1BwN2tWLUNEQUVDdmJ2bDZMMzBGVjdTZUFIQ3JkZEpFa0NGQQ?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
     },
     {
@@ -1784,13 +1715,34 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "年代售票 ERA Ticket",
       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qQXBJczVTRE9LUVhhb2dpeXk5WXdFeldQXzVPZ21fWGx3Rmw5SmJvNGtRVHdscjktRms1VDdybk5ISzFOSzNQS3lEQ1h5amQxdTBZazFPRDhybWx3eE05ZHNwUFdQZzl0bE5pN3BlYnFfdnZicDZnSmhBeXpuUQ?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+    },
+    {
+      "id": "agg_39acba988930",
+      "title": "【年代售票 ERA Ticket】1月高雄市電影館｜衝破黑暗谷 4K修復",
+      "category": "特展",
+      "city": "高雄市",
+      "township": null,
+      "village": null,
+      "location_name": "年代售票 ERA Ticket",
+      "address": null,
+      "tags": [
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1INlB5VGlzMEVWLVZhNWpEX0xfVWFpVU5qUTZxMWFHRG5nNEFKMmVxeEt2X3RmVzV0REhrWmEwbW81RnRHeElZWERRWUp0YnZYbW52Q3ZoZnp5Q1BwN2tWLUNEQUVDdmJ2bDZMMzBGVjdTZUFIQ3JkZEpFa0NGQQ?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
     },
     {
@@ -1805,8 +1757,8 @@
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -1815,130 +1767,109 @@
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
     },
     {
-      "id": "era_ef1f1c072e89",
-      "title": "【年代售票 ERA Ticket】12/24(四) 2026黃詩雅小提琴獨奏會《走向光明》",
+      "id": "agg_96e70629c979",
+      "title": "【OPENTIX 兩廳院文化生活】《神隱少女》舞台劇",
       "category": "特展",
       "city": "台北市",
       "township": null,
       "village": null,
-      "location_name": "年代售票 ERA Ticket",
+      "location_name": "OPENTIX 兩廳院文化生活",
       "address": null,
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
-      "source_name": "年代售票 ERA Ticket",
-      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jN0tCQzR6WEU3WXBka01UajVTaUJ3MVJ4aXNDdV9CM2dqQW5qemdsSUxOWmg5aXFpSzA3eXBtd1hWT3BnWHJoa1NLMHo1RURlVjlZWFlZaExpUldVdDJj?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20OPENTIX%20%E5%85%A9%E5%BB%B3%E9%99%A2%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB"
     },
     {
-      "id": "era_c9150c5d94da",
-      "title": "【年代售票 ERA Ticket】01/08(五) 陳隆博中提琴獨奏會",
+      "id": "agg_e08326bbd37c",
+      "title": "【OPENTIX 兩廳院文化生活】狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
       "category": "特展",
       "city": "台北市",
       "township": null,
       "village": null,
-      "location_name": "年代售票 ERA Ticket",
+      "location_name": "OPENTIX 兩廳院文化生活",
       "address": null,
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
-      "source_name": "年代售票 ERA Ticket",
-      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JAG0MK",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpVEY0azdHbFFVSGVnMmFlOG5oa0hiN0lqWk55bTdXZWdpWGFoQWs5M2tpVGxCdFJMckJsNHEtdkc4VDBlS05XTUJjQVM1U2ktRkN1MmZXTG15RjFQYk9J?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20OPENTIX%20%E5%85%A9%E5%BB%B3%E9%99%A2%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB"
     },
     {
-      "id": "era_09f0c3ead432",
-      "title": "【年代售票 ERA Ticket】12/25(五)-12/27(日) 2026 鄭晟河x金永所 台灣巡迴演奏會",
+      "id": "agg_fd58a20303a7",
+      "title": "【OPENTIX 兩廳院文化生活】立陶宛Vilnius國家合唱團-首度訪台音樂會",
       "category": "特展",
       "city": "台北市",
       "township": null,
       "village": null,
-      "location_name": "年代售票 ERA Ticket",
+      "location_name": "OPENTIX 兩廳院文化生活",
       "address": null,
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
-      "source_name": "年代售票 ERA Ticket",
-      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LRE9nZXV0SFRoUUhGbnNqYzBLaHl2a0ktd2ROYUtJRmY2Szk2X1Y4MXVHZzU4VHRtU2s3Ny11YkQtSkJKWTJrdHZOb2xMbl9RbUl4ZGJPZ0JKOUd6blhz?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20OPENTIX%20%E5%85%A9%E5%BB%B3%E9%99%A2%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB"
     },
     {
-      "id": "era_17cefa82e0c9",
-      "title": "【年代售票 ERA Ticket】12/26(六) 新星扎根新秀鋼琴獨奏發表會",
+      "id": "agg_e862b786e6b3",
+      "title": "【OPENTIX 兩廳院文化生活】《狗血耽美劇的攻略技巧》音樂劇",
       "category": "特展",
       "city": "台北市",
       "township": null,
       "village": null,
-      "location_name": "年代售票 ERA Ticket",
+      "location_name": "OPENTIX 兩廳院文化生活",
       "address": null,
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
-      "source_name": "年代售票 ERA Ticket",
-      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4ZTc1NDB5VkFlSUg0ZHhGejkwQWF5Q1djS19acllscjc5b1RpNHJObkhjVjFiWkZja2wzUHNoTkJNLVNDUV9ILThWSFBaaS1OSUg4VUZtTE11OEI0aFR3?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20OPENTIX%20%E5%85%A9%E5%BB%B3%E9%99%A2%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB"
     },
     {
-      "id": "era_6eb58a7138f4",
-      "title": "【年代售票 ERA Ticket】12/27(日) 「拾」品樂十週年音樂會",
+      "id": "agg_8738152943a6",
+      "title": "【OPENTIX 兩廳院文化生活】2027臺灣戲曲藝術節：明華園戲劇總團《無名霧嶼》",
       "category": "特展",
       "city": "台北市",
       "township": null,
       "village": null,
-      "location_name": "年代售票 ERA Ticket",
+      "location_name": "OPENTIX 兩廳院文化生活",
       "address": null,
       "tags": [
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
-      "source_name": "年代售票 ERA Ticket",
-      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
-    },
-    {
-      "id": "agg_edcf449d07fa",
-      "title": "【Klook 台灣精選活動】藥師少女的獨語《宮廷的試煉》沉浸體驗展",
-      "category": "樂園動物園",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "location_name": "Klook 台灣精選活動",
-      "address": null,
-      "tags": [
-        "戶外"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZEJDTTF3REVHNlFHek9JRENocXJ0bmhxbmUzMEt2aUZYUDRxV0xjbWdKM1c0Q2JfRTViMnRpeHBwdmE4bnh2ejJVT1A3Z3cwODZxQkg0dzBPLXJqcXpYTXFMS3VZaEFUa2gyNzNyTG9PMDZ5N2c?oc=5",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20Klook%20%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95"
+      "source_name": "OPENTIX 兩廳院文化生活",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmY2pxU0FZZW9WQ0k0Zll6dzU4NWxWMzd6NVM5RWtOdEdHOGh2cVROZjJqQTNFamZOR3BLcmJBQ2hYUmJzOUktWjVsY3EwbEJfQnRWODN3WjNMa1NOU3Bj?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20OPENTIX%20%E5%85%A9%E5%BB%B3%E9%99%A2%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB"
     },
     {
       "id": "agg_481436413e5e",
@@ -1952,34 +1883,13 @@
       "tags": [
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "Klook 台灣精選活動",
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LakY3Zjl6b0dNLXM5QTk0VUFGcDBucjE0MzUzMW5qNDJPY0sySzVzSVo2VlZCOGx4enNpdWtGZVFYR0VKOUNGTGZNM0w3dGxXN0hCanctOU92Z2tNUWVIYzJFZjJVSURZaVFCd2Y2aWk3MVczTGc?oc=5",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20Klook%20%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95"
-    },
-    {
-      "id": "agg_2b133af6cf10",
-      "title": "【Klook 台灣精選活動】死亡筆記本《正義的對決》沉浸體驗展",
-      "category": "樂園動物園",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "location_name": "Klook 台灣精選活動",
-      "address": null,
-      "tags": [
-        "戶外"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "Klook 台灣精選活動",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDZMVnFFaFhfZWthOVRPUVpJQXdZWXhYY2lWN3VWazM5d3N2M2ZSNlFleWtjMTBFU3N0dkRKb2ZVdVlQcV9xM3hMN3RoS3dpQjVHVlAtMzFlSE9TTm92UEpxeU9pNy1TRmZmU1hqNEtUTlFKUkF6QWhhSzQ3cXdiREt3UzgzYjBweDhBZWFIQ1hPVWFBajlCNUNTVmZNMXJ6ZnQ5b2RISTlCSUpSb2c?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20Klook%20%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95"
     },
     {
@@ -1994,13 +1904,55 @@
       "tags": [
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "Klook 台灣精選活動",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkJYcy13VmtzQmI5R01ON1N4NHhuTW1pN1I2eHljaGZUOEdHUEk5NjQ2LUluc2JEQjFwM1hpS3o5Sjl3ZHVTWW1Udm8xZHBLaUt5SkdES3gzR3FDWkhqR3pRZmhVQ2pGMGFXT3AzNUVfX0JhOE4tZC1YMXVNZ0RSZXRKRUZIYWhrc3dlLWhvWGt1eTFsVS16NWF5elJBdGJNMTVXelhiT0hPNUFZTmNzeVFka1o2YmM?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20Klook%20%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95"
+    },
+    {
+      "id": "agg_2b133af6cf10",
+      "title": "【Klook 台灣精選活動】死亡筆記本《正義的對決》沉浸體驗展",
+      "category": "樂園動物園",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "Klook 台灣精選活動",
+      "address": null,
+      "tags": [
+        "戶外"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDZMVnFFaFhfZWthOVRPUVpJQXdZWXhYY2lWN3VWazM5d3N2M2ZSNlFleWtjMTBFU3N0dkRKb2ZVdVlQcV9xM3hMN3RoS3dpQjVHVlAtMzFlSE9TTm92UEpxeU9pNy1TRmZmU1hqNEtUTlFKUkF6QWhhSzQ3cXdiREt3UzgzYjBweDhBZWFIQ1hPVWFBajlCNUNTVmZNMXJ6ZnQ5b2RISTlCSUpSb2c?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20Klook%20%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95"
+    },
+    {
+      "id": "agg_edcf449d07fa",
+      "title": "【Klook 台灣精選活動】藥師少女的獨語《宮廷的試煉》沉浸體驗展",
+      "category": "樂園動物園",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "Klook 台灣精選活動",
+      "address": null,
+      "tags": [
+        "戶外"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "Klook 台灣精選活動",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZEJDTTF3REVHNlFHek9JRENocXJ0bmhxbmUzMEt2aUZYUDRxV0xjbWdKM1c0Q2JfRTViMnRpeHBwdmE4bnh2ejJVT1A3Z3cwODZxQkg0dzBPLXJqcXpYTXFMS3VZaEFUa2gyNzNyTG9PMDZ5N2c?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20Klook%20%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95"
     },
     {
@@ -2015,8 +1967,8 @@
       "tags": [
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2036,8 +1988,8 @@
       "tags": [
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2057,8 +2009,8 @@
       "tags": [
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2078,8 +2030,8 @@
       "tags": [
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2099,8 +2051,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "2027跨年/春節過年 盤點：煙火派對、溫泉圍爐、戶外露營一次收藏，享受極致度假時光！ &nbsp;&nbsp; Vogue Taiwan",
@@ -2120,8 +2072,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2141,8 +2093,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2162,8 +2114,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2183,8 +2135,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2204,8 +2156,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2226,8 +2178,8 @@
         "親子",
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "旅宿精選｜2026夏季全台 盤點：親山近海重啟身心，親子毛孩消磨暑假，用一場夏日微旅充電續航下半年的精彩 &nbsp;&nbsp; Vogue Taiwan",
@@ -2247,36 +2199,14 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "全台飯店住宿專案",
       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JVmdSaDZGS0cycS1ndWRuTVJtbzJQemhacHFpNkh0dlphSFJkeDFjRE4yR1ZBZ1N1Y1VTTTlzZ3FWYzEyaWNTc0NPR25scV9WNWQyVmdwcVl4U3RpcXc?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%20%E5%85%A8%E5%8F%B0%E9%A3%AF%E5%BA%97%E4%BD%8F%E5%AE%BF%E5%B0%88%E6%A1%88"
-    },
-    {
-      "id": "agg_29f1e0ddca3d",
-      "title": "【文化部全國藝文活動網】2026駐館研究員專題活動【12月場次】封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起",
-      "category": "特展",
-      "city": "台北市",
-      "township": null,
-      "village": null,
-      "location_name": "文化部全國藝文活動網",
-      "address": null,
-      "tags": [
-        "藝文",
-        "展覽"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "2026駐館研究員專題活動 封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起 &nbsp;&nbsp; 藝文活動平台",
-      "source_name": "文化部全國藝文活動網",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XU1lwa3NGN25CWUszOWZIcnVWTnlBR3hJdHlmcUxqWnlfYXdpLUIyY3YwOExLZmt1YVEwMGFTelJwVWhKSDhtWUdrVG52a3A1aFlOczhtMHZoUk5sVVJTTVVlOTRyaWNuQ2RkRElIYWhibjZsWFdN?oc=5",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E6%96%87%E5%8C%96%E9%83%A8%E5%85%A8%E5%9C%8B%E8%97%9D%E6%96%87%E6%B4%BB%E5%8B%95%E7%B6%B2"
     },
     {
       "id": "agg_7ea4846e2554",
@@ -2290,8 +2220,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2311,8 +2241,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2332,8 +2262,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2353,8 +2283,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2374,8 +2304,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2395,8 +2325,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2416,14 +2346,317 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "煙波・晶英・福容住宿專案",
       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rdEJiUFMxbkpBbWFBX0xFS0FKV1lfQlo2WEdBS212emdMZ2p2RmY5Uy1qYm5YQ053eERPd2JGQy1EZWNfNEZkdjFEUnhSeFh1OS03STlnS0VWOGRKYUE?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E7%85%99%E6%B3%A2%E3%83%BB%E6%99%B6%E8%8B%B1%E3%83%BB%E7%A6%8F%E5%AE%B9%E4%BD%8F%E5%AE%BF%E5%B0%88%E6%A1%88"
+    },
+    {
+      "id": "agg_b56f73929de7",
+      "title": "【如果兒童劇團】親子台語舞台劇《茶芳四界鼻》 - 活動資訊 - 最新消息 - 如果劇團",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JM0YxUThxcXRIdTcxejlDc2dRVmJETDd1VUUxSkRWLWprc2RCOFhGdkVkTXhBNmtIMXg2cnczMU1ibmFFM0tsYw?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_5a1b745350f5",
+      "title": "【如果兒童劇團】如果的戲 - 歡樂派對演出 - 如果劇團",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95YmJ3MGQtbHpxOFBHRjZ0RzQ3RTZXNXozSUxQR0JpczVzbUZQRk5aYi12VWlqV0psZElTa25BSFMwWkJHTG5FYjVDaTFtYzA?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_33e40213e01a",
+      "title": "【如果兒童劇團】豬探長小劇場《松鼠大亨驚魂記》",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OM2J1RVRpMjhvRWVYdVlvcHRic1phajd2clpoamVSUWJjaGtRWk81QzVTVWp5UVp1cVIxV2cyTklqVW0yOGJwV1dn?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_4f6bf724ebc3",
+      "title": "【如果兒童劇團】2026臺灣國際兒童及青少年嘉年華",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SVVM3SHpyZ0R2aEZtbDlyd1d2bDdOdkQ2RE9kZUNpNFdoN0ExWWtXTjdQRnFzYkpjam9laG1TQWY2T1FtN2Z3Xw?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_40628790d35a",
+      "title": "【如果兒童劇團】如果的戲 - 如果劇團",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpZVRYa1dtYThuT3hmQXFXT2dJbnFZVVRIenJIZHBjNE90dVJaQnVKTzJCcDVJNGcwSWZXTkcxSS1LYWRFS0E?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_0bb6d10e40d0",
+      "title": "【如果兒童劇團】2026環境教育繪本親子舞臺劇 免費索票 - 活動資訊 - 最新消息 - 如果劇團",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QSEJiZUQ1NFg3N1RYb2pTLXVpRy1OYkM2UF84STlrYlVGSDFiSjgyaG82TWxLT2dwd1Z0QjZXcFpyaGNuejIw?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_ac420a73482b",
+      "title": "【如果兒童劇團】豬探長小劇場《消失的黃金海貝》",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80bGJrMm51WXZvaEY3a3h3bmdleWZQM3VQWEE2dWpWSEF6SS0wY1FyZ2lHMGVWYURNWi1RcWFuQTlHOWNvYWowRGR3?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_50815cdb451e",
+      "title": "【如果兒童劇團】如果的戲 - 精緻成長劇場 - 如果劇團",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5eXJwb3ZpZExKbmRfdW90U1phUXJLc2lhdDhETkdxZHphdHJwSVlZTFRiUWpZT3gzRGF3dG04WkhMbVVaRjc4MTE2aUUyWDA?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "agg_a4c1a4bf456a",
+      "title": "【如果兒童劇團】強哥醞釀多年的全新大戲《 二師兄的西遊計》開賣通知 - 演出資訊 - 最新消息 - 如果劇團",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "如果兒童劇團",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "如果兒童劇團",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sd0hjNVpHSUdFLV9QaWw3ZVZHczlxTGVKLUpzZEJEeHZRY01hQ1BFTHc5eG9lZllaSEExbFkzeWpRa2MzT3l3?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%A6%82%E6%9E%9C%E5%85%92%E7%AB%A5%E5%8A%87%E5%9C%98"
+    },
+    {
+      "id": "era_ef1f1c072e89",
+      "title": "【年代售票 ERA Ticket】12/24(四) 2026黃詩雅小提琴獨奏會《走向光明》",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "年代售票 ERA Ticket",
+      "address": null,
+      "tags": [
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+    },
+    {
+      "id": "era_c9150c5d94da",
+      "title": "【年代售票 ERA Ticket】01/08(五) 陳隆博中提琴獨奏會",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "年代售票 ERA Ticket",
+      "address": null,
+      "tags": [
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JAG0MK",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+    },
+    {
+      "id": "era_09f0c3ead432",
+      "title": "【年代售票 ERA Ticket】12/25(五)-12/27(日) 2026 鄭晟河x金永所 台灣巡迴演奏會",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "年代售票 ERA Ticket",
+      "address": null,
+      "tags": [
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+    },
+    {
+      "id": "era_17cefa82e0c9",
+      "title": "【年代售票 ERA Ticket】12/26(六) 新星扎根新秀鋼琴獨奏發表會",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "年代售票 ERA Ticket",
+      "address": null,
+      "tags": [
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
+    },
+    {
+      "id": "era_6eb58a7138f4",
+      "title": "【年代售票 ERA Ticket】12/27(日) 「拾」品樂十週年音樂會",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "年代售票 ERA Ticket",
+      "address": null,
+      "tags": [
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "年代售票 ERA Ticket",
+      "source_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%B9%B4%E4%BB%A3%E5%94%AE%E7%A5%A8%20ERA%20Ticket"
     },
     {
       "id": "agg_0be27aaaaa3b",
@@ -2437,8 +2670,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2447,7 +2680,7 @@
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E5%92%8C%E9%80%B8%E3%83%BB%E5%87%B1%E6%92%92%E3%83%BB%E6%82%85%E4%BE%86%E4%BD%8F%E5%AE%BF%E5%B0%88%E6%A1%88"
     },
     {
-      "id": "agg_60c7fc5040a2",
+      "id": "agg_0350876f324b",
       "title": "【和逸・凱撒・悅來住宿專案】墾丁凱撒年終優惠12/11中午12點限時開賣48小時 平日住宿每人費用只要這個數字起",
       "category": "親子飯店",
       "city": "屏東縣",
@@ -2458,13 +2691,13 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "和逸・凱撒・悅來住宿專案",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVMXl0bHl1dU9fSnR2THV5OUQ3bEZFZ1QzVXZHMHQwbWswUUlrdGZfcWlXTFRWSlU0V2drMWNEZVQ4T1JOTnV3cTkyOGNKSVF6bTdCSFJnUFdnQkRZTi1SNNIBZkFVX3lxTE1wVldpWkRrQy1zYWMtQmtocUp4LU9TTDVnQmpoLVBXQ3Uya0drU0JkemdCMTVPOUtqT2E5MTFwZ29jSjdsV1dWaFdDRW95ZncxNVh6SjJMa2FoZE5mNkRpTFpFN0VGdw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVMXl0bHl1dU9fSnR2THV5OUQ3bEZFZ1QzVXZHMHQwbWswUUlrdGZfcWlXTFRWSlU0V2drMWNEZVQ4T1JOTnV3cTkyOGNKSVF6bTdCSFJnUFdnQkRZTi1SNA?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF6%E8%99%9F"
     },
     {
@@ -2479,8 +2712,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "全檔期共 3 場次",
@@ -2500,8 +2733,8 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2521,14 +2754,36 @@
       "tags": [
         "住宿"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "和逸・凱撒・悅來住宿專案",
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPeTc2YlVsU3RHNGtUazEwaWdKSWN0VnBHY21UWnBRR1hDa0twQ19ST0V5NmY4YkFORUF6NThlVTNUNGE4QW5KX201bkJWWDRyOVJ6OU96bXNoVmVIVElpZUxwSGFYMlYtRzM4?oc=5",
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF6%E8%99%9F"
+    },
+    {
+      "id": "agg_29f1e0ddca3d",
+      "title": "【文化部全國藝文活動網】2026駐館研究員專題活動【12月場次】封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起",
+      "category": "特展",
+      "city": "台北市",
+      "township": null,
+      "village": null,
+      "location_name": "文化部全國藝文活動網",
+      "address": null,
+      "tags": [
+        "藝文",
+        "展覽"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "2026駐館研究員專題活動 封聖之路——從知識分子介入臺灣歌仔戲/戲劇創作和改良的幾個案例談起 &nbsp;&nbsp; 藝文活動平台",
+      "source_name": "文化部全國藝文活動網",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XU1lwa3NGN25CWUszOWZIcnVWTnlBR3hJdHlmcUxqWnlfYXdpLUIyY3YwOExLZmt1YVEwMGFTelJwVWhKSDhtWUdrVG52a3A1aFlOczhtMHZoUk5sVVJTTVVlOTRyaWNuQ2RkRElIYWhibjZsWFdN?oc=5",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%20%E6%96%87%E5%8C%96%E9%83%A8%E5%85%A8%E5%9C%8B%E8%97%9D%E6%96%87%E6%B4%BB%E5%8B%95%E7%B6%B2"
     },
     {
       "id": "venue_491e433b6c2d",
@@ -2543,8 +2798,8 @@
         "親子",
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2565,8 +2820,8 @@
         "親子",
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2587,8 +2842,8 @@
         "親子",
         "戶外"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2610,8 +2865,8 @@
         "親子",
         "市集"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2632,8 +2887,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2654,8 +2909,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2676,8 +2931,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2698,8 +2953,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2708,8 +2963,8 @@
       "map_url": null
     },
     {
-      "id": "0ad3deceb961",
-      "title": "花蓮美術館116年度展覽徵件開跑！即日起受理申請至2月15日，邀請藝術創作者共築藝文交流平台 售票 468",
+      "id": "3550044cc282",
+      "title": "花蓮美術館116年度展覽徵件開跑！即日起受理申請至2月15日，邀請藝術創作者共築藝文交流平台 售票 720",
       "category": "圖書館",
       "city": "花蓮縣",
       "township": null,
@@ -2720,8 +2975,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2730,8 +2985,8 @@
       "map_url": null
     },
     {
-      "id": "56f28c88d146",
-      "title": "2026太平洋左岸藝術季 節目總表 售票 5076",
+      "id": "f69203c87677",
+      "title": "2026太平洋左岸藝術季 節目總表 售票 5146",
       "category": "圖書館",
       "city": "花蓮縣",
       "township": null,
@@ -2742,8 +2997,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2752,8 +3007,8 @@
       "map_url": null
     },
     {
-      "id": "adc61a17f1c3",
-      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 13086",
+      "id": "51bfe6a64a55",
+      "title": "花蓮的野性讀本- 巡迴書展暨講座計畫 免費 13164",
       "category": "圖書館",
       "city": "花蓮縣",
       "township": null,
@@ -2764,8 +3019,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2786,8 +3041,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2808,57 +3063,13 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "基隆市公共圖書館（總館及各區分館）",
       "source_url": "https://kllib.klccab.gov.tw/News_Content.aspx?n=7790&sms=12901&s=19268",
-      "map_url": null
-    },
-    {
-      "id": "603ac298dcb2",
-      "title": "歷年展覽資訊",
-      "category": "圖書館",
-      "city": "澎湖縣",
-      "township": null,
-      "village": null,
-      "location_name": "澎湖縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "澎湖縣圖書館（及鄉市圖書館）",
-      "source_url": "https://www.phhcc.gov.tw/home.jsp?id=10175",
-      "map_url": null
-    },
-    {
-      "id": "94dc404bec83",
-      "title": "大風吹生活節",
-      "category": "圖書館",
-      "city": "澎湖縣",
-      "township": null,
-      "village": null,
-      "location_name": "澎湖縣",
-      "address": null,
-      "tags": [
-        "親子",
-        "藝文"
-      ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
-      "time": null,
-      "age_range": null,
-      "summary": "",
-      "source_name": "澎湖縣圖書館（及鄉市圖書館）",
-      "source_url": "https://www.phhcc.gov.tw/home.jsp?id=10226",
       "map_url": null
     },
     {
@@ -2874,8 +3085,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2896,8 +3107,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2918,8 +3129,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
@@ -2940,13 +3151,57 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
       "source_name": "屏東縣立圖書館總館（及33鄉鎮市圖書館）",
       "source_url": "https://www.cultural.pthg.gov.tw/News_Content.aspx?n=E47F62D496CD077C&sms=F1D1B7B7227C18DE&s=06601D969DCF35B4",
+      "map_url": null
+    },
+    {
+      "id": "603ac298dcb2",
+      "title": "歷年展覽資訊",
+      "category": "圖書館",
+      "city": "澎湖縣",
+      "township": null,
+      "village": null,
+      "location_name": "澎湖縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "澎湖縣圖書館（及鄉市圖書館）",
+      "source_url": "https://www.phhcc.gov.tw/home.jsp?id=10175",
+      "map_url": null
+    },
+    {
+      "id": "94dc404bec83",
+      "title": "大風吹生活節",
+      "category": "圖書館",
+      "city": "澎湖縣",
+      "township": null,
+      "village": null,
+      "location_name": "澎湖縣",
+      "address": null,
+      "tags": [
+        "親子",
+        "藝文"
+      ],
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
+      "time": null,
+      "age_range": null,
+      "summary": "",
+      "source_name": "澎湖縣圖書館（及鄉市圖書館）",
+      "source_url": "https://www.phhcc.gov.tw/home.jsp?id=10226",
       "map_url": null
     },
     {
@@ -2962,8 +3217,8 @@
         "親子",
         "藝文"
       ],
-      "start_date": "2026-12-20",
-      "end_date": "2027-01-19",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-20",
       "time": null,
       "age_range": null,
       "summary": "",
